@@ -1,0 +1,9 @@
+/*
+ * Zephyr в normal world под TF-A NXP (lf-6.18): TF-A закрывает RDC через CSU
+ * (CSU_CSL_RDC = CSU_SEC_LEVEL_3, LOCKED: non-secure только чтение). Запись в
+ * RDC из soc_rdc_init() приходит SError ещё до консоли, и Zephyr молча
+ * падает. Права UART4/ENET1 уже выставил TF-A, поэтому RDC не трогаем.
+ */
+&rdc {
+	status = "disabled";
+};

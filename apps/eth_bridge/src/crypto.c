@@ -9,7 +9,8 @@
  * BRIDGE_ETHERTYPE расшифровываются, остальные отбрасываются.
  *
  * Фрагментации нет: открытый кадр длиннее ETH_FRAME_MAX - 14 - overhead
- * (1464 байта для AES-GCM, MTU абонентов 1450) отбрасывается.
+ * (1468 байт для AES-GCM при CONFIG_NET_VLAN, MTU абонентов 1450 без тега)
+ * отбрасывается.
  */
 
 #include <errno.h>
@@ -23,7 +24,7 @@
 LOG_MODULE_REGISTER(bridge_crypto, LOG_LEVEL_INF);
 
 #define ETH_HDR       sizeof(struct net_eth_hdr)
-#define ETH_FRAME_MAX (NET_ETH_MTU + ETH_HDR)
+#define ETH_FRAME_MAX NET_ETH_MAX_FRAME_SIZE
 
 /* ТЕСТОВЫЙ ключ, тот же в apps/secure_udp и tools/tc_peer.py */
 static const uint8_t test_key[64] = {

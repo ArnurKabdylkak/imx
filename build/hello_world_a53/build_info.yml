@@ -11,8 +11,11 @@ cmake:
   devicetree:
     bindings-dirs:
      - '/data/imx/zephyr/dts/bindings'
+    extra-user-files:
+     - '/data/imx/zmod/boards/imx8mp_evk_a53_tfa.overlay'
     files:
      - '/data/imx/zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_a53.dts'
+     - '/data/imx/zmod/boards/imx8mp_evk_a53_tfa.overlay'
     include-dirs:
      - '/data/imx/modules/hal/nxp/dts'
      - '/data/imx/zephyr/boards/nxp/imx8mp_evk/dts'

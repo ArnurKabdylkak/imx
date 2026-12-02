@@ -2704,6 +2704,7 @@ set_target_properties(${DEVICETREE_TARGET}
     "DT_NODE|/soc/rdc@303d0000" TRUE
     "DT_NODELABEL|rdc" "/soc/rdc@303d0000"
     "DT_PROP|/soc/rdc@303d0000|reg" "809304064;65536"
+    "DT_PROP|/soc/rdc@303d0000|status" "disabled"
     "DT_PROP|/soc/rdc@303d0000|compatible" "nxp,rdc"
     "DT_PROP|/soc/rdc@303d0000|dma-coherent" "False"
     "DT_PROP|/soc/rdc@303d0000|zephyr,deferred-init" "False"

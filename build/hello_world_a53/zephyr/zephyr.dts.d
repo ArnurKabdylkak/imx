@@ -20,4 +20,5 @@ empty_file.o: /data/imx/zephyr/misc/empty_file.c \
  /data/imx/zephyr/include/zephyr/dt-bindings/rdc/imx_rdc.h \
  /data/imx/zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi \
  /data/imx/modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8dvnlz-pinctrl.dtsi \
- /data/imx/modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi
+ /data/imx/modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi \
+ /data/imx/zmod/boards/imx8mp_evk_a53_tfa.overlay

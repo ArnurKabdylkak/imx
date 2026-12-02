@@ -8,3 +8,8 @@
 		};
 	};
 };
+
+/* см. zmod/boards/imx8mp_evk_a53_tfa.overlay */
+&rdc {
+	status = "disabled";
+};

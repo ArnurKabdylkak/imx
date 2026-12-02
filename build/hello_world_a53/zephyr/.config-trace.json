@@ -209,17 +209,6 @@
     ]
   ],
   [
-    "CONFIG_DT_HAS_NXP_RDC_ENABLED",
-    "n",
-    "bool",
-    "y",
-    "default",
-    [
-      "/data/imx/build/hello_world_a53/Kconfig/Kconfig.dts",
-      10408
-    ]
-  ],
-  [
     "CONFIG_DT_HAS_REALTEK_RTL8211F_ENABLED",
     "n",
     "bool",
@@ -234,89 +223,111 @@
     "CONFIG_INPUT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      27
+    ]
   ],
   [
     "CONFIG_WIFI",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      28
+    ]
   ],
   [
     "CONFIG_MAIN_STACK_SIZE",
     "y",
     "int",
     "4096",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/arch/arm64/core/Kconfig",
-      137
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      29
     ]
   ],
   [
     "CONFIG_REGULATOR",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      30
+    ]
   ],
   [
     "CONFIG_SYSTEM_WORKQUEUE_STACK_SIZE",
     "y",
     "int",
     "4096",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/arch/arm64/core/Kconfig",
-      154
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      31
     ]
   ],
   [
     "CONFIG_SPI",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      32
+    ]
   ],
   [
     "CONFIG_I2C",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      33
+    ]
   ],
   [
     "CONFIG_BT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      34
+    ]
   ],
   [
     "CONFIG_FPU",
     "y",
     "bool",
     "y",
-    "imply",
+    "assign",
     [
-      "CPU_CORTEX_A && ARM64"
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      35
     ]
   ],
   [
     "CONFIG_GPIO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      36
+    ]
   ],
   [
     "CONFIG_SERIAL",
@@ -325,41 +336,53 @@
     "y",
     "assign",
     [
-      "/data/imx/zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_a53_defconfig",
-      18
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      37
     ]
   ],
   [
     "CONFIG_SENSOR",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      38
+    ]
   ],
   [
     "CONFIG_MIPI_DSI",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      39
+    ]
   ],
   [
     "CONFIG_MEMC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      40
+    ]
   ],
   [
     "CONFIG_MODEM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      41
+    ]
   ],
   [
     "CONFIG_UART_INTERRUPT_DRIVEN",
@@ -368,17 +391,20 @@
     "y",
     "assign",
     [
-      "/data/imx/zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_a53_defconfig",
-      19
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      42
     ]
   ],
   [
     "CONFIG_GNSS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      43
+    ]
   ],
   [
     "CONFIG_NUM_IRQS",
@@ -396,10 +422,10 @@
     "y",
     "int",
     "8000000",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig",
-      760
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      45
     ]
   ],
   [
@@ -407,10 +433,10 @@
     "y",
     "int",
     "64",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/arch/Kconfig",
-      1432
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      46
     ]
   ],
   [
@@ -418,10 +444,10 @@
     "y",
     "int",
     "64",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/arch/Kconfig",
-      1463
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      47
     ]
   ],
   [
@@ -431,8 +457,8 @@
     "y",
     "assign",
     [
-      "/data/imx/zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_a53_defconfig",
-      10
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      48
     ]
   ],
   [
@@ -450,10 +476,10 @@
     "y",
     "int",
     "0",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/soc/nxp/imx/imx8m/Kconfig.defconfig.mimx8ml8_a53",
-      10
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      50
     ]
   ],
   [
@@ -461,10 +487,10 @@
     "y",
     "hex",
     "0x0",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/soc/nxp/imx/imx8m/Kconfig.defconfig.mimx8ml8_a53",
-      13
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      51
     ]
   ],
   [
@@ -472,10 +498,10 @@
     "y",
     "int",
     "1",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/smp/Kconfig",
-      15
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      52
     ]
   ],
   [
@@ -483,10 +509,10 @@
     "y",
     "hex",
     "0x800000",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig.vm",
-      67
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      53
     ]
   ],
   [
@@ -496,8 +522,8 @@
     "y",
     "assign",
     [
-      "/data/imx/zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_a53_defconfig",
-      25
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      54
     ]
   ],
   [
@@ -505,10 +531,10 @@
     "y",
     "int",
     "4096",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/arch/arm64/core/Kconfig",
-      140
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      55
     ]
   ],
   [
@@ -516,10 +542,10 @@
     "y",
     "int",
     "4096",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/arch/arm64/core/Kconfig",
-      147
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      56
     ]
   ],
   [
@@ -527,10 +553,10 @@
     "y",
     "int",
     "10000",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig",
-      731
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      57
     ]
   ],
   [
@@ -538,10 +564,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      783
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      58
     ]
   ],
   [
@@ -549,10 +575,10 @@
     "y",
     "hex",
     "0",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      169
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      59
     ]
   ],
   [
@@ -560,10 +586,10 @@
     "y",
     "string",
     "__start",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      244
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      60
     ]
   ],
   [
@@ -573,8 +599,8 @@
     "n",
     "assign",
     [
-      "/data/imx/zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_a53_defconfig",
-      15
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      61
     ]
   ],
   [
@@ -602,51 +628,66 @@
     "CONFIG_COUNTER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      64
+    ]
   ],
   [
     "CONFIG_SHARED_INTERRUPTS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      65
+    ]
   ],
   [
     "CONFIG_PM_DEVICE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      66
+    ]
   ],
   [
     "CONFIG_OTP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      67
+    ]
   ],
   [
     "CONFIG_NVMEM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      68
+    ]
   ],
   [
     "CONFIG_TICKLESS_KERNEL",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig",
-      1107
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      69
     ]
   ],
   [
@@ -654,72 +695,87 @@
     "y",
     "int",
     "30",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/drivers/clock_control/Kconfig",
-      30
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      70
     ]
   ],
   [
     "CONFIG_USE_DT_CODE_PARTITION",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      71
+    ]
   ],
   [
     "CONFIG_MULTI_LEVEL_INTERRUPTS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      72
+    ]
   ],
   [
     "CONFIG_NUM_METAIRQ_PRIORITIES",
     "y",
     "int",
     "0",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig",
-      112
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      73
     ]
   ],
   [
     "CONFIG_SRAM_SW_ISR_TABLE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      74
+    ]
   ],
   [
     "CONFIG_SYSTEM_CLOCK_HW_CYCLES_PER_SEC_RUNTIME_UPDATE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      75
+    ]
   ],
   [
     "CONFIG_POWER_DOMAIN",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      76
+    ]
   ],
   [
     "CONFIG_NUM_PREEMPT_PRIORITIES",
     "y",
     "int",
     "15",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig",
-      54
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      77
     ]
   ],
   [
@@ -748,54 +804,66 @@
     "CONFIG_BUILD_OUTPUT_HEX",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      80
+    ]
   ],
   [
     "CONFIG_GEN_IRQ_VECTOR_TABLE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      81
+    ]
   ],
   [
     "CONFIG_DYNAMIC_INTERRUPTS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      82
+    ]
   ],
   [
     "CONFIG_GEN_ISR_TABLES",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/arch/arm64/core/Kconfig",
-      302
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      83
     ]
   ],
   [
     "CONFIG_INIT_STACKS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      84
+    ]
   ],
   [
     "CONFIG_TIMESLICE_SIZE",
     "y",
     "int",
     "20",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig",
-      591
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      85
     ]
   ],
   [
@@ -803,10 +871,10 @@
     "y",
     "hex",
     "0",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      136
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      86
     ]
   ],
   [
@@ -814,37 +882,43 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig",
-      769
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      87
     ]
   ],
   [
     "CONFIG_BUILD_OUTPUT_S19",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      88
+    ]
   ],
   [
     "CONFIG_TIMER_READS_ITS_FREQUENCY_AT_RUNTIME",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      89
+    ]
   ],
   [
     "CONFIG_MAX_XLAT_TABLES",
     "y",
     "int",
     "8",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/arch/arm64/core/Kconfig",
-      426
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      90
     ]
   ],
   [
@@ -852,10 +926,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/arch/Kconfig",
-      1367
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      91
     ]
   ],
   [
@@ -872,49 +946,67 @@
     "CONFIG_FLASH",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      93
+    ]
   ],
   [
     "CONFIG_SYSTEM_TIMER_RESET_BY_LPM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      94
+    ]
   ],
   [
     "CONFIG_NXP_FW_LOADER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      95
+    ]
   ],
   [
     "CONFIG_NXP_RF_IMU",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      96
+    ]
   ],
   [
     "CONFIG_RESET",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      97
+    ]
   ],
   [
     "CONFIG_WUC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      98
+    ]
   ],
   [
     "CONFIG_MCUX_CORE_SUFFIX",
@@ -931,46 +1023,55 @@
     "CONFIG_MFD",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      100
+    ]
   ],
   [
     "CONFIG_CACHE",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/drivers/cache/Kconfig",
-      6
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      101
     ]
   ],
   [
     "CONFIG_LOG",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      102
+    ]
   ],
   [
     "CONFIG_NOCACHE_MEMORY",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      103
+    ]
   ],
   [
     "CONFIG_GIC_SAFE_CONFIG",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/soc/nxp/imx/imx8m/Kconfig.defconfig.mimx8ml8_a53",
-      17
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      104
     ]
   ],
   [
@@ -978,10 +1079,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/soc/nxp/imx/imx8m/Kconfig.defconfig.mimx8ml8_a53",
-      21
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      105
     ]
   ],
   [
@@ -989,92 +1090,110 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/soc/nxp/imx/imx8m/Kconfig.defconfig.mimx8ml8_a53",
-      23
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      106
     ]
   ],
   [
     "CONFIG_PM_CPU_OPS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      107
+    ]
   ],
   [
     "CONFIG_GIC_V3_RDIST_DMA_NONCOHERENT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      108
+    ]
   ],
   [
     "CONFIG_ARCH_SW_ISR_TABLE_ALIGN",
     "y",
     "int",
     "4",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/arch/Kconfig",
-      738
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      109
     ]
   ],
   [
     "CONFIG_ASSERT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      110
+    ]
   ],
   [
     "CONFIG_CBPRINTF_CONVERT_CHECK_PTR",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/lib/os/Kconfig.cbprintf",
-      170
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      111
     ]
   ],
   [
     "CONFIG_DEVICE_DEPS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      112
+    ]
   ],
   [
     "CONFIG_UART_USE_RUNTIME_CONFIGURE",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/drivers/serial/Kconfig",
-      59
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      113
     ]
   ],
   [
     "CONFIG_PINCTRL_KEEP_SLEEP_STATE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      114
+    ]
   ],
   [
     "CONFIG_SYSCON",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      115
+    ]
   ],
   [
     "CONFIG_CONSOLE",
@@ -1083,27 +1202,30 @@
     "y",
     "assign",
     [
-      "/data/imx/zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_a53_defconfig",
-      22
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      116
     ]
   ],
   [
     "CONFIG_WINSTREAM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      117
+    ]
   ],
   [
     "CONFIG_COMMON_LIBC_MALLOC_ARENA_SIZE",
     "y",
     "int",
     "16384",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/lib/libc/common/Kconfig",
-      61
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      118
     ]
   ],
   [
@@ -1111,19 +1233,22 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/arch/Kconfig",
-      700
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      119
     ]
   ],
   [
     "CONFIG_REBOOT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      120
+    ]
   ],
   [
     "CONFIG_GEN_IRQ_START_VECTOR",
@@ -1151,9 +1276,12 @@
     "CONFIG_SMP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      123
+    ]
   ],
   [
     "CONFIG_CPU_HAS_MMU",
@@ -1180,19 +1308,22 @@
     "CONFIG_BOOTLOADER_MCUBOOT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      126
+    ]
   ],
   [
     "CONFIG_KERNEL_MEM_POOL",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig",
-      673
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      127
     ]
   ],
   [
@@ -1200,29 +1331,32 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig",
-      14
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      128
     ]
   ],
   [
     "CONFIG_OUTPUT_DISASSEMBLY",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      129
+    ]
   ],
   [
     "CONFIG_LINKER_USE_RELAX",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      330
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      130
     ]
   ],
   [
@@ -1241,57 +1375,66 @@
     "y",
     "hex",
     "0",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig.vm",
-      47
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      132
     ]
   ],
   [
     "CONFIG_WATCHDOG",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      133
+    ]
   ],
   [
     "CONFIG_ICACHE",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/arch/Kconfig",
-      1374
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      134
     ]
   ],
   [
     "CONFIG_STATIC_INIT_GNU",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      135
+    ]
   ],
   [
     "CONFIG_BUILD_GAP_FILL_PATTERN",
     "y",
     "hex",
     "0xFF",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      760
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      136
     ]
   ],
   [
     "CONFIG_BUILD_ONLY_NO_BLOBS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      141
+    ]
   ],
   [
     "CONFIG_ZEPHYR_CMSIS_MODULE",
@@ -1341,11 +1484,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "/data/imx/zephyr/modules/hal_nxp/mcux/Kconfig.mcux",
-      110
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_HAS_MCUX_CACHE",
@@ -1371,41 +1511,56 @@
     "CONFIG_NXP_IEEE802154_MAC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      167
+    ]
   ],
   [
     "CONFIG_NXP_TRDC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      168
+    ]
   ],
   [
     "CONFIG_NXP_TRDC_1",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      169
+    ]
   ],
   [
     "CONFIG_NXP_MULTICORE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      170
+    ]
   ],
   [
     "CONFIG_RPMSGLITE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      171
+    ]
   ],
   [
     "CONFIG_ZEPHYR_LIBMETAL_MODULE",
@@ -1433,89 +1588,122 @@
     "CONFIG_LIBMETAL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      176
+    ]
   ],
   [
     "CONFIG_LVGL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      177
+    ]
   ],
   [
     "CONFIG_HAS_MEC_HAL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      178
+    ]
   ],
   [
     "CONFIG_HAS_MPFS_HAL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      179
+    ]
   ],
   [
     "CONFIG_HAS_MEC5_HAL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      180
+    ]
   ],
   [
     "CONFIG_OPENAMP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      181
+    ]
   ],
   [
     "CONFIG_MIPI_SYST_LIB",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      182
+    ]
   ],
   [
     "CONFIG_HAS_TELINK_DRIVERS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      183
+    ]
   ],
   [
     "CONFIG_MCUBOOT_BOOTUTIL_LIB",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      184
+    ]
   ],
   [
     "CONFIG_WIFI_NM_WPA_SUPPLICANT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      185
+    ]
   ],
   [
     "CONFIG_ACPI",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      262
+    ]
   ],
   [
     "CONFIG_BOARD",
@@ -1681,35 +1869,44 @@
     "CONFIG_HWINFO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      289
+    ]
   ],
   [
     "CONFIG_BUILD_OUTPUT_INFO_HEADER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      290
+    ]
   ],
   [
     "CONFIG_SHARED_MULTI_HEAP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      291
+    ]
   ],
   [
     "CONFIG_MMU_PAGE_SIZE",
     "y",
     "hex",
     "0x1000",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/arch/arm64/core/Kconfig",
-      353
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      292
     ]
   ],
   [
@@ -1802,25 +1999,31 @@
     "y",
     "assign",
     [
-      "/data/imx/zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_a53_defconfig",
-      4
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      307
     ]
   ],
   [
     "CONFIG_WAIT_AT_RESET_VECTOR",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      308
+    ]
   ],
   [
     "CONFIG_ARM64_FALLBACK_ON_RESERVED_CORES",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      309
+    ]
   ],
   [
     "CONFIG_ARMV8_A_NS",
@@ -1829,8 +2032,8 @@
     "y",
     "assign",
     [
-      "/data/imx/zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_a53_defconfig",
-      5
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      310
     ]
   ],
   [
@@ -1848,30 +2051,30 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/arch/arm64/core/Kconfig",
-      310
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      312
     ]
   ],
   [
     "CONFIG_ARM64_SET_VMPIDR_EL2",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      313
+    ]
   ],
   [
     "CONFIG_ARM64_PAGE_SIZE_4KB",
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "/data/imx/zephyr/arch/arm64/core/Kconfig",
-      334
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_ARM64_PAGE_SIZE_16KB",
@@ -1995,9 +2198,12 @@
     "CONFIG_ARM64_PMUV3",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      329
+    ]
   ],
   [
     "CONFIG_ARM64",
@@ -2023,17 +2229,23 @@
     "CONFIG_SEMIHOST",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      338
+    ]
   ],
   [
     "CONFIG_ARCH_HAS_WORD_GRANULAR_ACCESS_INSTR_MEM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      339
+    ]
   ],
   [
     "CONFIG_ARCH_SUPPORTS_ROM_OFFSET",
@@ -2050,19 +2262,22 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/arch/common/Kconfig",
-      43
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      341
     ]
   ],
   [
     "CONFIG_EXCEPTION_DUMP_HOOK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      342
+    ]
   ],
   [
     "CONFIG_ARM_PACBTI_STANDARD",
@@ -2117,11 +2332,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "/data/imx/zephyr/arch/common/Kconfig",
-      146
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_LITTLE_ENDIAN",
@@ -2149,10 +2361,10 @@
     "y",
     "int",
     "1024",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/arch/Kconfig",
-      310
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      352
     ]
   ],
   [
@@ -2160,53 +2372,65 @@
     "y",
     "hex",
     "0xc0000000",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/arch/Kconfig",
-      319
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      353
     ]
   ],
   [
     "CONFIG_USERSPACE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      354
+    ]
   ],
   [
     "CONFIG_NOINIT_SNIPPET_FIRST",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      355
+    ]
   ],
   [
     "CONFIG_STACK_GROWS_UP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      356
+    ]
   ],
   [
     "CONFIG_FRAME_POINTER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      357
+    ]
   ],
   [
     "CONFIG_ARCH_DEVICE_STATE_ALIGN",
     "y",
     "int",
     "4",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/arch/Kconfig",
-      675
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      362
     ]
   ],
   [
@@ -2214,11 +2438,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "/data/imx/zephyr/arch/Kconfig",
-      711
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_GEN_SW_ISR_TABLE_SWITCH",
@@ -2233,19 +2454,22 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/arch/Kconfig",
-      793
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      365
     ]
   ],
   [
     "CONFIG_SIMPLIFIED_EXCEPTION_CODES",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      366
+    ]
   ],
   [
     "CONFIG_ARCH_HAS_BIT_REV",
@@ -2472,29 +2696,30 @@
     "y",
     "bool",
     "y",
-    "imply",
+    "assign",
     [
-      "CPU_CORTEX_A && ARM64"
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      401
     ]
   ],
   [
     "CONFIG_CACHE_DOUBLEMAP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      407
+    ]
   ],
   [
     "CONFIG_ARCH_CACHE",
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "/data/imx/zephyr/arch/Kconfig",
-      1474
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_EXTERNAL_CACHE",
@@ -2520,10 +2745,10 @@
     "y",
     "int",
     "16",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig",
-      29
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      417
     ]
   ],
   [
@@ -2531,10 +2756,10 @@
     "y",
     "int",
     "0",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig",
-      72
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      418
     ]
   ],
   [
@@ -2564,46 +2789,52 @@
     "y",
     "int",
     "-128",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig",
-      101
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      421
     ]
   ],
   [
     "CONFIG_SCHED_DEADLINE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      422
+    ]
   ],
   [
     "CONFIG_THREAD_STACK_INFO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      423
+    ]
   ],
   [
     "CONFIG_THREAD_CUSTOM_DATA",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      424
+    ]
   ],
   [
     "CONFIG_SCHED_SIMPLE",
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "/data/imx/zephyr/kernel/Kconfig",
-      273
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_SCHED_SCALABLE",
@@ -2634,11 +2865,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "/data/imx/zephyr/kernel/Kconfig",
-      325
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_SEM_LOCK_STRIPES",
@@ -2656,96 +2884,120 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig",
-      380
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      435
     ]
   ],
   [
     "CONFIG_NONZERO_SPINLOCK_SIZE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      436
+    ]
   ],
   [
     "CONFIG_THREAD_MONITOR",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      442
+    ]
   ],
   [
     "CONFIG_THREAD_NAME",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      443
+    ]
   ],
   [
     "CONFIG_THREAD_RUNTIME_STATS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      444
+    ]
   ],
   [
     "CONFIG_THREAD_RUNTIME_STACK_SAFETY",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      445
+    ]
   ],
   [
     "CONFIG_OBJ_CORE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      448
+    ]
   ],
   [
     "CONFIG_WORKQUEUE_WORK_TIMEOUT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      449
+    ]
   ],
   [
     "CONFIG_SYSTEM_WORKQUEUE_PRIORITY",
     "y",
     "int",
     "-1",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig",
-      539
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      454
     ]
   ],
   [
     "CONFIG_SYSTEM_WORKQUEUE_NO_YIELD",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      455
+    ]
   ],
   [
     "CONFIG_SYSTEM_WORKQUEUE_WORK_TIMEOUT_MS",
     "y",
     "int",
     "0",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig",
-      557
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      456
     ]
   ],
   [
@@ -2763,10 +3015,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig",
-      583
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      468
     ]
   ],
   [
@@ -2774,99 +3026,120 @@
     "y",
     "int",
     "0",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig",
-      602
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      469
     ]
   ],
   [
     "CONFIG_TIMESLICE_PER_THREAD",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      470
+    ]
   ],
   [
     "CONFIG_TIMER_OBSERVER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      471
+    ]
   ],
   [
     "CONFIG_POLL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      477
+    ]
   ],
   [
     "CONFIG_MEM_SLAB_POINTER_VALIDATE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      478
+    ]
   ],
   [
     "CONFIG_MEM_SLAB_TRACE_MAX_UTILIZATION",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      479
+    ]
   ],
   [
     "CONFIG_NUM_MBOX_ASYNC_MSGS",
     "y",
     "int",
     "10",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig",
-      651
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      480
     ]
   ],
   [
     "CONFIG_EVENTS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      481
+    ]
   ],
   [
     "CONFIG_HEAP_MEM_POOL_SIZE",
     "y",
     "int",
     "0",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig",
-      683
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      482
     ]
   ],
   [
     "CONFIG_HEAP_MEM_POOL_IGNORE_MIN",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      483
+    ]
   ],
   [
     "CONFIG_TIMEOUT_64BIT",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig",
-      779
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      486
     ]
   ],
   [
@@ -2874,11 +3147,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "/data/imx/zephyr/kernel/Kconfig",
-      790
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_TIMEOUT_BACKEND_MINHEAP",
@@ -2917,10 +3187,10 @@
     "y",
     "int",
     "365",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig",
-      902
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      492
     ]
   ],
   [
@@ -2978,35 +3248,44 @@
     "CONFIG_DEVICE_MUTABLE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      515
+    ]
   ],
   [
     "CONFIG_DEVICE_DT_METADATA",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      516
+    ]
   ],
   [
     "CONFIG_DEVICE_DEINIT_SUPPORT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      517
+    ]
   ],
   [
     "CONFIG_KERNEL_INIT_PRIORITY_OBJECTS",
     "y",
     "int",
     "30",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig.device",
-      50
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      523
     ]
   ],
   [
@@ -3014,10 +3293,10 @@
     "y",
     "int",
     "35",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig.device",
-      58
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      524
     ]
   ],
   [
@@ -3025,10 +3304,10 @@
     "y",
     "int",
     "40",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig.device",
-      66
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      525
     ]
   ],
   [
@@ -3036,10 +3315,10 @@
     "y",
     "int",
     "50",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig.device",
-      72
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      526
     ]
   ],
   [
@@ -3047,10 +3326,10 @@
     "y",
     "int",
     "90",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig.device",
-      80
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      527
     ]
   ],
   [
@@ -3068,10 +3347,10 @@
     "y",
     "hex",
     "0xc0000000",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/kernel/Kconfig.vm",
-      18
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      534
     ]
   ],
   [
@@ -3098,17 +3377,23 @@
     "CONFIG_DEMAND_PAGING",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      541
+    ]
   ],
   [
     "CONFIG_FWARGS_HANDLER_HOOK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      548
+    ]
   ],
   [
     "CONFIG_SOC_PREP_HOOK",
@@ -3124,91 +3409,121 @@
     "CONFIG_ADC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      555
+    ]
   ],
   [
     "CONFIG_AUDIO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      556
+    ]
   ],
   [
     "CONFIG_AUXDISPLAY",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      557
+    ]
   ],
   [
     "CONFIG_BBRAM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      558
+    ]
   ],
   [
     "CONFIG_BIOMETRICS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      559
+    ]
   ],
   [
     "CONFIG_BUZZER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      560
+    ]
   ],
   [
     "CONFIG_CACHE_NRF_PATCH_LINEADDR",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      565
+    ]
   ],
   [
     "CONFIG_CAN",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      566
+    ]
   ],
   [
     "CONFIG_CHARGER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      567
+    ]
   ],
   [
     "CONFIG_CLOCK_CONTROL_FIXED_RATE_CLOCK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      568
+    ]
   ],
   [
     "CONFIG_CLOCK_CONTROL_NRF_ONOFF",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/drivers/clock_control/Kconfig.nrf",
-      15
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      569
     ]
   ],
   [
@@ -3216,37 +3531,43 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/drivers/clock_control/Kconfig.nxp",
-      6
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      570
     ]
   ],
   [
     "CONFIG_CLOCK_MONITOR",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      571
+    ]
   ],
   [
     "CONFIG_COMPARATOR",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      572
+    ]
   ],
   [
     "CONFIG_CONSOLE_INPUT_MAX_LINE_LEN",
     "y",
     "int",
     "128",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/drivers/console/Kconfig",
-      16
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      573
     ]
   ],
   [
@@ -3263,19 +3584,22 @@
     "CONFIG_CONSOLE_HANDLER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      575
+    ]
   ],
   [
     "CONFIG_CONSOLE_INIT_PRIORITY",
     "y",
     "int",
     "60",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/drivers/console/Kconfig",
-      37
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      576
     ]
   ],
   [
@@ -3285,278 +3609,371 @@
     "y",
     "assign",
     [
-      "/data/imx/zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_a53_defconfig",
-      23
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      577
     ]
   ],
   [
     "CONFIG_UART_CONSOLE_DEBUG_SERVER_HOOKS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      578
+    ]
   ],
   [
     "CONFIG_UART_CONSOLE_MCUMGR",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      579
+    ]
   ],
   [
     "CONFIG_JAILHOUSE_DEBUG_CONSOLE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      580
+    ]
   ],
   [
     "CONFIG_RAM_CONSOLE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      581
+    ]
   ],
   [
     "CONFIG_IPM_CONSOLE_SENDER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      582
+    ]
   ],
   [
     "CONFIG_IPM_CONSOLE_RECEIVER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      583
+    ]
   ],
   [
     "CONFIG_UART_MCUMGR",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      584
+    ]
   ],
   [
     "CONFIG_EFI_CONSOLE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      585
+    ]
   ],
   [
     "CONFIG_COREDUMP_DEVICE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      586
+    ]
   ],
   [
     "CONFIG_CRC_DRIVER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      587
+    ]
   ],
   [
     "CONFIG_CRYPTO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      588
+    ]
   ],
   [
     "CONFIG_DAC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      589
+    ]
   ],
   [
     "CONFIG_DAI",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      590
+    ]
   ],
   [
     "CONFIG_DALI",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      591
+    ]
   ],
   [
     "CONFIG_DEBUG_DRIVER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      592
+    ]
   ],
   [
     "CONFIG_DISK_DRIVERS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      593
+    ]
   ],
   [
     "CONFIG_DISPLAY",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      594
+    ]
   ],
   [
     "CONFIG_DMA",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      595
+    ]
   ],
   [
     "CONFIG_DP_DRIVER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      596
+    ]
   ],
   [
     "CONFIG_EDAC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      597
+    ]
   ],
   [
     "CONFIG_EEPROM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      598
+    ]
   ],
   [
     "CONFIG_ENTROPY_GENERATOR",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      599
+    ]
   ],
   [
     "CONFIG_ESPI",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      600
+    ]
   ],
   [
     "CONFIG_MDIO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      601
+    ]
   ],
   [
     "CONFIG_ARM_SCMI",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      606
+    ]
   ],
   [
     "CONFIG_FLASH_FILL_GENERIC_IMPLEMENTATION",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/drivers/flash/Kconfig",
-      72
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      609
     ]
   ],
   [
     "CONFIG_FPGA",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      610
+    ]
   ],
   [
     "CONFIG_FUEL_GAUGE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      611
+    ]
   ],
   [
     "CONFIG_HAPTICS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      612
+    ]
   ],
   [
     "CONFIG_HWSPINLOCK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      613
+    ]
   ],
   [
     "CONFIG_I2S",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      614
+    ]
   ],
   [
     "CONFIG_I3C",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      615
+    ]
   ],
   [
     "CONFIG_INTC_INIT_PRIORITY",
     "y",
     "int",
     "40",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/drivers/interrupt_controller/Kconfig",
-      45
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      620
     ]
   ],
   [
@@ -3595,137 +4012,188 @@
     "CONFIG_GIC_V3_ITS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      624
+    ]
   ],
   [
     "CONFIG_IPM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      627
+    ]
   ],
   [
     "CONFIG_LED",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      628
+    ]
   ],
   [
     "CONFIG_LED_STRIP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      629
+    ]
   ],
   [
     "CONFIG_LIN",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      630
+    ]
   ],
   [
     "CONFIG_LORA",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      631
+    ]
   ],
   [
     "CONFIG_MBOX",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      632
+    ]
   ],
   [
     "CONFIG_MIPI_DBI",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      633
+    ]
   ],
   [
     "CONFIG_NXP_INPUTMUX",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      644
+    ]
   ],
   [
     "CONFIG_MM_DRV",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      647
+    ]
   ],
   [
     "CONFIG_MSPI",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      648
+    ]
   ],
   [
     "CONFIG_MUX",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      649
+    ]
   ],
   [
     "CONFIG_NET_DRIVERS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      650
+    ]
   ],
   [
     "CONFIG_OPAMP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      651
+    ]
   ],
   [
     "CONFIG_PCIE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      652
+    ]
   ],
   [
     "CONFIG_PCIE_ENDPOINT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      653
+    ]
   ],
   [
     "CONFIG_PECI",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      654
+    ]
   ],
   [
     "CONFIG_PINCTRL",
@@ -3741,108 +4209,144 @@
     "CONFIG_PINCTRL_DYNAMIC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      656
+    ]
   ],
   [
     "CONFIG_PINCTRL_IMX",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/drivers/pinctrl/Kconfig.imx",
-      7
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      657
     ]
   ],
   [
     "CONFIG_PINCTRL_MCHP_COMMON",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      658
+    ]
   ],
   [
     "CONFIG_PINCTRL_NPCX_EX",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      659
+    ]
   ],
   [
     "CONFIG_PS2",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      660
+    ]
   ],
   [
     "CONFIG_PSI5",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      661
+    ]
   ],
   [
     "CONFIG_PTP_CLOCK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      662
+    ]
   ],
   [
     "CONFIG_PULSE_IO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      663
+    ]
   ],
   [
     "CONFIG_PWM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      664
+    ]
   ],
   [
     "CONFIG_RETAINED_MEM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      665
+    ]
   ],
   [
     "CONFIG_RTC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      666
+    ]
   ],
   [
     "CONFIG_SDHC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      667
+    ]
   ],
   [
     "CONFIG_SENT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      668
+    ]
   ],
   [
     "CONFIG_SERIAL_HAS_DRIVER",
@@ -3869,94 +4373,121 @@
     "y",
     "int",
     "50",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/drivers/serial/Kconfig",
-      36
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      675
     ]
   ],
   [
     "CONFIG_UART_LINE_CTRL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      676
+    ]
   ],
   [
     "CONFIG_UART_DRV_CMD",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      677
+    ]
   ],
   [
     "CONFIG_UART_WIDE_DATA",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      678
+    ]
   ],
   [
     "CONFIG_UART_ASYNC_RX_HELPER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      679
+    ]
   ],
   [
     "CONFIG_UART_MCUX_IUART",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/drivers/serial/Kconfig.mcux_iuart",
-      8
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      684
     ]
   ],
   [
     "CONFIG_UART_NPCX_FIFO_EX",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      685
+    ]
   ],
   [
     "CONFIG_ARM_SIP_SVC_DRIVER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      686
+    ]
   ],
   [
     "CONFIG_SMBUS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      687
+    ]
   ],
   [
     "CONFIG_STEPPER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      688
+    ]
   ],
   [
     "CONFIG_TIMEAWARE_GPIO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      689
+    ]
   ],
   [
     "CONFIG_TIMER_HAS_64BIT_CYCLE_COUNTER",
@@ -3972,19 +4503,22 @@
     "CONFIG_SYSTEM_CLOCK_SLOPPY_IDLE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      695
+    ]
   ],
   [
     "CONFIG_SYSTEM_CLOCK_INIT_PRIORITY",
     "y",
     "int",
     "0",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/drivers/timer/Kconfig",
-      60
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      696
     ]
   ],
   [
@@ -4001,145 +4535,199 @@
     "CONFIG_ARM_ARCH_TIMER_ERRATUM_740657",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      698
+    ]
   ],
   [
     "CONFIG_UAOL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      701
+    ]
   ],
   [
     "CONFIG_USB_BC12",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      702
+    ]
   ],
   [
     "CONFIG_UDC_DRIVER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      703
+    ]
   ],
   [
     "CONFIG_UHC_DRIVER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      704
+    ]
   ],
   [
     "CONFIG_UVB",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      705
+    ]
   ],
   [
     "CONFIG_USB_DEVICE_DRIVER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      706
+    ]
   ],
   [
     "CONFIG_USBC_TCPC_DRIVER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      713
+    ]
   ],
   [
     "CONFIG_USBC_VBUS_DRIVER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      714
+    ]
   ],
   [
     "CONFIG_USBC_PPC_DRIVER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      715
+    ]
   ],
   [
     "CONFIG_VIDEO_DRIVERS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      716
+    ]
   ],
   [
     "CONFIG_VIRTIO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      717
+    ]
   ],
   [
     "CONFIG_VIRTUALIZATION",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      718
+    ]
   ],
   [
     "CONFIG_W1",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      719
+    ]
   ],
   [
     "CONFIG_TEE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      720
+    ]
   ],
   [
     "CONFIG_REQUIRES_FULL_LIBC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      723
+    ]
   ],
   [
     "CONFIG_REQUIRES_FLOAT_PRINTF",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      724
+    ]
   ],
   [
     "CONFIG_LIBC_ALLOW_LESS_THAN_64BIT_TIME",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      725
+    ]
   ],
   [
     "CONFIG_FULL_LIBC_SUPPORTED",
@@ -4186,11 +4774,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "/data/imx/zephyr/lib/libc/Kconfig",
-      81
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_EXTERNAL_LIBC",
@@ -4214,17 +4799,23 @@
     "CONFIG_COMMON_LIBC_ASCTIME_R",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      737
+    ]
   ],
   [
     "CONFIG_COMMON_LIBC_CTIME_R",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      738
+    ]
   ],
   [
     "CONFIG_COMMON_LIBC_TIME",
@@ -4241,9 +4832,10 @@
     "y",
     "bool",
     "y",
-    "imply",
+    "assign",
     [
-      "PICOLIBC && PICOLIBC_SUPPORTED && <choice LIBC_IMPLEMENTATION>"
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      740
     ]
   ],
   [
@@ -4251,10 +4843,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/lib/libc/common/Kconfig",
-      88
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      741
     ]
   ],
   [
@@ -4262,19 +4854,22 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/lib/libc/common/Kconfig",
-      97
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      742
     ]
   ],
   [
     "CONFIG_COMMON_LIBC_REMOVE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      743
+    ]
   ],
   [
     "CONFIG_LIBC_ERRNO",
@@ -4291,10 +4886,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/lib/libc/common/Kconfig",
-      132
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      745
     ]
   ],
   [
@@ -4302,18 +4897,15 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "/data/imx/zephyr/lib/libc/picolibc/Kconfig",
-      9
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_PICOLIBC_IO_FLOAT",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     null
   ],
   [
@@ -4321,10 +4913,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/lib/libc/Kconfig",
-      173
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      748
     ]
   ],
   [
@@ -4342,87 +4934,111 @@
     "CONFIG_CPP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      755
+    ]
   ],
   [
     "CONFIG_SYS_HASH_FUNC32",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      765
+    ]
   ],
   [
     "CONFIG_SYS_HASH_MAP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      771
+    ]
   ],
   [
     "CONFIG_SYS_HEAP_VALIDATE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      777
+    ]
   ],
   [
     "CONFIG_SYS_HEAP_STRESS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      778
+    ]
   ],
   [
     "CONFIG_SYS_HEAP_INFO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      779
+    ]
   ],
   [
     "CONFIG_SYS_HEAP_ALLOC_LOOPS",
     "y",
     "int",
     "3",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/lib/heap/Kconfig",
-      36
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      780
     ]
   ],
   [
     "CONFIG_SYS_HEAP_RUNTIME_STATS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      781
+    ]
   ],
   [
     "CONFIG_SYS_HEAP_ARRAY_SIZE",
     "y",
     "int",
     "0",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/lib/heap/Kconfig",
-      57
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      782
     ]
   ],
   [
     "CONFIG_SYS_HEAP_LISTENER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      783
+    ]
   ],
   [
     "CONFIG_SYS_HEAP_HARDENING_NONE",
@@ -4437,11 +5053,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "/data/imx/zephyr/lib/heap/Kconfig",
-      84
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_SYS_HEAP_HARDENING_MODERATE",
@@ -4482,99 +5095,132 @@
     "CONFIG_SYS_HEAP_KASAN",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      790
+    ]
   ],
   [
     "CONFIG_MULTI_HEAP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      791
+    ]
   ],
   [
     "CONFIG_SYS_HEAP_STATS_LOGGING",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      792
+    ]
   ],
   [
     "CONFIG_SYS_MEM_BLOCKS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      798
+    ]
   ],
   [
     "CONFIG_MIDI2_UMP_STREAM_RESPONDER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      804
+    ]
   ],
   [
     "CONFIG_NET_BUF",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      807
+    ]
   ],
   [
     "CONFIG_ZVFS_OPEN_IGNORE_MIN",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      812
+    ]
   ],
   [
     "CONFIG_PRINTK_SYNC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      813
+    ]
   ],
   [
     "CONFIG_MPSC_PBUF",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      814
+    ]
   ],
   [
     "CONFIG_SPSC_PBUF",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      815
+    ]
   ],
   [
     "CONFIG_RESET_ON_FATAL_ERROR",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      816
+    ]
   ],
   [
     "CONFIG_BOOT_BANNER",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/lib/os/Kconfig",
-      154
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      817
     ]
   ],
   [
@@ -4582,10 +5228,10 @@
     "y",
     "string",
     "Booting Zephyr OS build",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/lib/os/Kconfig",
-      162
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      818
     ]
   ],
   [
@@ -4593,35 +5239,44 @@
     "y",
     "int",
     "0",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/lib/os/Kconfig",
-      169
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      819
     ]
   ],
   [
     "CONFIG_BOOT_CLEAR_SCREEN",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      820
+    ]
   ],
   [
     "CONFIG_BOOTARGS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      821
+    ]
   ],
   [
     "CONFIG_BOOT_FDT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      822
+    ]
   ],
   [
     "CONFIG_ATOMIC_OPERATIONS_BUILTIN",
@@ -4638,11 +5293,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "/data/imx/zephyr/lib/os/Kconfig.cbprintf",
-      6
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_CBPRINTF_NANO",
@@ -4657,11 +5309,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "/data/imx/zephyr/lib/os/Kconfig.cbprintf",
-      29
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_CBPRINTF_REDUCED_INTEGRAL",
@@ -4676,110 +5325,140 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/lib/os/Kconfig.cbprintf",
-      68
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      834
     ]
   ],
   [
     "CONFIG_CBPRINTF_FP_A_SUPPORT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      835
+    ]
   ],
   [
     "CONFIG_CBPRINTF_LIBC_SUBSTS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      836
+    ]
   ],
   [
     "CONFIG_CBPRINTF_PACKAGE_LONGDOUBLE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      837
+    ]
   ],
   [
     "CONFIG_CBPRINTF_STATIC_PACKAGE_CHECK_ALIGNMENT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      838
+    ]
   ],
   [
     "CONFIG_ZVFS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      839
+    ]
   ],
   [
     "CONFIG_CPU_LOAD",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      840
+    ]
   ],
   [
     "CONFIG_CPU_LOAD_METRIC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      841
+    ]
   ],
   [
     "CONFIG_SMF",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      844
+    ]
   ],
   [
     "CONFIG_LIBGCC_RTLIB",
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "/data/imx/zephyr/lib/runtime/Kconfig",
-      13
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_JSON_LIBRARY",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      850
+    ]
   ],
   [
     "CONFIG_RING_BUFFER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      851
+    ]
   ],
   [
     "CONFIG_RING_BUFFER_LARGE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      852
+    ]
   ],
   [
     "CONFIG_NOTIFY",
@@ -4795,9 +5474,12 @@
     "CONFIG_BASE64",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      854
+    ]
   ],
   [
     "CONFIG_ONOFF",
@@ -4813,17 +5495,23 @@
     "CONFIG_UTF8",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      856
+    ]
   ],
   [
     "CONFIG_COBS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      857
+    ]
   ],
   [
     "CONFIG_GETOPT",
@@ -4839,132 +5527,177 @@
     "CONFIG_GETOPT_LONG",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      859
+    ]
   ],
   [
     "CONFIG_TIMEUTIL_APPLY_SKEW",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/lib/utils/Kconfig",
-      132
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      860
     ]
   ],
   [
     "CONFIG_UUID",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      863
+    ]
   ],
   [
     "CONFIG_WORD_GRANULAR_ACCESS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      864
+    ]
   ],
   [
     "CONFIG_MIN_HEAP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      865
+    ]
   ],
   [
     "CONFIG_FIDO2",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      875
+    ]
   ],
   [
     "CONFIG_CONSOLE_SUBSYS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      883
+    ]
   ],
   [
     "CONFIG_CPU_FREQ",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      884
+    ]
   ],
   [
     "CONFIG_CRC",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      885
+    ]
   ],
   [
     "CONFIG_DAP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      886
+    ]
   ],
   [
     "CONFIG_THREAD_ANALYZER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      891
+    ]
   ],
   [
     "CONFIG_DEBUG",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      897
+    ]
   ],
   [
     "CONFIG_UBSAN",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      898
+    ]
   ],
   [
     "CONFIG_STACK_USAGE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      899
+    ]
   ],
   [
     "CONFIG_CALLGRAPH_INFO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      900
+    ]
   ],
   [
     "CONFIG_STACK_SENTINEL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      901
+    ]
   ],
   [
     "CONFIG_PRINTK",
@@ -4981,94 +5714,121 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/subsys/debug/Kconfig",
-      173
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      903
     ]
   ],
   [
     "CONFIG_OVERRIDE_FRAME_POINTER_DEFAULT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      904
+    ]
   ],
   [
     "CONFIG_DEBUG_THREAD_INFO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      905
+    ]
   ],
   [
     "CONFIG_DEBUG_COREDUMP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      906
+    ]
   ],
   [
     "CONFIG_SYMTAB",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      907
+    ]
   ],
   [
     "CONFIG_ASSERT_LEVEL",
     "y",
     "int",
     "2",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/subsys/debug/zassert/Kconfig",
-      17
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      908
     ]
   ],
   [
     "CONFIG_FORCE_NO_ASSERT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      909
+    ]
   ],
   [
     "CONFIG_ASSERT_VERBOSE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      910
+    ]
   ],
   [
     "CONFIG_ASSERT_NO_FILE_INFO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      911
+    ]
   ],
   [
     "CONFIG_ASSERT_NO_COND_INFO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      912
+    ]
   ],
   [
     "CONFIG_ASSERT_NO_MSG_INFO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      913
+    ]
   ],
   [
     "CONFIG_ASSERT_MODULE_DEFAULT_LEVEL",
@@ -5085,233 +5845,320 @@
     "CONFIG_ASSERT_TEST",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      915
+    ]
   ],
   [
     "CONFIG_MIPI_STP_DECODER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      918
+    ]
   ],
   [
     "CONFIG_CS_TRACE_DEFMT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      919
+    ]
   ],
   [
     "CONFIG_DISK_ACCESS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      920
+    ]
   ],
   [
     "CONFIG_DSP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      921
+    ]
   ],
   [
     "CONFIG_EMUL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      922
+    ]
   ],
   [
     "CONFIG_CHARACTER_FRAMEBUFFER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      923
+    ]
   ],
   [
     "CONFIG_FILE_SYSTEM_LIB_LINK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      928
+    ]
   ],
   [
     "CONFIG_FILE_SYSTEM",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      929
+    ]
   ],
   [
     "CONFIG_GNSS_RTK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      932
+    ]
   ],
   [
     "CONFIG_INSTRUMENTATION",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      933
+    ]
   ],
   [
     "CONFIG_RPMSG_SERVICE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      938
+    ]
   ],
   [
     "CONFIG_IPC_SERVICE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      939
+    ]
   ],
   [
     "CONFIG_OPENAMP_RSC_TABLE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      940
+    ]
   ],
   [
     "CONFIG_JWT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      943
+    ]
   ],
   [
     "CONFIG_ZMS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      948
+    ]
   ],
   [
     "CONFIG_LLEXT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      951
+    ]
   ],
   [
     "CONFIG_LLEXT_EDK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      952
+    ]
   ],
   [
     "CONFIG_LOG_OUTPUT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      957
+    ]
   ],
   [
     "CONFIG_MEM_ATTR",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      960
+    ]
   ],
   [
     "CONFIG_EC_HOST_CMD",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      969
+    ]
   ],
   [
     "CONFIG_OSDP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      972
+    ]
   ],
   [
     "CONFIG_MODBUS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      975
+    ]
   ],
   [
     "CONFIG_MODEM_MODULES",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      976
+    ]
   ],
   [
     "CONFIG_MPIPE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      977
+    ]
   ],
   [
     "CONFIG_NETWORKING",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      982
+    ]
   ],
   [
     "CONFIG_PM_POLICY_LATENCY_STANDALONE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      988
+    ]
   ],
   [
     "CONFIG_MCTP",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      994
+    ]
   ],
   [
     "CONFIG_POSIX_API",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1004
+    ]
   ],
   [
     "CONFIG_POSIX_AEP_CHOICE_NONE",
@@ -5326,11 +6173,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "/data/imx/zephyr/subsys/portability/posix/Kconfig.profile",
-      23
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_POSIX_AEP_CHOICE_BASE",
@@ -5406,279 +6250,375 @@
     "CONFIG_POSIX_SYSTEM_INTERFACES",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1021
+    ]
   ],
   [
     "CONFIG_EVENTFD",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1024
+    ]
   ],
   [
     "CONFIG_PRECISION_TIMING",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1027
+    ]
   ],
   [
     "CONFIG_PROFILING",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1028
+    ]
   ],
   [
     "CONFIG_TEST_RANDOM_GENERATOR",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1033
+    ]
   ],
   [
     "CONFIG_TIMER_RANDOM_INITIAL_STATE",
     "y",
     "int",
     "123456789",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/subsys/random/Kconfig",
-      34
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1034
     ]
   ],
   [
     "CONFIG_CSPRNG_NEEDED",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1035
+    ]
   ],
   [
     "CONFIG_RTIO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1038
+    ]
   ],
   [
     "CONFIG_MMC_STACK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1043
+    ]
   ],
   [
     "CONFIG_SDMMC_STACK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1044
+    ]
   ],
   [
     "CONFIG_SDIO_STACK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1045
+    ]
   ],
   [
     "CONFIG_SECURE_STORAGE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1048
+    ]
   ],
   [
     "CONFIG_SETTINGS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1049
+    ]
   ],
   [
     "CONFIG_SHELL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1050
+    ]
   ],
   [
     "CONFIG_STATS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1051
+    ]
   ],
   [
     "CONFIG_STREAM_FLASH",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1056
+    ]
   ],
   [
     "CONFIG_TASK_WDT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1059
+    ]
   ],
   [
     "CONFIG_ZTEST",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1064
+    ]
   ],
   [
     "CONFIG_ZTEST_MOCKING",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1065
+    ]
   ],
   [
     "CONFIG_ZTRESS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1066
+    ]
   ],
   [
     "CONFIG_ZTEST_BENCHMARK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1071
+    ]
   ],
   [
     "CONFIG_TEST",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1074
+    ]
   ],
   [
     "CONFIG_TEST_USERSPACE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1075
+    ]
   ],
   [
     "CONFIG_FORCE_COVERAGE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1081
+    ]
   ],
   [
     "CONFIG_COVERAGE_DUMP_PATH_EXCLUDE",
     "y",
     "string",
     "",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/subsys/testsuite/Kconfig.coverage",
-      96
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1082
     ]
   ],
   [
     "CONFIG_TIMING_FUNCTIONS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1085
+    ]
   ],
   [
     "CONFIG_TRACING",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1086
+    ]
   ],
   [
     "CONFIG_USB_DEVICE_STACK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1087
+    ]
   ],
   [
     "CONFIG_USB_DEVICE_STACK_NEXT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1088
+    ]
   ],
   [
     "CONFIG_USB_HOST_STACK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1089
+    ]
   ],
   [
     "CONFIG_USBC_STACK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1090
+    ]
   ],
   [
     "CONFIG_VIDEO",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1091
+    ]
   ],
   [
     "CONFIG_ZBUS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1092
+    ]
   ],
   [
     "CONFIG_MODULES",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1093
+    ]
   ],
   [
     "CONFIG_TOOLCHAIN_ZEPHYR_1_0",
@@ -5737,11 +6677,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      62
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_LINKER_ORPHAN_SECTION_ERROR",
@@ -5756,10 +6693,10 @@
     "y",
     "hex",
     "0",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      149
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1111
     ]
   ],
   [
@@ -5767,10 +6704,10 @@
     "y",
     "hex",
     "0",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      185
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1112
     ]
   ],
   [
@@ -5789,46 +6726,52 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      200
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_HAVE_CUSTOM_LINKER_SCRIPT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1115
+    ]
   ],
   [
     "CONFIG_LINKER_SORT_BY_ALIGNMENT",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      250
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1116
     ]
   ],
   [
     "CONFIG_LINKER_USE_BOOT_SECTION",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1121
+    ]
   ],
   [
     "CONFIG_LINKER_LAST_SECTION_ID",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1122
+    ]
   ],
   [
     "CONFIG_LINKER_ITERABLE_SUBALIGN",
@@ -5846,11 +6789,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      384
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_STD_C23",
@@ -5874,36 +6814,42 @@
     "CONFIG_GNU_C_EXTENSIONS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1134
+    ]
   ],
   [
     "CONFIG_CODING_GUIDELINE_CHECK",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1135
+    ]
   ],
   [
     "CONFIG_COMPILER_FREESTANDING",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1136
+    ]
   ],
   [
     "CONFIG_SIZE_OPTIMIZATIONS",
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      463
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_SIZE_OPTIMIZATIONS_AGGRESSIVE",
@@ -5941,43 +6887,55 @@
     "CONFIG_COMPILER_WARNINGS_AS_ERRORS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1142
+    ]
   ],
   [
     "CONFIG_DEPRECATED_KCONFIGS_AS_ERRORS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1143
+    ]
   ],
   [
     "CONFIG_DEPRECATION_TEST",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1144
+    ]
   ],
   [
     "CONFIG_COMPILER_SAVE_TEMPS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1145
+    ]
   ],
   [
     "CONFIG_COMPILER_TRACK_MACRO_EXPANSION",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      549
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1146
     ]
   ],
   [
@@ -5985,10 +6943,10 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      557
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1147
     ]
   ],
   [
@@ -6004,11 +6962,8 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      564
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_FORTIFY_SOURCE_RUN_TIME",
@@ -6022,17 +6977,23 @@
     "CONFIG_COMPILER_OPT",
     "y",
     "string",
-    null,
-    "unset",
-    null
+    "",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1151
+    ]
   ],
   [
     "CONFIG_MISRA_SANE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1152
+    ]
   ],
   [
     "CONFIG_TOOLCHAIN_SUPPORTS_VLA_IN_STATEMENTS",
@@ -6060,20 +7021,20 @@
     "CONFIG_SCOPE_CLEANUP_HELPERS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1155
+    ]
   ],
   [
     "CONFIG_COMPILER_CODEGEN_VLIW_AUTO",
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      636
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_COMPILER_CODEGEN_VLIW_ENABLED",
@@ -6112,21 +7073,18 @@
     "y",
     "bool",
     "y",
-    "default",
-    [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      667
-    ]
+    "assign",
+    null
   ],
   [
     "CONFIG_KERNEL_BIN_NAME",
     "y",
     "string",
     "zephyr",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      691
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1173
     ]
   ],
   [
@@ -6134,144 +7092,186 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      697
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1174
     ]
   ],
   [
     "CONFIG_OUTPUT_SYMBOLS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1175
+    ]
   ],
   [
     "CONFIG_OUTPUT_PRINT_MEMORY_USAGE",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      739
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1176
     ]
   ],
   [
     "CONFIG_CLEANUP_INTERMEDIATE_FILES",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1177
+    ]
   ],
   [
     "CONFIG_BUILD_OUTPUT_HEX_GAP_FILL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1178
+    ]
   ],
   [
     "CONFIG_BUILD_OUTPUT_EXE",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1179
+    ]
   ],
   [
     "CONFIG_BUILD_OUTPUT_S19_GAP_FILL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1180
+    ]
   ],
   [
     "CONFIG_BUILD_OUTPUT_VERILOG",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1181
+    ]
   ],
   [
     "CONFIG_BUILD_OUTPUT_UF2",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1182
+    ]
   ],
   [
     "CONFIG_BUILD_OUTPUT_MOT",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1183
+    ]
   ],
   [
     "CONFIG_BUILD_OUTPUT_STRIPPED",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1184
+    ]
   ],
   [
     "CONFIG_BUILD_OUTPUT_COMPRESS_DEBUG_SECTIONS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1185
+    ]
   ],
   [
     "CONFIG_BUILD_ALIGN_LMA",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1186
+    ]
   ],
   [
     "CONFIG_APPLICATION_DEFINED_SYSCALL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1187
+    ]
   ],
   [
     "CONFIG_MAKEFILE_EXPORTS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1188
+    ]
   ],
   [
     "CONFIG_BUILD_OUTPUT_META",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1189
+    ]
   ],
   [
     "CONFIG_BUILD_OUTPUT_STRIP_PATHS",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      989
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1190
     ]
   ],
   [
@@ -6279,72 +7279,87 @@
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      1003
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1191
     ]
   ],
   [
     "CONFIG_EMIT_ALL_SYSCALLS",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1192
+    ]
   ],
   [
     "CONFIG_WARN_DEPRECATED",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      1035
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1195
     ]
   ],
   [
     "CONFIG_WARN_EXPERIMENTAL",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1196
+    ]
   ],
   [
     "CONFIG_ENFORCE_ZEPHYR_STDINT",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      1071
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1197
     ]
   ],
   [
     "CONFIG_IS_BOOTLOADER",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1203
+    ]
   ],
   [
     "CONFIG_BOOTLOADER_BOSSA",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1204
+    ]
   ],
   [
     "CONFIG_LEGACY_GENERATED_INCLUDE_PATH",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "n",
+    "assign",
+    [
+      "/data/imx/build/hello_world_a53/zephyr/.config",
+      1210
+    ]
   ]
 ]

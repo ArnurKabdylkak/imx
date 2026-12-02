@@ -94,3 +94,8 @@
 &dram {
 	reg = <0xc0000000 DT_SIZE_M(16)>;
 };
+
+/* см. zmod/boards/imx8mp_evk_a53_tfa.overlay */
+&rdc {
+	status = "disabled";
+};

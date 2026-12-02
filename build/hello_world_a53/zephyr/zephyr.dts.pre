@@ -3308,4 +3308,15 @@
  nxp,prescaler = <512>;
 };
 # 0 "<command-line>" 2
+# 1 "/data/imx/zmod/boards/imx8mp_evk_a53_tfa.overlay" 1
+
+
+
+
+
+
+&rdc {
+ status = "disabled";
+};
+# 0 "<command-line>" 2
 # 1 "/data/imx/zephyr/misc/empty_file.c"

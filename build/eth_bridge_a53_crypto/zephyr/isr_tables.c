@@ -36,7 +36,7 @@ const struct _isr_table_entry __sw_isr_table _sw_isr_table[240] = {
 	{(const void *)0x0, (ISR)z_irq_spurious}, /* 24 */
 	{(const void *)0x0, (ISR)z_irq_spurious}, /* 25 */
 	{(const void *)0x0, (ISR)z_irq_spurious}, /* 26 */
-	{(const void *)0x0, (ISR)0xc0024b80}, /* 27 */
+	{(const void *)0x0, (ISR)0xc0032ab0}, /* 27 */
 	{(const void *)0x0, (ISR)z_irq_spurious}, /* 28 */
 	{(const void *)0x0, (ISR)z_irq_spurious}, /* 29 */
 	{(const void *)0x0, (ISR)z_irq_spurious}, /* 30 */
@@ -70,7 +70,7 @@ const struct _isr_table_entry __sw_isr_table _sw_isr_table[240] = {
 	{(const void *)0x0, (ISR)z_irq_spurious}, /* 58 */
 	{(const void *)0x0, (ISR)z_irq_spurious}, /* 59 */
 	{(const void *)0x0, (ISR)z_irq_spurious}, /* 60 */
-	{(const void *)0xc00331f0, (ISR)0xc0024648}, /* 61 */
+	{(const void *)0xc0042200, (ISR)0xc0032460}, /* 61 */
 	{(const void *)0x0, (ISR)z_irq_spurious}, /* 62 */
 	{(const void *)0x0, (ISR)z_irq_spurious}, /* 63 */
 	{(const void *)0x0, (ISR)z_irq_spurious}, /* 64 */
@@ -161,7 +161,7 @@ const struct _isr_table_entry __sw_isr_table _sw_isr_table[240] = {
 	{(const void *)0x0, (ISR)z_irq_spurious}, /* 149 */
 	{(const void *)0x0, (ISR)z_irq_spurious}, /* 150 */
 	{(const void *)0x0, (ISR)z_irq_spurious}, /* 151 */
-	{(const void *)0xc00333f0, (ISR)0xc0028a90}, /* 152 */
+	{(const void *)0xc0042440, (ISR)0xc00375e0}, /* 152 */
 	{(const void *)0x0, (ISR)z_irq_spurious}, /* 153 */
 	{(const void *)0x0, (ISR)z_irq_spurious}, /* 154 */
 	{(const void *)0x0, (ISR)z_irq_spurious}, /* 155 */
@@ -176,7 +176,7 @@ const struct _isr_table_entry __sw_isr_table _sw_isr_table[240] = {
 	{(const void *)0x0, (ISR)z_irq_spurious}, /* 164 */
 	{(const void *)0x0, (ISR)z_irq_spurious}, /* 165 */
 	{(const void *)0x0, (ISR)z_irq_spurious}, /* 166 */
-	{(const void *)0xc0033430, (ISR)0xc00280e0}, /* 167 */
+	{(const void *)0xc0042480, (ISR)0xc0036a50}, /* 167 */
 	{(const void *)0x0, (ISR)z_irq_spurious}, /* 168 */
 	{(const void *)0x0, (ISR)z_irq_spurious}, /* 169 */
 	{(const void *)0x0, (ISR)z_irq_spurious}, /* 170 */

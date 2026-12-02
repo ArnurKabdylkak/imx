@@ -1,0 +1,19 @@
+diff --git a/drivers/ethernet/dwc_mac/eth_dwc_ether_qos_core.c b/drivers/ethernet/dwc_mac/eth_dwc_ether_qos_core.c
+index a34328f49..83510fc02 100644
+--- a/drivers/ethernet/dwc_mac/eth_dwc_ether_qos_core.c
++++ b/drivers/ethernet/dwc_mac/eth_dwc_ether_qos_core.c
+@@ -878,8 +878,13 @@ int dwmac_probe(const struct device *dev)
+ 	memset(p->tx_descs, 0, NB_TX_DESCS * sizeof(struct dwmac_dma_desc));
+ 	memset(p->rx_descs, 0, NB_RX_DESCS * sizeof(struct dwmac_dma_desc));
+ 
++	/*
++	 * OSF: start fetching the next frame before the status of the previous
++	 * one is written back, otherwise back-to-back frames leave gaps on the
++	 * wire (Linux stmmac sets it unconditionally for the same reason).
++	 */
+ 	DWMAC_REG_WRITE(DMA_CHn_TX_CTRL(0),
+-			FIELD_PREP(DMA_CHn_TX_CTRL_PBL, 32));
++			FIELD_PREP(DMA_CHn_TX_CTRL_PBL, 32) | DMA_CHn_TX_CTRL_OSF);
+ 	DWMAC_REG_WRITE(DMA_CHn_RX_CTRL(0),
+ 			FIELD_PREP(DMA_CHn_RX_CTRL_PBL, 32) |
+ 			FIELD_PREP(DMA_CHn_RX_CTRL_RBSZ, RX_FRAG_SIZE));

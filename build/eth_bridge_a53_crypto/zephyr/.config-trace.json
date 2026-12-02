@@ -294,17 +294,6 @@
     ]
   ],
   [
-    "CONFIG_DT_HAS_NXP_RDC_ENABLED",
-    "n",
-    "bool",
-    "y",
-    "default",
-    [
-      "/data/imx/build/eth_bridge_a53_crypto/Kconfig/Kconfig.dts",
-      10413
-    ]
-  ],
-  [
     "CONFIG_DT_HAS_REALTEK_RTL8211F_ENABLED",
     "n",
     "bool",
@@ -3237,9 +3226,10 @@
     "y",
     "bool",
     "y",
-    "imply",
+    "assign",
     [
-      "KERNEL_SHELL && SHELL"
+      "/data/imx/apps/eth_bridge/prj.conf",
+      41
     ]
   ],
   [
@@ -3257,9 +3247,61 @@
     "CONFIG_THREAD_RUNTIME_STATS",
     "y",
     "bool",
+    "y",
+    "assign",
+    [
+      "/data/imx/apps/eth_bridge/prj.conf",
+      42
+    ]
+  ],
+  [
+    "CONFIG_THREAD_RUNTIME_STATS_USE_TIMING_FUNCTIONS",
+    "y",
+    "bool",
     null,
     "unset",
     null
+  ],
+  [
+    "CONFIG_SCHED_THREAD_USAGE",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "/data/imx/zephyr/kernel/Kconfig",
+      462
+    ]
+  ],
+  [
+    "CONFIG_SCHED_THREAD_USAGE_ANALYSIS",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
+    "CONFIG_SCHED_THREAD_USAGE_ALL",
+    "y",
+    "bool",
+    "y",
+    "assign",
+    [
+      "/data/imx/apps/eth_bridge/prj.conf",
+      43
+    ]
+  ],
+  [
+    "CONFIG_SCHED_THREAD_USAGE_AUTO_ENABLE",
+    "y",
+    "bool",
+    "y",
+    "default",
+    [
+      "/data/imx/zephyr/kernel/Kconfig",
+      487
+    ]
   ],
   [
     "CONFIG_THREAD_RUNTIME_STACK_SAFETY",
@@ -4421,17 +4463,6 @@
     ]
   ],
   [
-    "CONFIG_ETH_NXP_ENET_HW_ACCELERATION",
-    "y",
-    "bool",
-    "y",
-    "default",
-    [
-      "/data/imx/zephyr/drivers/ethernet/Kconfig.nxp_enet",
-      38
-    ]
-  ],
-  [
     "CONFIG_ETH_NXP_ENET_RX_BUFFERS",
     "y",
     "int",
@@ -4568,17 +4599,6 @@
     ]
   ],
   [
-    "CONFIG_ETH_DWC_ETHER_TX_HW_CHECKSUM_EN",
-    "n",
-    "bool",
-    "y",
-    "default",
-    [
-      "/data/imx/zephyr/drivers/ethernet/dwc_mac/Kconfig",
-      227
-    ]
-  ],
-  [
     "CONFIG_ETH_DWC_ETHER_RX_HW_CHECKSUM",
     "y",
     "bool",
@@ -4587,17 +4607,6 @@
     [
       "/data/imx/zephyr/drivers/ethernet/dwc_mac/Kconfig",
       232
-    ]
-  ],
-  [
-    "CONFIG_ETH_DWC_ETHER_RX_HW_CHECKSUM_EN",
-    "n",
-    "bool",
-    "y",
-    "default",
-    [
-      "/data/imx/zephyr/drivers/ethernet/dwc_mac/Kconfig",
-      241
     ]
   ],
   [
@@ -7872,6 +7881,7 @@
     "y",
     "select",
     [
+      "NET_VLAN && NET_L2_ETHERNET && NETWORKING",
       "NET_ETHERNET_BRIDGE && NET_L2_ETHERNET && NETWORKING"
     ]
   ],
@@ -8075,9 +8085,23 @@
     "CONFIG_NET_VLAN",
     "y",
     "bool",
-    null,
-    "unset",
-    null
+    "y",
+    "assign",
+    [
+      "/data/imx/apps/eth_bridge/prj.conf",
+      57
+    ]
+  ],
+  [
+    "CONFIG_NET_VLAN_COUNT",
+    "y",
+    "int",
+    "1",
+    "default",
+    [
+      "/data/imx/zephyr/subsys/net/l2/ethernet/Kconfig",
+      78
+    ]
   ],
   [
     "CONFIG_NET_ARP",
@@ -8360,11 +8384,11 @@
     "CONFIG_NET_CHECKSUM_OFFLOAD",
     "y",
     "bool",
-    "y",
-    "default",
+    "n",
+    "assign",
     [
-      "/data/imx/zephyr/subsys/net/l2/ethernet/Kconfig",
-      177
+      "/data/imx/apps/eth_bridge/prj.conf",
+      54
     ]
   ],
   [
@@ -12486,14 +12510,22 @@
     null
   ],
   [
+    "CONFIG_SCHED_STATS_SHELL",
+    "y",
+    "bool",
+    null,
+    "unset",
+    null
+  ],
+  [
     "CONFIG_KERNEL_SHELL",
     "y",
     "bool",
     "y",
-    "default",
+    "assign",
     [
-      "/data/imx/zephyr/subsys/shell/modules/kernel_service/Kconfig",
-      8
+      "/data/imx/apps/eth_bridge/prj.conf",
+      44
     ]
   ],
   [
@@ -12954,12 +12986,9 @@
     "CONFIG_SIZE_OPTIMIZATIONS",
     "y",
     "bool",
-    "y",
-    "default",
-    [
-      "/data/imx/zephyr/Kconfig.zephyr",
-      463
-    ]
+    null,
+    "unset",
+    null
   ],
   [
     "CONFIG_SIZE_OPTIMIZATIONS_AGGRESSIVE",
@@ -12973,8 +13002,8 @@
     "CONFIG_SPEED_OPTIMIZATIONS",
     "y",
     "bool",
-    null,
-    "unset",
+    "y",
+    "assign",
     null
   ],
   [

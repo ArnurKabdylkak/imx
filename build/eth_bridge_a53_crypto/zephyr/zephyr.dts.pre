@@ -3398,5 +3398,10 @@
 &dram {
  reg = <0xc0000000 (((16) * 1024) * 1024)>;
 };
+
+
+&rdc {
+ status = "disabled";
+};
 # 0 "<command-line>" 2
 # 1 "/data/imx/zephyr/misc/empty_file.c"

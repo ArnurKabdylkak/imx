@@ -1765,6 +1765,7 @@
 		rdc: rdc@303d0000 {
 			compatible = "nxp,rdc";       /* in zephyr/dts/arm64/nxp/nxp_mimx8mp_a53.dtsi:354 */
 			reg = < 0x303d0000 0x10000 >; /* in zephyr/dts/arm64/nxp/nxp_mimx8mp_a53.dtsi:355 */
+			status = "disabled";          /* in apps/secure_udp/boards/imx8mp_evk_mimx8ml8_a53.overlay:14 */
 		};
 
 		/* node '/soc/pwm@30660000' defined in zephyr/dts/arm64/nxp/nxp_mimx8mp_a53.dtsi:358 */

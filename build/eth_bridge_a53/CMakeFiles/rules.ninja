@@ -81,7 +81,7 @@ rule C_COMPILER__zephyr_pre0_unscanned_
 # Rule for linking C executable.
 
 rule C_EXECUTABLE_LINKER__zephyr_pre0_
-  command = $PRE_LINK && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/aarch64-zephyr-elf-gcc $FLAGS $LINK_FLAGS $in -o $TARGET_FILE $LINK_PATH $LINK_LIBRARIES -L"/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/space" -lc -lgcc && $POST_BUILD
+  command = $PRE_LINK && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/aarch64-zephyr-elf-gcc $FLAGS $LINK_FLAGS $in -o $TARGET_FILE $LINK_PATH $LINK_LIBRARIES -L"/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0" -lc -lgcc && $POST_BUILD
   description = Linking C executable $TARGET_FILE
   restat = $RESTAT
 
@@ -100,7 +100,7 @@ rule C_COMPILER__zephyr_final_unscanned_
 # Rule for linking C executable.
 
 rule C_EXECUTABLE_LINKER__zephyr_final_
-  command = $PRE_LINK && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/aarch64-zephyr-elf-gcc $FLAGS $LINK_FLAGS $in -o $TARGET_FILE $LINK_PATH $LINK_LIBRARIES -L"/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/space" -lc -lgcc && $POST_BUILD
+  command = $PRE_LINK && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/aarch64-zephyr-elf-gcc $FLAGS $LINK_FLAGS $in -o $TARGET_FILE $LINK_PATH $LINK_LIBRARIES -L"/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0" -lc -lgcc && $POST_BUILD
   description = Linking C executable $TARGET_FILE
   restat = $RESTAT
 

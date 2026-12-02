@@ -1458,18 +1458,40 @@ Discarded input sections
  .bss           0x0000000000000000        0x0 modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
  .text.RDC_GetInstance
                 0x0000000000000000       0x14 modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
+ .text.RDC_Init
+                0x0000000000000000        0xc modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
  .text.RDC_Deinit
                 0x0000000000000000        0xc modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
  .text.RDC_GetHardwareConfig
                 0x0000000000000000        0xc modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
+ .text.RDC_SetMasterDomainAssignment
+                0x0000000000000000       0x14 modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
  .text.RDC_GetDefaultMasterDomainAssignment
                 0x0000000000000000        0x8 modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
+ .text.RDC_SetPeriphAccessConfig
+                0x0000000000000000       0x2c modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
+ .text.RDC_GetDefaultPeriphAccessConfig
+                0x0000000000000000       0x10 modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
  .text.RDC_SetMemAccessConfig
                 0x0000000000000000       0x44 modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
  .text.RDC_GetDefaultMemAccessConfig
                 0x0000000000000000       0x14 modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
  .text.RDC_GetMemViolationStatus
                 0x0000000000000000       0x30 modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
+ .debug_info    0x0000000000000000     0x127a modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
+ .debug_abbrev  0x0000000000000000      0x32f modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
+ .debug_loclists
+                0x0000000000000000      0x23b modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
+ .debug_aranges
+                0x0000000000000000       0xd0 modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
+ .debug_rnglists
+                0x0000000000000000       0x7b modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
+ .debug_line    0x0000000000000000      0x2cc modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
+ .debug_str     0x0000000000000000     0x1d27 modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
+ .debug_line_str
+                0x0000000000000000      0x36f modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
+ .comment       0x0000000000000000       0x20 modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
+ .debug_frame   0x0000000000000000      0x118 modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
  .text          0x0000000000000000        0x0 modules/hal_nxp/libmodules__hal_nxp.a(fsl_cache.c.obj)
  .data          0x0000000000000000        0x0 modules/hal_nxp/libmodules__hal_nxp.a(fsl_cache.c.obj)
  .bss           0x0000000000000000        0x0 modules/hal_nxp/libmodules__hal_nxp.a(fsl_cache.c.obj)
@@ -1869,7 +1891,7 @@ IDT_LIST         0x00000000ffff8000 0x0000000000008000 xw
 
 Linker script and memory map
 
-                0x00000000c00064d0                vfprintf = __d_vfprintf
+                0x00000000c00063c8                vfprintf = __d_vfprintf
                 0x0000000000000000                vfscanf = __d_vfscanf
 LOAD zephyr/CMakeFiles/zephyr_pre0.dir/misc/empty_file.c.obj
 LOAD zephyr/CMakeFiles/offsets.dir/./arch/arm64/core/offsets/offsets.c.obj
@@ -2041,492 +2063,480 @@ text            0x00000000c0000000     0x8000
                 0x00000000c0001b74       0x68 zephyr/libzephyr.a(soc.c.obj)
                 0x00000000c0001b74                soc_clock_init
  .text.soc_prep_hook
-                0x00000000c0001bdc       0xb0 zephyr/libzephyr.a(soc.c.obj)
+                0x00000000c0001bdc        0x4 zephyr/libzephyr.a(soc.c.obj)
                 0x00000000c0001bdc                soc_prep_hook
  .text.z_thread_entry
-                0x00000000c0001c8c       0x50 zephyr/libzephyr.a(thread_entry.c.obj)
-                0x00000000c0001c8c                z_thread_entry
+                0x00000000c0001be0       0x50 zephyr/libzephyr.a(thread_entry.c.obj)
+                0x00000000c0001be0                z_thread_entry
  .text.arch_bss_zero
-                0x00000000c0001cdc       0x1c zephyr/arch/common/libarch__common.a(init.c.obj)
-                0x00000000c0001cdc                arch_bss_zero
+                0x00000000c0001c30       0x1c zephyr/arch/common/libarch__common.a(init.c.obj)
+                0x00000000c0001c30                arch_bss_zero
  .text.arch_cpu_idle
-                0x00000000c0001cf8       0x10 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(cpu_idle.c.obj)
-                0x00000000c0001cf8                arch_cpu_idle
+                0x00000000c0001c4c       0x10 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(cpu_idle.c.obj)
+                0x00000000c0001c4c                arch_cpu_idle
  .text.arch_early_memset
-                0x00000000c0001d08       0x40 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(early_mem_funcs.S.obj)
-                0x00000000c0001d08                arch_early_memset
+                0x00000000c0001c5c       0x40 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(early_mem_funcs.S.obj)
+                0x00000000c0001c5c                arch_early_memset
  .text.z_arm64_fatal_error
-                0x00000000c0001d48      0x538 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fatal.c.obj)
-                0x00000000c0001d48                z_arm64_fatal_error
+                0x00000000c0001c9c      0x538 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fatal.c.obj)
+                0x00000000c0001c9c                z_arm64_fatal_error
  .text.z_arm64_do_kernel_oops
-                0x00000000c0002280        0xc zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fatal.c.obj)
-                0x00000000c0002280                z_arm64_do_kernel_oops
+                0x00000000c00021d4        0xc zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fatal.c.obj)
+                0x00000000c00021d4                z_arm64_do_kernel_oops
  .text.z_arm64_interrupt_init
-                0x00000000c000228c        0x4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_init.c.obj)
-                0x00000000c000228c                z_arm64_interrupt_init
+                0x00000000c00021e0        0x4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_init.c.obj)
+                0x00000000c00021e0                z_arm64_interrupt_init
  .text.arch_irq_enable
-                0x00000000c0002290        0x4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_manage.c.obj)
-                0x00000000c0002290                arch_irq_enable
+                0x00000000c00021e4        0x4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_manage.c.obj)
+                0x00000000c00021e4                arch_irq_enable
  .text.z_arm64_irq_priority_set
-                0x00000000c0002294        0x4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_manage.c.obj)
-                0x00000000c0002294                z_arm64_irq_priority_set
+                0x00000000c00021e8        0x4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_manage.c.obj)
+                0x00000000c00021e8                z_arm64_irq_priority_set
  .text.z_irq_spurious
-                0x00000000c0002298        0xc zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_manage.c.obj)
-                0x00000000c0002298                z_irq_spurious
+                0x00000000c00021ec        0xc zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_manage.c.obj)
+                0x00000000c00021ec                z_irq_spurious
  .text.z_prep_c
-                0x00000000c00022a4       0x2c zephyr/arch/arch/arm64/core/libarch__arm64__core.a(prep_c.c.obj)
-                0x00000000c00022a4                z_prep_c
+                0x00000000c00021f8       0x2c zephyr/arch/arch/arm64/core/libarch__arm64__core.a(prep_c.c.obj)
+                0x00000000c00021f8                z_prep_c
  .text.z_arm64_el3_plat_prep_c
-                0x00000000c00022d0        0x4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.S.obj)
-                0x00000000c00022d0                z_arm64_el3_plat_prep_c
+                0x00000000c0002224        0x4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.S.obj)
+                0x00000000c0002224                z_arm64_el3_plat_prep_c
  .text.z_arm64_el2_plat_prep_c
-                0x00000000c00022d4        0x4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.S.obj)
-                0x00000000c00022d4                z_arm64_el2_plat_prep_c
+                0x00000000c0002228        0x4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.S.obj)
+                0x00000000c0002228                z_arm64_el2_plat_prep_c
  .text.z_arm64_el1_plat_prep_c
-                0x00000000c00022d8        0x4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.S.obj)
-                0x00000000c00022d8                z_arm64_el1_plat_prep_c
+                0x00000000c000222c        0x4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.S.obj)
+                0x00000000c000222c                z_arm64_el1_plat_prep_c
  .text.z_arm64_el_highest_plat_init
-                0x00000000c00022dc        0x4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
-                0x00000000c00022dc                z_arm64_el_highest_plat_init
+                0x00000000c0002230        0x4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
+                0x00000000c0002230                z_arm64_el_highest_plat_init
  .text.z_arm64_el3_plat_init
-                0x00000000c00022e0        0x4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
-                0x00000000c00022e0                z_arm64_el3_plat_init
+                0x00000000c0002234        0x4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
+                0x00000000c0002234                z_arm64_el3_plat_init
  .text.z_arm64_el2_plat_init
-                0x00000000c00022e4        0x4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
-                0x00000000c00022e4                z_arm64_el2_plat_init
+                0x00000000c0002238        0x4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
+                0x00000000c0002238                z_arm64_el2_plat_init
  .text.z_arm64_el1_plat_init
-                0x00000000c00022e8        0x4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
-                0x00000000c00022e8                z_arm64_el1_plat_init
+                0x00000000c000223c        0x4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
+                0x00000000c000223c                z_arm64_el1_plat_init
  .text.z_arm64_el_highest_init
-                0x00000000c00022ec       0x48 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
-                0x00000000c00022ec                z_arm64_el_highest_init
+                0x00000000c0002240       0x48 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
+                0x00000000c0002240                z_arm64_el_highest_init
  .text.z_arm64_el3_init
-                0x00000000c0002334       0x50 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
-                0x00000000c0002334                z_arm64_el3_init
+                0x00000000c0002288       0x50 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
+                0x00000000c0002288                z_arm64_el3_init
  .text.z_arm64_el2_init
-                0x00000000c0002384      0x138 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
-                0x00000000c0002384                z_arm64_el2_init
+                0x00000000c00022d8      0x138 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
+                0x00000000c00022d8                z_arm64_el2_init
  .text.z_arm64_el1_init
-                0x00000000c00024bc       0x54 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
-                0x00000000c00024bc                z_arm64_el1_init
+                0x00000000c0002410       0x54 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
+                0x00000000c0002410                z_arm64_el1_init
  .text.z_arm64_el3_get_next_el
-                0x00000000c0002510       0x20 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
-                0x00000000c0002510                z_arm64_el3_get_next_el
+                0x00000000c0002464       0x20 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
+                0x00000000c0002464                z_arm64_el3_get_next_el
  .text.z_arm64_context_switch
-                0x00000000c0002530       0x80 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(switch.S.obj)
-                0x00000000c0002530                z_arm64_context_switch
+                0x00000000c0002484       0x80 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(switch.S.obj)
+                0x00000000c0002484                z_arm64_context_switch
  .text.z_arm64_sync_exc
-                0x00000000c00025b0       0x68 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(switch.S.obj)
-                0x00000000c00025b0                z_arm64_sync_exc
+                0x00000000c0002504       0x68 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(switch.S.obj)
+                0x00000000c0002504                z_arm64_sync_exc
  .text.arch_new_thread
-                0x00000000c0002618       0x88 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(thread.c.obj)
-                0x00000000c0002618                arch_new_thread
+                0x00000000c000256c       0x88 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(thread.c.obj)
+                0x00000000c000256c                arch_new_thread
  .text.arch_coprocessors_disable
-                0x00000000c00026a0        0x4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(thread.c.obj)
-                0x00000000c00026a0                arch_coprocessors_disable
+                0x00000000c00025f4        0x4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(thread.c.obj)
+                0x00000000c00025f4                arch_coprocessors_disable
  .text.z_arm64_serror
-                0x00000000c00026a4       0x10 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(vector_table.S.obj)
-                0x00000000c00026a4                z_arm64_serror
+                0x00000000c00025f8       0x10 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(vector_table.S.obj)
+                0x00000000c00025f8                z_arm64_serror
  .text.z_arm64_exit_exc
-                0x00000000c00026b4       0x5c zephyr/arch/arch/arm64/core/libarch__arm64__core.a(vector_table.S.obj)
-                0x00000000c00026b4                z_arm64_exit_exc
-                0x00000000c00026b8                z_arm64_exit_exc_fpu_done
+                0x00000000c0002608       0x5c zephyr/arch/arch/arm64/core/libarch__arm64__core.a(vector_table.S.obj)
+                0x00000000c0002608                z_arm64_exit_exc
+                0x00000000c000260c                z_arm64_exit_exc_fpu_done
  .text.fpu_access_update
-                0x00000000c0002710       0x5c zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
+                0x00000000c0002664       0x5c zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
  .text.arch_flush_local_fpu
-                0x00000000c000276c       0x60 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
-                0x00000000c000276c                arch_flush_local_fpu
+                0x00000000c00026c0       0x60 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
+                0x00000000c00026c0                arch_flush_local_fpu
  .text.z_arm64_fpu_enter_exc
-                0x00000000c00027cc       0x24 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
-                0x00000000c00027cc                z_arm64_fpu_enter_exc
+                0x00000000c0002720       0x24 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
+                0x00000000c0002720                z_arm64_fpu_enter_exc
  .text.z_arm64_fpu_trap
-                0x00000000c00027f0       0xf8 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
-                0x00000000c00027f0                z_arm64_fpu_trap
+                0x00000000c0002744       0xf8 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
+                0x00000000c0002744                z_arm64_fpu_trap
  .text.z_arm64_fpu_exit_exc
-                0x00000000c00028e8        0x8 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
-                0x00000000c00028e8                z_arm64_fpu_exit_exc
+                0x00000000c000283c        0x8 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
+                0x00000000c000283c                z_arm64_fpu_exit_exc
  .text.z_arm64_fpu_thread_context_switch
-                0x00000000c00028f0        0x8 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
-                0x00000000c00028f0                z_arm64_fpu_thread_context_switch
+                0x00000000c0002844        0x8 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
+                0x00000000c0002844                z_arm64_fpu_thread_context_switch
  .text.arch_float_disable
-                0x00000000c00028f8       0x5c zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
-                0x00000000c00028f8                arch_float_disable
+                0x00000000c000284c       0x5c zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
+                0x00000000c000284c                arch_float_disable
  .text.z_arm64_fpu_save
-                0x00000000c0002954       0x58 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.S.obj)
-                0x00000000c0002954                z_arm64_fpu_save
+                0x00000000c00028a8       0x58 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.S.obj)
+                0x00000000c00028a8                z_arm64_fpu_save
  .text.z_arm64_fpu_restore
-                0x00000000c00029ac       0x58 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.S.obj)
-                0x00000000c00029ac                z_arm64_fpu_restore
+                0x00000000c0002900       0x58 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.S.obj)
+                0x00000000c0002900                z_arm64_fpu_restore
  .text.invalidate_tlb_all
-                0x00000000c0002a04       0x14 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
+                0x00000000c0002958       0x14 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
  .text.table_usage
-                0x00000000c0002a18       0x50 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
+                0x00000000c000296c       0x50 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
  .text.new_table
-                0x00000000c0002a68       0x94 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
+                0x00000000c00029bc       0x94 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
  .text.expand_to_table
-                0x00000000c0002afc       0x88 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
+                0x00000000c0002a50       0x88 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
  .text.__add_map.constprop.0
-                0x00000000c0002b84      0x238 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
+                0x00000000c0002ad8      0x238 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
  .text.map_mmu_regions.constprop.0
-                0x00000000c0002dbc       0x74 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
+                0x00000000c0002d10       0x74 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
  .text.z_arm64_mm_init
-                0x00000000c0002e30      0x190 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
-                0x00000000c0002e30                z_arm64_mm_init
+                0x00000000c0002d84      0x190 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
+                0x00000000c0002d84                z_arm64_mm_init
  .text.arch_mem_map
-                0x00000000c0002fc0       0x78 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
-                0x00000000c0002fc0                arch_mem_map
+                0x00000000c0002f14       0x78 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
+                0x00000000c0002f14                arch_mem_map
  .text.arch_virt_region_align
-                0x00000000c0003038       0x40 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
-                0x00000000c0003038                arch_virt_region_align
+                0x00000000c0002f8c       0x40 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
+                0x00000000c0002f8c                arch_virt_region_align
  .text.arch_tls_stack_setup
-                0x00000000c0003078       0x74 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(tls.c.obj)
-                0x00000000c0003078                arch_tls_stack_setup
+                0x00000000c0002fcc       0x74 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(tls.c.obj)
+                0x00000000c0002fcc                arch_tls_stack_setup
  .text.z_impl_zephyr_fputc
-                0x00000000c00030ec       0x20 zephyr/lib/libc/picolibc/liblib__libc__picolibc.a(stdio.c.obj)
-                0x00000000c00030ec                z_impl_zephyr_fputc
+                0x00000000c0003040       0x20 zephyr/lib/libc/picolibc/liblib__libc__picolibc.a(stdio.c.obj)
+                0x00000000c0003040                z_impl_zephyr_fputc
  .text.picolibc_put
-                0x00000000c000310c       0x1c zephyr/lib/libc/picolibc/liblib__libc__picolibc.a(stdio.c.obj)
+                0x00000000c0003060       0x1c zephyr/lib/libc/picolibc/liblib__libc__picolibc.a(stdio.c.obj)
  .text.__stdout_hook_install
-                0x00000000c0003128       0x20 zephyr/lib/libc/picolibc/liblib__libc__picolibc.a(stdio.c.obj)
-                0x00000000c0003128                __stdout_hook_install
+                0x00000000c000307c       0x20 zephyr/lib/libc/picolibc/liblib__libc__picolibc.a(stdio.c.obj)
+                0x00000000c000307c                __stdout_hook_install
  .text.malloc_prepare
-                0x00000000c0003148       0x2c zephyr/lib/libc/common/liblib__libc__common.a(malloc.c.obj)
+                0x00000000c000309c       0x2c zephyr/lib/libc/common/liblib__libc__common.a(malloc.c.obj)
  .text.gic_get_rdist
-                0x00000000c0003174       0x1c zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
+                0x00000000c00030c8       0x1c zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
  .text.arm_gic_write_irouter
-                0x00000000c0003190       0x70 zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
+                0x00000000c00030e4       0x70 zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
  .text.gic_wait_rwp.isra.0
-                0x00000000c0003200       0x4c zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
+                0x00000000c0003154       0x4c zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
  .text.arm_gic_init
-                0x00000000c000324c      0x394 zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
-                0x00000000c000324c                arm_gic_init
+                0x00000000c00031a0      0x394 zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
+                0x00000000c00031a0                arm_gic_init
  .text.arm_gic_irq_set_priority
-                0x00000000c00035e0      0x138 zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
-                0x00000000c00035e0                arm_gic_irq_set_priority
+                0x00000000c0003534      0x138 zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
+                0x00000000c0003534                arm_gic_irq_set_priority
  .text.arm_gic_irq_enable
-                0x00000000c0003718       0xa4 zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
-                0x00000000c0003718                arm_gic_irq_enable
+                0x00000000c000366c       0xa4 zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
+                0x00000000c000366c                arm_gic_irq_enable
  .text.arm_gic_get_active
-                0x00000000c00037bc        0x8 zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
-                0x00000000c00037bc                arm_gic_get_active
+                0x00000000c0003710        0x8 zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
+                0x00000000c0003710                arm_gic_get_active
  .text.arm_gic_eoi
-                0x00000000c00037c4       0x10 zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
-                0x00000000c00037c4                arm_gic_eoi
+                0x00000000c0003718       0x10 zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
+                0x00000000c0003718                arm_gic_eoi
  .text.mcux_ccm_set_subsys_rate
-                0x00000000c00037d4        0x8 zephyr/drivers/clock_control/libdrivers__clock_control.a(clock_control_mcux_ccm.c.obj)
+                0x00000000c0003728        0x8 zephyr/drivers/clock_control/libdrivers__clock_control.a(clock_control_mcux_ccm.c.obj)
  .text.mcux_ccm_init
-                0x00000000c00037dc        0x8 zephyr/drivers/clock_control/libdrivers__clock_control.a(clock_control_mcux_ccm.c.obj)
+                0x00000000c0003730        0x8 zephyr/drivers/clock_control/libdrivers__clock_control.a(clock_control_mcux_ccm.c.obj)
  .text.mcux_ccm_get_subsys_rate
-                0x00000000c00037e4       0x9c zephyr/drivers/clock_control/libdrivers__clock_control.a(clock_control_mcux_ccm.c.obj)
+                0x00000000c0003738       0x9c zephyr/drivers/clock_control/libdrivers__clock_control.a(clock_control_mcux_ccm.c.obj)
  .text.mcux_ccm_off
-                0x00000000c0003880       0x3c zephyr/drivers/clock_control/libdrivers__clock_control.a(clock_control_mcux_ccm.c.obj)
+                0x00000000c00037d4       0x3c zephyr/drivers/clock_control/libdrivers__clock_control.a(clock_control_mcux_ccm.c.obj)
  .text.mcux_ccm_on
-                0x00000000c00038bc       0x3c zephyr/drivers/clock_control/libdrivers__clock_control.a(clock_control_mcux_ccm.c.obj)
+                0x00000000c0003810       0x3c zephyr/drivers/clock_control/libdrivers__clock_control.a(clock_control_mcux_ccm.c.obj)
  .text.uart_console_init
-                0x00000000c00038f8       0x4c zephyr/drivers/console/libdrivers__console.a(uart_console.c.obj)
+                0x00000000c000384c       0x4c zephyr/drivers/console/libdrivers__console.a(uart_console.c.obj)
  .text.console_out
-                0x00000000c0003944       0x58 zephyr/drivers/console/libdrivers__console.a(uart_console.c.obj)
+                0x00000000c0003898       0x58 zephyr/drivers/console/libdrivers__console.a(uart_console.c.obj)
  .text.pinctrl_lookup_state
-                0x00000000c000399c       0x40 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(common.c.obj)
-                0x00000000c000399c                pinctrl_lookup_state
+                0x00000000c00038f0       0x40 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(common.c.obj)
+                0x00000000c00038f0                pinctrl_lookup_state
  .text.imx_pinctrl_init
-                0x00000000c00039dc        0x8 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(pinctrl_imx.c.obj)
+                0x00000000c0003930        0x8 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(pinctrl_imx.c.obj)
  .text.pinctrl_configure_pins
-                0x00000000c00039e4       0x74 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(pinctrl_imx.c.obj)
-                0x00000000c00039e4                pinctrl_configure_pins
+                0x00000000c0003938       0x74 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(pinctrl_imx.c.obj)
+                0x00000000c0003938                pinctrl_configure_pins
  .text.mcux_iuart_fifo_fill
-                0x00000000c0003a58       0x38 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+                0x00000000c00039ac       0x38 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
  .text.mcux_iuart_irq_callback_set
-                0x00000000c0003a90        0xc zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+                0x00000000c00039e4        0xc zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
  .text.mcux_iuart_isr
-                0x00000000c0003a9c       0x1c zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+                0x00000000c00039f0       0x1c zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
  .text.mcux_iuart_irq_err_disable
-                0x00000000c0003ab8       0x14 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+                0x00000000c0003a0c       0x14 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
  .text.mcux_iuart_irq_rx_disable
-                0x00000000c0003acc       0x10 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+                0x00000000c0003a20       0x10 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
  .text.mcux_iuart_irq_tx_disable
-                0x00000000c0003adc       0x10 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+                0x00000000c0003a30       0x10 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
  .text.mcux_iuart_irq_err_enable
-                0x00000000c0003aec       0x14 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+                0x00000000c0003a40       0x14 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
  .text.mcux_iuart_irq_rx_enable
-                0x00000000c0003b00       0x10 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+                0x00000000c0003a54       0x10 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
  .text.mcux_iuart_irq_tx_enable
-                0x00000000c0003b10       0x10 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+                0x00000000c0003a64       0x10 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
  .text.mcux_iuart_irq_rx_full
-                0x00000000c0003b20       0x24 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+                0x00000000c0003a74       0x24 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
  .text.mcux_iuart_irq_tx_complete
-                0x00000000c0003b44       0x28 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+                0x00000000c0003a98       0x28 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
  .text.mcux_iuart_irq_tx_ready
-                0x00000000c0003b6c       0x40 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+                0x00000000c0003ac0       0x40 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
  .text.mcux_iuart_irq_is_pending
-                0x00000000c0003bac       0x4c zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+                0x00000000c0003b00       0x4c zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
  .text.mcux_iuart_fifo_read
-                0x00000000c0003bf8       0x6c zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+                0x00000000c0003b4c       0x6c zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
  .text.mcux_iuart_poll_out
-                0x00000000c0003c64       0x44 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+                0x00000000c0003bb8       0x44 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
  .text.mcux_iuart_poll_in
-                0x00000000c0003ca8       0x50 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+                0x00000000c0003bfc       0x50 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
  .text.mcux_iuart_err_check
-                0x00000000c0003cf8       0xb8 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+                0x00000000c0003c4c       0xb8 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
  .text.mcux_iuart_config_func_0
-                0x00000000c0003db0       0x24 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+                0x00000000c0003d04       0x24 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
  .text.mcux_iuart_init
-                0x00000000c0003dd4      0x138 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+                0x00000000c0003d28      0x138 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
  .text.z_sys_clock_lpm_init
-                0x00000000c0003f0c        0x4 zephyr/drivers/timer/libdrivers__timer.a(sys_lpm_hooks_stubs.c.obj)
-                0x00000000c0003f0c                z_sys_clock_lpm_init
+                0x00000000c0003e60        0x4 zephyr/drivers/timer/libdrivers__timer.a(sys_lpm_hooks_stubs.c.obj)
+                0x00000000c0003e60                z_sys_clock_lpm_init
  .text.timer_core_arm
-                0x00000000c0003f10       0x4c zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
+                0x00000000c0003e64       0x4c zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
  .text.sys_clock_driver_init
-                0x00000000c0003f5c       0x78 zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
+                0x00000000c0003eb0       0x78 zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
  .text.arm_arch_timer_compare_isr
-                0x00000000c0003fd4       0x60 zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
+                0x00000000c0003f28       0x60 zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
  .text.sys_clock_set_timeout
-                0x00000000c0004034        0x4 zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
-                0x00000000c0004034                sys_clock_set_timeout
+                0x00000000c0003f88        0x4 zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
+                0x00000000c0003f88                sys_clock_set_timeout
  .text.sys_clock_elapsed
-                0x00000000c0004038       0x30 zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
-                0x00000000c0004038                sys_clock_elapsed
+                0x00000000c0003f8c       0x30 zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
+                0x00000000c0003f8c                sys_clock_elapsed
  .text.CLOCK_GetPllRefClkFreq
-                0x00000000c0004068       0x24 modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
-                0x00000000c0004068                CLOCK_GetPllRefClkFreq
+                0x00000000c0003fbc       0x24 modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
+                0x00000000c0003fbc                CLOCK_GetPllRefClkFreq
  .text.CLOCK_GetFracPllFreq
-                0x00000000c000408c       0x3c modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
-                0x00000000c000408c                CLOCK_GetFracPllFreq
+                0x00000000c0003fe0       0x3c modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
+                0x00000000c0003fe0                CLOCK_GetFracPllFreq
  .text.CLOCK_GetIntegerPllFreq
-                0x00000000c00040c8       0x30 modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
-                0x00000000c00040c8                CLOCK_GetIntegerPllFreq
+                0x00000000c000401c       0x30 modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
+                0x00000000c000401c                CLOCK_GetIntegerPllFreq
  .text.CLOCK_GetPllFreq
-                0x00000000c00040f8      0x108 modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
-                0x00000000c00040f8                CLOCK_GetPllFreq
+                0x00000000c000404c      0x108 modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
+                0x00000000c000404c                CLOCK_GetPllFreq
  .text.CLOCK_SetRootDivider
-                0x00000000c0004200       0x30 modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
-                0x00000000c0004200                CLOCK_SetRootDivider
+                0x00000000c0004154       0x30 modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
+                0x00000000c0004154                CLOCK_SetRootDivider
  .text.CLOCK_EnableClock
-                0x00000000c0004230       0x68 modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
-                0x00000000c0004230                CLOCK_EnableClock
+                0x00000000c0004184       0x68 modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
+                0x00000000c0004184                CLOCK_EnableClock
  .text.CLOCK_DisableClock
-                0x00000000c0004298       0x64 modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
-                0x00000000c0004298                CLOCK_DisableClock
+                0x00000000c00041ec       0x64 modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
+                0x00000000c00041ec                CLOCK_DisableClock
  .text.UART_GetInstance
-                0x00000000c00042fc       0x30 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
-                0x00000000c00042fc                UART_GetInstance
+                0x00000000c0004250       0x30 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
+                0x00000000c0004250                UART_GetInstance
  .text.UART_GetDefaultConfig
-                0x00000000c000432c       0x34 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
-                0x00000000c000432c                UART_GetDefaultConfig
+                0x00000000c0004280       0x34 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
+                0x00000000c0004280                UART_GetDefaultConfig
  .text.UART_SetBaudRate
-                0x00000000c0004360      0x184 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
-                0x00000000c0004360                UART_SetBaudRate
+                0x00000000c00042b4      0x184 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
+                0x00000000c00042b4                UART_SetBaudRate
  .text.UART_Init
-                0x00000000c00044e4      0x198 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
-                0x00000000c00044e4                UART_Init
+                0x00000000c0004438      0x198 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
+                0x00000000c0004438                UART_Init
  .text.UART_EnableInterrupts
-                0x00000000c000467c      0x130 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
-                0x00000000c000467c                UART_EnableInterrupts
+                0x00000000c00045d0      0x130 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
+                0x00000000c00045d0                UART_EnableInterrupts
  .text.UART_DisableInterrupts
-                0x00000000c00047ac      0x138 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
-                0x00000000c00047ac                UART_DisableInterrupts
+                0x00000000c0004700      0x138 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
+                0x00000000c0004700                UART_DisableInterrupts
  .text.UART_GetEnabledInterrupts
-                0x00000000c00048e4      0x1a8 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
-                0x00000000c00048e4                UART_GetEnabledInterrupts
+                0x00000000c0004838      0x1a8 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
+                0x00000000c0004838                UART_GetEnabledInterrupts
  .text.UART_GetStatusFlag
-                0x00000000c0004a8c       0x14 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
-                0x00000000c0004a8c                UART_GetStatusFlag
+                0x00000000c00049e0       0x14 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
+                0x00000000c00049e0                UART_GetStatusFlag
  .text.UART_ClearStatusFlag
-                0x00000000c0004aa0       0x18 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
-                0x00000000c0004aa0                UART_ClearStatusFlag
- .text.RDC_Init
-                0x00000000c0004ab8        0xc modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
-                0x00000000c0004ab8                RDC_Init
- .text.RDC_SetMasterDomainAssignment
-                0x00000000c0004ac4       0x14 modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
-                0x00000000c0004ac4                RDC_SetMasterDomainAssignment
- .text.RDC_SetPeriphAccessConfig
-                0x00000000c0004ad8       0x2c modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
-                0x00000000c0004ad8                RDC_SetPeriphAccessConfig
- .text.RDC_GetDefaultPeriphAccessConfig
-                0x00000000c0004b04       0x10 modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
-                0x00000000c0004b04                RDC_GetDefaultPeriphAccessConfig
+                0x00000000c00049f4       0x18 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
+                0x00000000c00049f4                UART_ClearStatusFlag
  .text.do_device_init
-                0x00000000c0004b14       0x68 zephyr/kernel/libkernel.a(device.c.obj)
-                0x00000000c0004b14                do_device_init
+                0x00000000c0004a0c       0x68 zephyr/kernel/libkernel.a(device.c.obj)
+                0x00000000c0004a0c                do_device_init
  .text.z_impl_device_is_ready
-                0x00000000c0004b7c       0x1c zephyr/kernel/libkernel.a(device.c.obj)
-                0x00000000c0004b7c                z_impl_device_is_ready
+                0x00000000c0004a74       0x1c zephyr/kernel/libkernel.a(device.c.obj)
+                0x00000000c0004a74                z_impl_device_is_ready
  .text.arch_system_halt
-                0x00000000c0004b98        0xc zephyr/kernel/libkernel.a(fatal.c.obj)
-                0x00000000c0004b98                arch_system_halt
+                0x00000000c0004a90        0xc zephyr/kernel/libkernel.a(fatal.c.obj)
+                0x00000000c0004a90                arch_system_halt
  .text.k_sys_fatal_error_handler
-                0x00000000c0004ba4       0x28 zephyr/kernel/libkernel.a(fatal.c.obj)
-                0x00000000c0004ba4                k_sys_fatal_error_handler
+                0x00000000c0004a9c       0x28 zephyr/kernel/libkernel.a(fatal.c.obj)
+                0x00000000c0004a9c                k_sys_fatal_error_handler
  .text.z_fatal_error
-                0x00000000c0004bcc       0xd0 zephyr/kernel/libkernel.a(fatal.c.obj)
-                0x00000000c0004bcc                z_fatal_error
+                0x00000000c0004ac4       0xd0 zephyr/kernel/libkernel.a(fatal.c.obj)
+                0x00000000c0004ac4                z_fatal_error
  .text.z_sys_init_run_level
-                0x00000000c0004c9c       0x5c zephyr/kernel/libkernel.a(init.c.obj)
+                0x00000000c0004b94       0x5c zephyr/kernel/libkernel.a(init.c.obj)
  .text.bg_thread_main
-                0x00000000c0004cf8      0x11c zephyr/kernel/libkernel.a(init.c.obj)
+                0x00000000c0004bf0      0x11c zephyr/kernel/libkernel.a(init.c.obj)
  .text.z_init_cpu
-                0x00000000c0004e14       0xc8 zephyr/kernel/libkernel.a(init.c.obj)
-                0x00000000c0004e14                z_init_cpu
+                0x00000000c0004d0c       0xc8 zephyr/kernel/libkernel.a(init.c.obj)
+                0x00000000c0004d0c                z_init_cpu
  .text.z_cstart
-                0x00000000c0004edc      0x110 zephyr/kernel/libkernel.a(init.c.obj)
-                0x00000000c0004edc                z_cstart
- .text.idle     0x00000000c0004fec       0x18 zephyr/kernel/libkernel.a(idle.c.obj)
-                0x00000000c0004fec                idle
+                0x00000000c0004dd4      0x110 zephyr/kernel/libkernel.a(init.c.obj)
+                0x00000000c0004dd4                z_cstart
+ .text.idle     0x00000000c0004ee4       0x18 zephyr/kernel/libkernel.a(idle.c.obj)
+                0x00000000c0004ee4                idle
  .text.k_thread_name_get
-                0x00000000c0005004        0x8 zephyr/kernel/libkernel.a(thread.c.obj)
-                0x00000000c0005004                k_thread_name_get
+                0x00000000c0004efc        0x8 zephyr/kernel/libkernel.a(thread.c.obj)
+                0x00000000c0004efc                k_thread_name_get
  .text.z_setup_new_thread
-                0x00000000c000500c       0xd8 zephyr/kernel/libkernel.a(thread.c.obj)
-                0x00000000c000500c                z_setup_new_thread
+                0x00000000c0004f04       0xd8 zephyr/kernel/libkernel.a(thread.c.obj)
+                0x00000000c0004f04                z_setup_new_thread
  .text.z_dummy_thread_init
-                0x00000000c00050e4       0x30 zephyr/kernel/libkernel.a(thread.c.obj)
-                0x00000000c00050e4                z_dummy_thread_init
+                0x00000000c0004fdc       0x30 zephyr/kernel/libkernel.a(thread.c.obj)
+                0x00000000c0004fdc                z_dummy_thread_init
  .text.z_impl_k_wakeup
-                0x00000000c0005114       0x60 zephyr/kernel/libkernel.a(thread.c.obj)
-                0x00000000c0005114                z_impl_k_wakeup
+                0x00000000c000500c       0x60 zephyr/kernel/libkernel.a(thread.c.obj)
+                0x00000000c000500c                z_impl_k_wakeup
  .text.z_thread_abort
-                0x00000000c0005174       0x4c zephyr/kernel/libkernel.a(thread.c.obj)
-                0x00000000c0005174                z_thread_abort
+                0x00000000c000506c       0x4c zephyr/kernel/libkernel.a(thread.c.obj)
+                0x00000000c000506c                z_thread_abort
  .text.z_impl_k_thread_abort
-                0x00000000c00051c0        0x4 zephyr/kernel/libkernel.a(thread.c.obj)
-                0x00000000c00051c0                z_impl_k_thread_abort
+                0x00000000c00050b8        0x4 zephyr/kernel/libkernel.a(thread.c.obj)
+                0x00000000c00050b8                z_impl_k_thread_abort
  .text.sys_dlist_remove
-                0x00000000c00051c4       0x14 zephyr/kernel/libkernel.a(sched.c.obj)
+                0x00000000c00050bc       0x14 zephyr/kernel/libkernel.a(sched.c.obj)
  .text.z_swap.isra.0
-                0x00000000c00051d8       0x68 zephyr/kernel/libkernel.a(sched.c.obj)
+                0x00000000c00050d0       0x68 zephyr/kernel/libkernel.a(sched.c.obj)
  .text.move_current_to_end_of_prio_q
-                0x00000000c0005240       0xc4 zephyr/kernel/libkernel.a(sched.c.obj)
-                0x00000000c0005240                move_current_to_end_of_prio_q
+                0x00000000c0005138       0xc4 zephyr/kernel/libkernel.a(sched.c.obj)
+                0x00000000c0005138                move_current_to_end_of_prio_q
  .text.ready_thread
-                0x00000000c0005304       0xe0 zephyr/kernel/libkernel.a(sched.c.obj)
-                0x00000000c0005304                z_sched_ready_locked
+                0x00000000c00051fc       0xe0 zephyr/kernel/libkernel.a(sched.c.obj)
+                0x00000000c00051fc                z_sched_ready_locked
  .text.z_ready_thread
-                0x00000000c00053e4       0x2c zephyr/kernel/libkernel.a(sched.c.obj)
-                0x00000000c00053e4                z_ready_thread
+                0x00000000c00052dc       0x2c zephyr/kernel/libkernel.a(sched.c.obj)
+                0x00000000c00052dc                z_ready_thread
  .text.z_thread_halt
-                0x00000000c0005410      0x1f0 zephyr/kernel/libkernel.a(sched.c.obj)
-                0x00000000c0005410                z_thread_halt
+                0x00000000c0005308      0x1f0 zephyr/kernel/libkernel.a(sched.c.obj)
+                0x00000000c0005308                z_thread_halt
  .text.reschedule
-                0x00000000c0005600       0x3c zephyr/kernel/libkernel.a(sched.c.obj)
-                0x00000000c0005600                z_reschedule
+                0x00000000c00054f8       0x3c zephyr/kernel/libkernel.a(sched.c.obj)
+                0x00000000c00054f8                z_reschedule
  .text.reschedule_locked
-                0x00000000c000563c       0x10 zephyr/kernel/libkernel.a(sched.c.obj)
-                0x00000000c000563c                z_reschedule_locked
+                0x00000000c0005534       0x10 zephyr/kernel/libkernel.a(sched.c.obj)
+                0x00000000c0005534                z_reschedule_locked
  .text.z_sched_lock_reschedule
-                0x00000000c000564c       0x80 zephyr/kernel/libkernel.a(sched.c.obj)
-                0x00000000c000564c                z_sched_lock_reschedule
+                0x00000000c0005544       0x80 zephyr/kernel/libkernel.a(sched.c.obj)
+                0x00000000c0005544                z_sched_lock_reschedule
  .text.z_sched_wake_thread_locked
-                0x00000000c00056cc       0x54 zephyr/kernel/libkernel.a(sched.c.obj)
-                0x00000000c00056cc                z_sched_wake_thread_locked
+                0x00000000c00055c4       0x54 zephyr/kernel/libkernel.a(sched.c.obj)
+                0x00000000c00055c4                z_sched_wake_thread_locked
  .text.z_thread_timeout
-                0x00000000c0005720       0x3c zephyr/kernel/libkernel.a(sched.c.obj)
-                0x00000000c0005720                z_thread_timeout
+                0x00000000c0005618       0x3c zephyr/kernel/libkernel.a(sched.c.obj)
+                0x00000000c0005618                z_thread_timeout
  .text.z_get_next_switch_handle
-                0x00000000c000575c       0x20 zephyr/kernel/libkernel.a(sched.c.obj)
-                0x00000000c000575c                z_get_next_switch_handle
+                0x00000000c0005654       0x20 zephyr/kernel/libkernel.a(sched.c.obj)
+                0x00000000c0005654                z_get_next_switch_handle
  .text.z_sched_init
-                0x00000000c000577c       0x18 zephyr/kernel/libkernel.a(scheduler.c.obj)
-                0x00000000c000577c                z_sched_init
+                0x00000000c0005674       0x18 zephyr/kernel/libkernel.a(scheduler.c.obj)
+                0x00000000c0005674                z_sched_init
  .text.k_sched_lock
-                0x00000000c0005794       0x28 zephyr/kernel/libkernel.a(scheduler.c.obj)
-                0x00000000c0005794                k_sched_lock
+                0x00000000c000568c       0x28 zephyr/kernel/libkernel.a(scheduler.c.obj)
+                0x00000000c000568c                k_sched_lock
  .text.k_sched_unlock
-                0x00000000c00057bc       0x20 zephyr/kernel/libkernel.a(scheduler.c.obj)
-                0x00000000c00057bc                k_sched_unlock
+                0x00000000c00056b4       0x20 zephyr/kernel/libkernel.a(scheduler.c.obj)
+                0x00000000c00056b4                k_sched_unlock
  .text.z_impl_k_sched_current_thread_query
-                0x00000000c00057dc        0xc zephyr/kernel/libkernel.a(scheduler.c.obj)
-                0x00000000c00057dc                z_impl_k_sched_current_thread_query
+                0x00000000c00056d4        0xc zephyr/kernel/libkernel.a(scheduler.c.obj)
+                0x00000000c00056d4                z_impl_k_sched_current_thread_query
  .text.z_time_slice_size
-                0x00000000c00057e8       0x58 zephyr/kernel/libkernel.a(timeslicing.c.obj)
+                0x00000000c00056e0       0x58 zephyr/kernel/libkernel.a(timeslicing.c.obj)
  .text.slice_timeout
-                0x00000000c0005840       0x34 zephyr/kernel/libkernel.a(timeslicing.c.obj)
+                0x00000000c0005738       0x34 zephyr/kernel/libkernel.a(timeslicing.c.obj)
  .text.slice_reset
-                0x00000000c0005874       0x80 zephyr/kernel/libkernel.a(timeslicing.c.obj)
+                0x00000000c000576c       0x80 zephyr/kernel/libkernel.a(timeslicing.c.obj)
  .text.z_time_slice_reset
-                0x00000000c00058f4       0x14 zephyr/kernel/libkernel.a(timeslicing.c.obj)
-                0x00000000c00058f4                z_time_slice_reset
+                0x00000000c00057ec       0x14 zephyr/kernel/libkernel.a(timeslicing.c.obj)
+                0x00000000c00057ec                z_time_slice_reset
  .text.z_time_slice
-                0x00000000c0005908       0x98 zephyr/kernel/libkernel.a(timeslicing.c.obj)
-                0x00000000c0005908                z_time_slice
+                0x00000000c0005800       0x98 zephyr/kernel/libkernel.a(timeslicing.c.obj)
+                0x00000000c0005800                z_time_slice
  .text.z_timeout_q_first
-                0x00000000c00059a0       0x18 zephyr/kernel/libkernel.a(timeout.c.obj)
+                0x00000000c0005898       0x18 zephyr/kernel/libkernel.a(timeout.c.obj)
  .text.next_timeout
-                0x00000000c00059b8       0x60 zephyr/kernel/libkernel.a(timeout.c.obj)
- .text.elapsed  0x00000000c0005a18       0x18 zephyr/kernel/libkernel.a(timeout.c.obj)
+                0x00000000c00058b0       0x60 zephyr/kernel/libkernel.a(timeout.c.obj)
+ .text.elapsed  0x00000000c0005910       0x18 zephyr/kernel/libkernel.a(timeout.c.obj)
  .text.z_add_timeout
-                0x00000000c0005a30      0x148 zephyr/kernel/libkernel.a(timeout.c.obj)
-                0x00000000c0005a30                z_add_timeout
+                0x00000000c0005928      0x148 zephyr/kernel/libkernel.a(timeout.c.obj)
+                0x00000000c0005928                z_add_timeout
  .text.z_try_abort_timeout
-                0x00000000c0005b78       0xac zephyr/kernel/libkernel.a(timeout.c.obj)
-                0x00000000c0005b78                z_try_abort_timeout
+                0x00000000c0005a70       0xac zephyr/kernel/libkernel.a(timeout.c.obj)
+                0x00000000c0005a70                z_try_abort_timeout
  .text.z_timeout_inflight_superseded
-                0x00000000c0005c24       0x28 zephyr/kernel/libkernel.a(timeout.c.obj)
-                0x00000000c0005c24                z_timeout_inflight_superseded
+                0x00000000c0005b1c       0x28 zephyr/kernel/libkernel.a(timeout.c.obj)
+                0x00000000c0005b1c                z_timeout_inflight_superseded
  .text.sys_clock_announce_locked
-                0x00000000c0005c4c      0x114 zephyr/kernel/libkernel.a(timeout.c.obj)
-                0x00000000c0005c4c                sys_clock_announce_locked
+                0x00000000c0005b44      0x114 zephyr/kernel/libkernel.a(timeout.c.obj)
+                0x00000000c0005b44                sys_clock_announce_locked
  .text.virt_region_free
-                0x00000000c0005d60       0xdc zephyr/kernel/libkernel.a(mmu.c.obj)
+                0x00000000c0005c58       0xdc zephyr/kernel/libkernel.a(mmu.c.obj)
  .text.free_page_frame_list_put
-                0x00000000c0005e3c       0x48 zephyr/kernel/libkernel.a(mmu.c.obj)
+                0x00000000c0005d34       0x48 zephyr/kernel/libkernel.a(mmu.c.obj)
  .text.virt_region_alloc
-                0x00000000c0005e84      0x120 zephyr/kernel/libkernel.a(mmu.c.obj)
+                0x00000000c0005d7c      0x120 zephyr/kernel/libkernel.a(mmu.c.obj)
  .text.k_mem_region_align
-                0x00000000c0005fa4       0x2c zephyr/kernel/libkernel.a(mmu.c.obj)
-                0x00000000c0005fa4                k_mem_region_align
+                0x00000000c0005e9c       0x2c zephyr/kernel/libkernel.a(mmu.c.obj)
+                0x00000000c0005e9c                k_mem_region_align
  .text.k_mem_map_phys_bare
-                0x00000000c0005fd0      0x118 zephyr/kernel/libkernel.a(mmu.c.obj)
-                0x00000000c0005fd0                k_mem_map_phys_bare
+                0x00000000c0005ec8      0x118 zephyr/kernel/libkernel.a(mmu.c.obj)
+                0x00000000c0005ec8                k_mem_map_phys_bare
  .text.z_mem_manage_init
-                0x00000000c00060e8       0xc8 zephyr/kernel/libkernel.a(mmu.c.obj)
-                0x00000000c00060e8                z_mem_manage_init
+                0x00000000c0005fe0       0xc8 zephyr/kernel/libkernel.a(mmu.c.obj)
+                0x00000000c0005fe0                z_mem_manage_init
  .text.z_mem_manage_boot_finish
-                0x00000000c00061b0        0x4 zephyr/kernel/libkernel.a(mmu.c.obj)
-                0x00000000c00061b0                z_mem_manage_boot_finish
- .text.memcpy   0x00000000c00061b4       0x20 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(memcpy-stub.c.o)
-                0x00000000c00061b4                memcpy
- .text.memset   0x00000000c00061d4       0x1c /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(memset-stub.c.o)
-                0x00000000c00061d4                memset
- .text.strnlen  0x00000000c00061f0       0x28 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(strnlen-stub.c.o)
-                0x00000000c00061f0                strnlen
- .text.printf   0x00000000c0006218       0x84 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(libc_tinystdio_printf.c.o)
-                0x00000000c0006218                printf
+                0x00000000c00060a8        0x4 zephyr/kernel/libkernel.a(mmu.c.obj)
+                0x00000000c00060a8                z_mem_manage_boot_finish
+ .text.memcpy   0x00000000c00060ac       0x20 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(memcpy-stub.c.o)
+                0x00000000c00060ac                memcpy
+ .text.memset   0x00000000c00060cc       0x1c /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(memset-stub.c.o)
+                0x00000000c00060cc                memset
+ .text.strnlen  0x00000000c00060e8       0x28 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(strnlen-stub.c.o)
+                0x00000000c00060e8                strnlen
+ .text.printf   0x00000000c0006110       0x84 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(libc_tinystdio_printf.c.o)
+                0x00000000c0006110                printf
  .text.__ultoa_invert
-                0x00000000c000629c       0x50 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(libc_tinystdio_vfprintf.c.o)
+                0x00000000c0006194       0x50 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(libc_tinystdio_vfprintf.c.o)
  .text.skip_to_arg
-                0x00000000c00062ec      0x1e4 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(libc_tinystdio_vfprintf.c.o)
+                0x00000000c00061e4      0x1e4 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(libc_tinystdio_vfprintf.c.o)
  .text.vfprintf
-                0x00000000c00064d0      0xdb8 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(libc_tinystdio_vfprintf.c.o)
-                0x00000000c00064d0                __d_vfprintf
+                0x00000000c00063c8      0xdb8 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(libc_tinystdio_vfprintf.c.o)
+                0x00000000c00063c8                __d_vfprintf
  .text.__dtoa_engine
-                0x00000000c0007288      0x55c /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(libc_tinystdio_dtoa_ryu.c.o)
-                0x00000000c0007288                __dtoa_engine
+                0x00000000c0007180      0x55c /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(libc_tinystdio_dtoa_ryu.c.o)
+                0x00000000c0007180                __dtoa_engine
  .text.__log10Pow2
-                0x00000000c00077e4       0x14 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(libc_tinystdio_ryu_log10.c.o)
-                0x00000000c00077e4                __log10Pow2
+                0x00000000c00076dc       0x14 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(libc_tinystdio_ryu_log10.c.o)
+                0x00000000c00076dc                __log10Pow2
  .text.__log10Pow5
-                0x00000000c00077f8       0x14 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(libc_tinystdio_ryu_log10.c.o)
-                0x00000000c00077f8                __log10Pow5
+                0x00000000c00076f0       0x14 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(libc_tinystdio_ryu_log10.c.o)
+                0x00000000c00076f0                __log10Pow5
  .text.__pow5bits
-                0x00000000c000780c       0x18 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(libc_tinystdio_ryu_pow5bits.c.o)
-                0x00000000c000780c                __pow5bits
+                0x00000000c0007704       0x18 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(libc_tinystdio_ryu_pow5bits.c.o)
+                0x00000000c0007704                __pow5bits
  .text.__pow5Factor
-                0x00000000c0007824       0x2c /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(libc_tinystdio_ryu_table.c.o)
-                0x00000000c0007824                __pow5Factor
+                0x00000000c000771c       0x2c /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(libc_tinystdio_ryu_table.c.o)
+                0x00000000c000771c                __pow5Factor
  .text.__double_computePow5
-                0x00000000c0007850      0x100 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(libc_tinystdio_ryu_table.c.o)
-                0x00000000c0007850                __double_computePow5
+                0x00000000c0007748      0x100 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(libc_tinystdio_ryu_table.c.o)
+                0x00000000c0007748                __double_computePow5
  .text.__double_computeInvPow5
-                0x00000000c0007950      0x104 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(libc_tinystdio_ryu_table.c.o)
-                0x00000000c0007950                __double_computeInvPow5
+                0x00000000c0007848      0x104 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(libc_tinystdio_ryu_table.c.o)
+                0x00000000c0007848                __double_computeInvPow5
  .text.__dtox_engine
-                0x00000000c0007a54      0x114 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(libc_tinystdio_dtox_engine.c.o)
-                0x00000000c0007a54                __dtox_engine
+                0x00000000c000794c      0x114 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/../../../../aarch64-zephyr-elf/lib/space/libc.a(libc_tinystdio_dtox_engine.c.o)
+                0x00000000c000794c                __dtox_engine
  *(SORT_BY_ALIGNMENT(.gnu.linkonce.t.*))
                 0x00000000c0008000                . = ALIGN (_region_min_align)
- *fill*         0x00000000c0007b68      0x498 
+ *fill*         0x00000000c0007a60      0x5a0 
                 0x00000000c0008000                __text_region_end = .
                 0x0000000000008000                __text_region_size = (__text_region_end - __text_region_start)
                 0x00000000c0008000                . = ALIGN (_region_min_align)
@@ -3646,7 +3656,6 @@ noinit          0x00000000c00163e0     0x7000
  .comment       0x000000000000001f       0x20 zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
  .comment       0x000000000000001f       0x20 modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
  .comment       0x000000000000001f       0x20 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
- .comment       0x000000000000001f       0x20 modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
  .comment       0x000000000000001f       0x20 zephyr/kernel/libkernel.a(device.c.obj)
  .comment       0x000000000000001f       0x20 zephyr/kernel/libkernel.a(fatal.c.obj)
  .comment       0x000000000000001f       0x20 zephyr/kernel/libkernel.a(init.c.obj)
@@ -3671,7 +3680,7 @@ noinit          0x00000000c00163e0     0x7000
 .debug_sfnames
  *(SORT_BY_ALIGNMENT(.debug_sfnames))
 
-.debug_aranges  0x0000000000000000     0x1dc0
+.debug_aranges  0x0000000000000000     0x1cf0
  *(SORT_BY_ALIGNMENT(.debug_aranges))
  .debug_aranges
                 0x0000000000000000       0x40 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(early_mem_funcs.S.obj)
@@ -3756,34 +3765,32 @@ noinit          0x00000000c00163e0     0x7000
  .debug_aranges
                 0x0000000000001270      0x210 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
  .debug_aranges
-                0x0000000000001480       0xd0 modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
+                0x0000000000001480       0x80 zephyr/kernel/libkernel.a(device.c.obj)
  .debug_aranges
-                0x0000000000001550       0x80 zephyr/kernel/libkernel.a(device.c.obj)
+                0x0000000000001500       0x60 zephyr/kernel/libkernel.a(fatal.c.obj)
  .debug_aranges
-                0x00000000000015d0       0x60 zephyr/kernel/libkernel.a(fatal.c.obj)
+                0x0000000000001560       0x70 zephyr/kernel/libkernel.a(init.c.obj)
  .debug_aranges
-                0x0000000000001630       0x70 zephyr/kernel/libkernel.a(init.c.obj)
+                0x00000000000015d0       0x40 zephyr/kernel/libkernel.a(idle.c.obj)
  .debug_aranges
-                0x00000000000016a0       0x40 zephyr/kernel/libkernel.a(idle.c.obj)
+                0x0000000000001610      0x1a0 zephyr/kernel/libkernel.a(thread.c.obj)
  .debug_aranges
-                0x00000000000016e0      0x1a0 zephyr/kernel/libkernel.a(thread.c.obj)
+                0x00000000000017b0      0x1d0 zephyr/kernel/libkernel.a(sched.c.obj)
  .debug_aranges
-                0x0000000000001880      0x1d0 zephyr/kernel/libkernel.a(sched.c.obj)
+                0x0000000000001980       0x90 zephyr/kernel/libkernel.a(scheduler.c.obj)
  .debug_aranges
-                0x0000000000001a50       0x90 zephyr/kernel/libkernel.a(scheduler.c.obj)
+                0x0000000000001a10       0x80 zephyr/kernel/libkernel.a(timeslicing.c.obj)
  .debug_aranges
-                0x0000000000001ae0       0x80 zephyr/kernel/libkernel.a(timeslicing.c.obj)
+                0x0000000000001a90      0x120 zephyr/kernel/libkernel.a(timeout.c.obj)
  .debug_aranges
-                0x0000000000001b60      0x120 zephyr/kernel/libkernel.a(timeout.c.obj)
+                0x0000000000001bb0      0x120 zephyr/kernel/libkernel.a(mmu.c.obj)
  .debug_aranges
-                0x0000000000001c80      0x120 zephyr/kernel/libkernel.a(mmu.c.obj)
- .debug_aranges
-                0x0000000000001da0       0x20 zephyr/arch/common/libisr_tables.a(isr_tables.c.obj)
+                0x0000000000001cd0       0x20 zephyr/arch/common/libisr_tables.a(isr_tables.c.obj)
 
 .debug_pubnames
  *(SORT_BY_ALIGNMENT(.debug_pubnames))
 
-.debug_info     0x0000000000000000    0x37e9e
+.debug_info     0x0000000000000000    0x36488
  *(SORT_BY_ALIGNMENT(.debug_info) SORT_BY_ALIGNMENT(.gnu.linkonce.wi.*))
  .debug_info    0x0000000000000000      0x1cf zephyr/CMakeFiles/offsets.dir/./arch/arm64/core/offsets/offsets.c.obj
  .debug_info    0x00000000000001cf       0xe2 app/libapp.a(main.c.obj)
@@ -3793,53 +3800,52 @@ noinit          0x00000000c00163e0     0x7000
  .debug_info    0x0000000000004ac1     0x279f zephyr/libzephyr.a(bitarray.c.obj)
  .debug_info    0x0000000000007260      0x20f zephyr/libzephyr.a(bitmask.c.obj)
  .debug_info    0x000000000000746f       0x45 zephyr/libzephyr.a(configs.c.obj)
- .debug_info    0x00000000000074b4     0x105d zephyr/libzephyr.a(soc.c.obj)
- .debug_info    0x0000000000008511      0x17f zephyr/libzephyr.a(mmu_regions.c.obj)
- .debug_info    0x0000000000008690      0x87f zephyr/libzephyr.a(thread_entry.c.obj)
- .debug_info    0x0000000000008f0f      0x219 zephyr/arch/common/libarch__common.a(init.c.obj)
- .debug_info    0x0000000000009128      0x141 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(cpu_idle.c.obj)
- .debug_info    0x0000000000009269       0x23 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(early_mem_funcs.S.obj)
- .debug_info    0x000000000000928c     0x14f3 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fatal.c.obj)
- .debug_info    0x000000000000a77f       0xa7 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_init.c.obj)
- .debug_info    0x000000000000a826      0x4fe zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_manage.c.obj)
- .debug_info    0x000000000000ad24      0x8a3 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(prep_c.c.obj)
- .debug_info    0x000000000000b5c7       0x23 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.S.obj)
- .debug_info    0x000000000000b5ea     0x152b zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
- .debug_info    0x000000000000cb15       0x23 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(switch.S.obj)
- .debug_info    0x000000000000cb38      0x95c zephyr/arch/arch/arm64/core/libarch__arm64__core.a(thread.c.obj)
- .debug_info    0x000000000000d494       0x23 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(vector_table.S.obj)
- .debug_info    0x000000000000d4b7     0x1630 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
- .debug_info    0x000000000000eae7       0x23 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.S.obj)
- .debug_info    0x000000000000eb0a     0x2899 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
- .debug_info    0x00000000000113a3       0x29 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(isr_wrapper.S.obj)
- .debug_info    0x00000000000113cc      0x7ea zephyr/arch/arch/arm64/core/libarch__arm64__core.a(tls.c.obj)
- .debug_info    0x0000000000011bb6       0x28 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(header.S.obj)
- .debug_info    0x0000000000011bde      0x3da zephyr/lib/libc/picolibc/liblib__libc__picolibc.a(stdio.c.obj)
- .debug_info    0x0000000000011fb8      0xe61 zephyr/lib/libc/common/liblib__libc__common.a(malloc.c.obj)
- .debug_info    0x0000000000012e19     0x2fdd zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
- .debug_info    0x0000000000015df6      0xf2e zephyr/drivers/clock_control/libdrivers__clock_control.a(clock_control_mcux_ccm.c.obj)
- .debug_info    0x0000000000016d24      0x919 zephyr/drivers/console/libdrivers__console.a(uart_console.c.obj)
- .debug_info    0x000000000001763d      0x204 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(common.c.obj)
- .debug_info    0x0000000000017841      0x87e zephyr/drivers/pinctrl/libdrivers__pinctrl.a(pinctrl_imx.c.obj)
- .debug_info    0x00000000000180bf     0x2464 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
- .debug_info    0x000000000001a523       0x92 zephyr/drivers/timer/libdrivers__timer.a(sys_lpm_hooks_stubs.c.obj)
- .debug_info    0x000000000001a5b5     0x12dd zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
- .debug_info    0x000000000001b892     0x30e1 modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
- .debug_info    0x000000000001e973     0x3515 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
- .debug_info    0x0000000000021e88     0x127a modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
- .debug_info    0x0000000000023102      0x435 zephyr/kernel/libkernel.a(device.c.obj)
- .debug_info    0x0000000000023537      0xec0 zephyr/kernel/libkernel.a(fatal.c.obj)
- .debug_info    0x00000000000243f7     0x1b64 zephyr/kernel/libkernel.a(init.c.obj)
- .debug_info    0x0000000000025f5b      0x332 zephyr/kernel/libkernel.a(idle.c.obj)
- .debug_info    0x000000000002628d     0x34f2 zephyr/kernel/libkernel.a(thread.c.obj)
- .debug_info    0x000000000002977f     0x6a5d zephyr/kernel/libkernel.a(sched.c.obj)
- .debug_info    0x00000000000301dc     0x133d zephyr/kernel/libkernel.a(scheduler.c.obj)
- .debug_info    0x0000000000031519     0x1388 zephyr/kernel/libkernel.a(timeslicing.c.obj)
- .debug_info    0x00000000000328a1     0x217d zephyr/kernel/libkernel.a(timeout.c.obj)
- .debug_info    0x0000000000034a1e     0x3319 zephyr/kernel/libkernel.a(mmu.c.obj)
- .debug_info    0x0000000000037d37      0x167 zephyr/arch/common/libisr_tables.a(isr_tables.c.obj)
+ .debug_info    0x00000000000074b4      0x8c1 zephyr/libzephyr.a(soc.c.obj)
+ .debug_info    0x0000000000007d75      0x17f zephyr/libzephyr.a(mmu_regions.c.obj)
+ .debug_info    0x0000000000007ef4      0x87f zephyr/libzephyr.a(thread_entry.c.obj)
+ .debug_info    0x0000000000008773      0x219 zephyr/arch/common/libarch__common.a(init.c.obj)
+ .debug_info    0x000000000000898c      0x141 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(cpu_idle.c.obj)
+ .debug_info    0x0000000000008acd       0x23 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(early_mem_funcs.S.obj)
+ .debug_info    0x0000000000008af0     0x14f3 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fatal.c.obj)
+ .debug_info    0x0000000000009fe3       0xa7 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_init.c.obj)
+ .debug_info    0x000000000000a08a      0x4fe zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_manage.c.obj)
+ .debug_info    0x000000000000a588      0x8a3 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(prep_c.c.obj)
+ .debug_info    0x000000000000ae2b       0x23 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.S.obj)
+ .debug_info    0x000000000000ae4e     0x152b zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
+ .debug_info    0x000000000000c379       0x23 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(switch.S.obj)
+ .debug_info    0x000000000000c39c      0x95c zephyr/arch/arch/arm64/core/libarch__arm64__core.a(thread.c.obj)
+ .debug_info    0x000000000000ccf8       0x23 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(vector_table.S.obj)
+ .debug_info    0x000000000000cd1b     0x1630 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
+ .debug_info    0x000000000000e34b       0x23 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.S.obj)
+ .debug_info    0x000000000000e36e     0x2899 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
+ .debug_info    0x0000000000010c07       0x29 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(isr_wrapper.S.obj)
+ .debug_info    0x0000000000010c30      0x7ea zephyr/arch/arch/arm64/core/libarch__arm64__core.a(tls.c.obj)
+ .debug_info    0x000000000001141a       0x28 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(header.S.obj)
+ .debug_info    0x0000000000011442      0x3da zephyr/lib/libc/picolibc/liblib__libc__picolibc.a(stdio.c.obj)
+ .debug_info    0x000000000001181c      0xe61 zephyr/lib/libc/common/liblib__libc__common.a(malloc.c.obj)
+ .debug_info    0x000000000001267d     0x2fdd zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
+ .debug_info    0x000000000001565a      0xf2e zephyr/drivers/clock_control/libdrivers__clock_control.a(clock_control_mcux_ccm.c.obj)
+ .debug_info    0x0000000000016588      0x919 zephyr/drivers/console/libdrivers__console.a(uart_console.c.obj)
+ .debug_info    0x0000000000016ea1      0x204 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(common.c.obj)
+ .debug_info    0x00000000000170a5      0x87e zephyr/drivers/pinctrl/libdrivers__pinctrl.a(pinctrl_imx.c.obj)
+ .debug_info    0x0000000000017923     0x2464 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+ .debug_info    0x0000000000019d87       0x92 zephyr/drivers/timer/libdrivers__timer.a(sys_lpm_hooks_stubs.c.obj)
+ .debug_info    0x0000000000019e19     0x12dd zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
+ .debug_info    0x000000000001b0f6     0x30e1 modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
+ .debug_info    0x000000000001e1d7     0x3515 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
+ .debug_info    0x00000000000216ec      0x435 zephyr/kernel/libkernel.a(device.c.obj)
+ .debug_info    0x0000000000021b21      0xec0 zephyr/kernel/libkernel.a(fatal.c.obj)
+ .debug_info    0x00000000000229e1     0x1b64 zephyr/kernel/libkernel.a(init.c.obj)
+ .debug_info    0x0000000000024545      0x332 zephyr/kernel/libkernel.a(idle.c.obj)
+ .debug_info    0x0000000000024877     0x34f2 zephyr/kernel/libkernel.a(thread.c.obj)
+ .debug_info    0x0000000000027d69     0x6a5d zephyr/kernel/libkernel.a(sched.c.obj)
+ .debug_info    0x000000000002e7c6     0x133d zephyr/kernel/libkernel.a(scheduler.c.obj)
+ .debug_info    0x000000000002fb03     0x1388 zephyr/kernel/libkernel.a(timeslicing.c.obj)
+ .debug_info    0x0000000000030e8b     0x217d zephyr/kernel/libkernel.a(timeout.c.obj)
+ .debug_info    0x0000000000033008     0x3319 zephyr/kernel/libkernel.a(mmu.c.obj)
+ .debug_info    0x0000000000036321      0x167 zephyr/arch/common/libisr_tables.a(isr_tables.c.obj)
 
-.debug_abbrev   0x0000000000000000     0x93be
+.debug_abbrev   0x0000000000000000     0x8f5c
  *(SORT_BY_ALIGNMENT(.debug_abbrev))
  .debug_abbrev  0x0000000000000000       0xbf zephyr/CMakeFiles/offsets.dir/./arch/arm64/core/offsets/offsets.c.obj
  .debug_abbrev  0x00000000000000bf       0x8a app/libapp.a(main.c.obj)
@@ -3849,53 +3855,52 @@ noinit          0x00000000c00163e0     0x7000
  .debug_abbrev  0x0000000000000ae8      0x46f zephyr/libzephyr.a(bitarray.c.obj)
  .debug_abbrev  0x0000000000000f57      0x10a zephyr/libzephyr.a(bitmask.c.obj)
  .debug_abbrev  0x0000000000001061       0x2d zephyr/libzephyr.a(configs.c.obj)
- .debug_abbrev  0x000000000000108e      0x270 zephyr/libzephyr.a(soc.c.obj)
- .debug_abbrev  0x00000000000012fe       0xbf zephyr/libzephyr.a(mmu_regions.c.obj)
- .debug_abbrev  0x00000000000013bd      0x309 zephyr/libzephyr.a(thread_entry.c.obj)
- .debug_abbrev  0x00000000000016c6       0xe8 zephyr/arch/common/libarch__common.a(init.c.obj)
- .debug_abbrev  0x00000000000017ae       0x83 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(cpu_idle.c.obj)
- .debug_abbrev  0x0000000000001831       0x12 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(early_mem_funcs.S.obj)
- .debug_abbrev  0x0000000000001843      0x435 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fatal.c.obj)
- .debug_abbrev  0x0000000000001c78       0x43 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_init.c.obj)
- .debug_abbrev  0x0000000000001cbb      0x186 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_manage.c.obj)
- .debug_abbrev  0x0000000000001e41      0x2c0 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(prep_c.c.obj)
- .debug_abbrev  0x0000000000002101       0x12 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.S.obj)
- .debug_abbrev  0x0000000000002113      0x333 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
- .debug_abbrev  0x0000000000002446       0x12 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(switch.S.obj)
- .debug_abbrev  0x0000000000002458      0x2a4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(thread.c.obj)
- .debug_abbrev  0x00000000000026fc       0x12 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(vector_table.S.obj)
- .debug_abbrev  0x000000000000270e      0x4ce zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
- .debug_abbrev  0x0000000000002bdc       0x12 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.S.obj)
- .debug_abbrev  0x0000000000002bee      0x58c zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
- .debug_abbrev  0x000000000000317a       0x14 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(isr_wrapper.S.obj)
- .debug_abbrev  0x000000000000318e      0x2d1 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(tls.c.obj)
- .debug_abbrev  0x000000000000345f       0x14 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(header.S.obj)
- .debug_abbrev  0x0000000000003473      0x1eb zephyr/lib/libc/picolibc/liblib__libc__picolibc.a(stdio.c.obj)
- .debug_abbrev  0x000000000000365e      0x4ae zephyr/lib/libc/common/liblib__libc__common.a(malloc.c.obj)
- .debug_abbrev  0x0000000000003b0c      0x62a zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
- .debug_abbrev  0x0000000000004136      0x33c zephyr/drivers/clock_control/libdrivers__clock_control.a(clock_control_mcux_ccm.c.obj)
- .debug_abbrev  0x0000000000004472      0x335 zephyr/drivers/console/libdrivers__console.a(uart_console.c.obj)
- .debug_abbrev  0x00000000000047a7       0xe6 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(common.c.obj)
- .debug_abbrev  0x000000000000488d      0x2b7 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(pinctrl_imx.c.obj)
- .debug_abbrev  0x0000000000004b44      0x541 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
- .debug_abbrev  0x0000000000005085       0x43 zephyr/drivers/timer/libdrivers__timer.a(sys_lpm_hooks_stubs.c.obj)
- .debug_abbrev  0x00000000000050c8      0x4b9 zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
- .debug_abbrev  0x0000000000005581      0x3a3 modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
- .debug_abbrev  0x0000000000005924      0x5a3 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
- .debug_abbrev  0x0000000000005ec7      0x32f modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
- .debug_abbrev  0x00000000000061f6      0x203 zephyr/kernel/libkernel.a(device.c.obj)
- .debug_abbrev  0x00000000000063f9      0x47b zephyr/kernel/libkernel.a(fatal.c.obj)
- .debug_abbrev  0x0000000000006874      0x6f2 zephyr/kernel/libkernel.a(init.c.obj)
- .debug_abbrev  0x0000000000006f66      0x1b6 zephyr/kernel/libkernel.a(idle.c.obj)
- .debug_abbrev  0x000000000000711c      0x6af zephyr/kernel/libkernel.a(thread.c.obj)
- .debug_abbrev  0x00000000000077cb      0x678 zephyr/kernel/libkernel.a(sched.c.obj)
- .debug_abbrev  0x0000000000007e43      0x4b6 zephyr/kernel/libkernel.a(scheduler.c.obj)
- .debug_abbrev  0x00000000000082f9      0x4cc zephyr/kernel/libkernel.a(timeslicing.c.obj)
- .debug_abbrev  0x00000000000087c5      0x537 zephyr/kernel/libkernel.a(timeout.c.obj)
- .debug_abbrev  0x0000000000008cfc      0x5cf zephyr/kernel/libkernel.a(mmu.c.obj)
- .debug_abbrev  0x00000000000092cb       0xf3 zephyr/arch/common/libisr_tables.a(isr_tables.c.obj)
+ .debug_abbrev  0x000000000000108e      0x13d zephyr/libzephyr.a(soc.c.obj)
+ .debug_abbrev  0x00000000000011cb       0xbf zephyr/libzephyr.a(mmu_regions.c.obj)
+ .debug_abbrev  0x000000000000128a      0x309 zephyr/libzephyr.a(thread_entry.c.obj)
+ .debug_abbrev  0x0000000000001593       0xe8 zephyr/arch/common/libarch__common.a(init.c.obj)
+ .debug_abbrev  0x000000000000167b       0x83 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(cpu_idle.c.obj)
+ .debug_abbrev  0x00000000000016fe       0x12 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(early_mem_funcs.S.obj)
+ .debug_abbrev  0x0000000000001710      0x435 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fatal.c.obj)
+ .debug_abbrev  0x0000000000001b45       0x43 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_init.c.obj)
+ .debug_abbrev  0x0000000000001b88      0x186 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_manage.c.obj)
+ .debug_abbrev  0x0000000000001d0e      0x2c0 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(prep_c.c.obj)
+ .debug_abbrev  0x0000000000001fce       0x12 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.S.obj)
+ .debug_abbrev  0x0000000000001fe0      0x333 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
+ .debug_abbrev  0x0000000000002313       0x12 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(switch.S.obj)
+ .debug_abbrev  0x0000000000002325      0x2a4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(thread.c.obj)
+ .debug_abbrev  0x00000000000025c9       0x12 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(vector_table.S.obj)
+ .debug_abbrev  0x00000000000025db      0x4ce zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
+ .debug_abbrev  0x0000000000002aa9       0x12 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.S.obj)
+ .debug_abbrev  0x0000000000002abb      0x58c zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
+ .debug_abbrev  0x0000000000003047       0x14 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(isr_wrapper.S.obj)
+ .debug_abbrev  0x000000000000305b      0x2d1 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(tls.c.obj)
+ .debug_abbrev  0x000000000000332c       0x14 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(header.S.obj)
+ .debug_abbrev  0x0000000000003340      0x1eb zephyr/lib/libc/picolibc/liblib__libc__picolibc.a(stdio.c.obj)
+ .debug_abbrev  0x000000000000352b      0x4ae zephyr/lib/libc/common/liblib__libc__common.a(malloc.c.obj)
+ .debug_abbrev  0x00000000000039d9      0x62a zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
+ .debug_abbrev  0x0000000000004003      0x33c zephyr/drivers/clock_control/libdrivers__clock_control.a(clock_control_mcux_ccm.c.obj)
+ .debug_abbrev  0x000000000000433f      0x335 zephyr/drivers/console/libdrivers__console.a(uart_console.c.obj)
+ .debug_abbrev  0x0000000000004674       0xe6 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(common.c.obj)
+ .debug_abbrev  0x000000000000475a      0x2b7 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(pinctrl_imx.c.obj)
+ .debug_abbrev  0x0000000000004a11      0x541 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+ .debug_abbrev  0x0000000000004f52       0x43 zephyr/drivers/timer/libdrivers__timer.a(sys_lpm_hooks_stubs.c.obj)
+ .debug_abbrev  0x0000000000004f95      0x4b9 zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
+ .debug_abbrev  0x000000000000544e      0x3a3 modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
+ .debug_abbrev  0x00000000000057f1      0x5a3 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
+ .debug_abbrev  0x0000000000005d94      0x203 zephyr/kernel/libkernel.a(device.c.obj)
+ .debug_abbrev  0x0000000000005f97      0x47b zephyr/kernel/libkernel.a(fatal.c.obj)
+ .debug_abbrev  0x0000000000006412      0x6f2 zephyr/kernel/libkernel.a(init.c.obj)
+ .debug_abbrev  0x0000000000006b04      0x1b6 zephyr/kernel/libkernel.a(idle.c.obj)
+ .debug_abbrev  0x0000000000006cba      0x6af zephyr/kernel/libkernel.a(thread.c.obj)
+ .debug_abbrev  0x0000000000007369      0x678 zephyr/kernel/libkernel.a(sched.c.obj)
+ .debug_abbrev  0x00000000000079e1      0x4b6 zephyr/kernel/libkernel.a(scheduler.c.obj)
+ .debug_abbrev  0x0000000000007e97      0x4cc zephyr/kernel/libkernel.a(timeslicing.c.obj)
+ .debug_abbrev  0x0000000000008363      0x537 zephyr/kernel/libkernel.a(timeout.c.obj)
+ .debug_abbrev  0x000000000000889a      0x5cf zephyr/kernel/libkernel.a(mmu.c.obj)
+ .debug_abbrev  0x0000000000008e69       0xf3 zephyr/arch/common/libisr_tables.a(isr_tables.c.obj)
 
-.debug_line     0x0000000000000000    0x12ee9
+.debug_line     0x0000000000000000    0x12b65
  *(SORT_BY_ALIGNMENT(.debug_line) SORT_BY_ALIGNMENT(.debug_line.*) SORT_BY_ALIGNMENT(.debug_line_end))
  .debug_line    0x0000000000000000       0xb4 zephyr/CMakeFiles/offsets.dir/./arch/arm64/core/offsets/offsets.c.obj
  .debug_line    0x00000000000000b4       0x74 app/libapp.a(main.c.obj)
@@ -3904,54 +3909,53 @@ noinit          0x00000000c00163e0     0x7000
  .debug_line    0x00000000000015fd      0x269 zephyr/libzephyr.a(printk.c.obj)
  .debug_line    0x0000000000001866     0x13ef zephyr/libzephyr.a(bitarray.c.obj)
  .debug_line    0x0000000000002c55      0x1ad zephyr/libzephyr.a(bitmask.c.obj)
- .debug_line    0x0000000000002e02      0x16a zephyr/libzephyr.a(configs.c.obj)
- .debug_line    0x0000000000002f6c      0x1b3 zephyr/libzephyr.a(soc.c.obj)
- .debug_line    0x000000000000311f       0x5e zephyr/libzephyr.a(mmu_regions.c.obj)
- .debug_line    0x000000000000317d      0x13b zephyr/libzephyr.a(thread_entry.c.obj)
- .debug_line    0x00000000000032b8       0xb0 zephyr/arch/common/libarch__common.a(init.c.obj)
- .debug_line    0x0000000000003368       0xb8 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(cpu_idle.c.obj)
- .debug_line    0x0000000000003420       0x7e zephyr/arch/arch/arm64/core/libarch__arm64__core.a(early_mem_funcs.S.obj)
- .debug_line    0x000000000000349e      0x661 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fatal.c.obj)
- .debug_line    0x0000000000003aff       0x50 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_init.c.obj)
- .debug_line    0x0000000000003b4f      0x13d zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_manage.c.obj)
- .debug_line    0x0000000000003c8c      0x10e zephyr/arch/arch/arm64/core/libarch__arm64__core.a(prep_c.c.obj)
- .debug_line    0x0000000000003d9a       0xcb zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.S.obj)
- .debug_line    0x0000000000003e65      0x74a zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
- .debug_line    0x00000000000045af       0xa1 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(switch.S.obj)
- .debug_line    0x0000000000004650      0x16f zephyr/arch/arch/arm64/core/libarch__arm64__core.a(thread.c.obj)
- .debug_line    0x00000000000047bf       0xbc zephyr/arch/arch/arm64/core/libarch__arm64__core.a(vector_table.S.obj)
- .debug_line    0x000000000000487b      0x65f zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
- .debug_line    0x0000000000004eda       0x8a zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.S.obj)
- .debug_line    0x0000000000004f64      0xe51 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
- .debug_line    0x0000000000005db5       0x7e zephyr/arch/arch/arm64/core/libarch__arm64__core.a(isr_wrapper.S.obj)
- .debug_line    0x0000000000005e33      0x14d zephyr/arch/arch/arm64/core/libarch__arm64__core.a(tls.c.obj)
- .debug_line    0x0000000000005f80       0x4d zephyr/arch/arch/arm64/core/libarch__arm64__core.a(header.S.obj)
- .debug_line    0x0000000000005fcd      0x124 zephyr/lib/libc/picolibc/liblib__libc__picolibc.a(stdio.c.obj)
- .debug_line    0x00000000000060f1      0x29e zephyr/lib/libc/common/liblib__libc__common.a(malloc.c.obj)
- .debug_line    0x000000000000638f     0x1800 zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
- .debug_line    0x0000000000007b8f      0x20c zephyr/drivers/clock_control/libdrivers__clock_control.a(clock_control_mcux_ccm.c.obj)
- .debug_line    0x0000000000007d9b      0x1bd zephyr/drivers/console/libdrivers__console.a(uart_console.c.obj)
- .debug_line    0x0000000000007f58       0xa3 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(common.c.obj)
- .debug_line    0x0000000000007ffb      0x1ce zephyr/drivers/pinctrl/libdrivers__pinctrl.a(pinctrl_imx.c.obj)
- .debug_line    0x00000000000081c9      0x862 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
- .debug_line    0x0000000000008a2b       0x50 zephyr/drivers/timer/libdrivers__timer.a(sys_lpm_hooks_stubs.c.obj)
- .debug_line    0x0000000000008a7b      0x5e1 zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
- .debug_line    0x000000000000905c     0x11aa modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
- .debug_line    0x000000000000a206     0x1856 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
- .debug_line    0x000000000000ba5c      0x2cc modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
- .debug_line    0x000000000000bd28      0x22b zephyr/kernel/libkernel.a(device.c.obj)
- .debug_line    0x000000000000bf53      0x2c0 zephyr/kernel/libkernel.a(fatal.c.obj)
- .debug_line    0x000000000000c213      0x64e zephyr/kernel/libkernel.a(init.c.obj)
- .debug_line    0x000000000000c861      0x11e zephyr/kernel/libkernel.a(idle.c.obj)
- .debug_line    0x000000000000c97f      0xf8a zephyr/kernel/libkernel.a(thread.c.obj)
- .debug_line    0x000000000000d909     0x29fc zephyr/kernel/libkernel.a(sched.c.obj)
- .debug_line    0x0000000000010305      0x4d3 zephyr/kernel/libkernel.a(scheduler.c.obj)
- .debug_line    0x00000000000107d8      0x4cf zephyr/kernel/libkernel.a(timeslicing.c.obj)
- .debug_line    0x0000000000010ca7      0xfa0 zephyr/kernel/libkernel.a(timeout.c.obj)
- .debug_line    0x0000000000011c47     0x124d zephyr/kernel/libkernel.a(mmu.c.obj)
- .debug_line    0x0000000000012e94       0x55 zephyr/arch/common/libisr_tables.a(isr_tables.c.obj)
+ .debug_line    0x0000000000002e02      0x169 zephyr/libzephyr.a(configs.c.obj)
+ .debug_line    0x0000000000002f6b       0xfc zephyr/libzephyr.a(soc.c.obj)
+ .debug_line    0x0000000000003067       0x5e zephyr/libzephyr.a(mmu_regions.c.obj)
+ .debug_line    0x00000000000030c5      0x13b zephyr/libzephyr.a(thread_entry.c.obj)
+ .debug_line    0x0000000000003200       0xb0 zephyr/arch/common/libarch__common.a(init.c.obj)
+ .debug_line    0x00000000000032b0       0xb8 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(cpu_idle.c.obj)
+ .debug_line    0x0000000000003368       0x7e zephyr/arch/arch/arm64/core/libarch__arm64__core.a(early_mem_funcs.S.obj)
+ .debug_line    0x00000000000033e6      0x661 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fatal.c.obj)
+ .debug_line    0x0000000000003a47       0x50 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_init.c.obj)
+ .debug_line    0x0000000000003a97      0x13d zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_manage.c.obj)
+ .debug_line    0x0000000000003bd4      0x10e zephyr/arch/arch/arm64/core/libarch__arm64__core.a(prep_c.c.obj)
+ .debug_line    0x0000000000003ce2       0xcb zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.S.obj)
+ .debug_line    0x0000000000003dad      0x74a zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
+ .debug_line    0x00000000000044f7       0xa1 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(switch.S.obj)
+ .debug_line    0x0000000000004598      0x16f zephyr/arch/arch/arm64/core/libarch__arm64__core.a(thread.c.obj)
+ .debug_line    0x0000000000004707       0xbc zephyr/arch/arch/arm64/core/libarch__arm64__core.a(vector_table.S.obj)
+ .debug_line    0x00000000000047c3      0x65f zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
+ .debug_line    0x0000000000004e22       0x8a zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.S.obj)
+ .debug_line    0x0000000000004eac      0xe51 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
+ .debug_line    0x0000000000005cfd       0x7e zephyr/arch/arch/arm64/core/libarch__arm64__core.a(isr_wrapper.S.obj)
+ .debug_line    0x0000000000005d7b      0x14d zephyr/arch/arch/arm64/core/libarch__arm64__core.a(tls.c.obj)
+ .debug_line    0x0000000000005ec8       0x4d zephyr/arch/arch/arm64/core/libarch__arm64__core.a(header.S.obj)
+ .debug_line    0x0000000000005f15      0x124 zephyr/lib/libc/picolibc/liblib__libc__picolibc.a(stdio.c.obj)
+ .debug_line    0x0000000000006039      0x29e zephyr/lib/libc/common/liblib__libc__common.a(malloc.c.obj)
+ .debug_line    0x00000000000062d7     0x1800 zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
+ .debug_line    0x0000000000007ad7      0x20c zephyr/drivers/clock_control/libdrivers__clock_control.a(clock_control_mcux_ccm.c.obj)
+ .debug_line    0x0000000000007ce3      0x1bd zephyr/drivers/console/libdrivers__console.a(uart_console.c.obj)
+ .debug_line    0x0000000000007ea0       0xa3 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(common.c.obj)
+ .debug_line    0x0000000000007f43      0x1ce zephyr/drivers/pinctrl/libdrivers__pinctrl.a(pinctrl_imx.c.obj)
+ .debug_line    0x0000000000008111      0x862 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+ .debug_line    0x0000000000008973       0x50 zephyr/drivers/timer/libdrivers__timer.a(sys_lpm_hooks_stubs.c.obj)
+ .debug_line    0x00000000000089c3      0x5e1 zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
+ .debug_line    0x0000000000008fa4     0x11aa modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
+ .debug_line    0x000000000000a14e     0x1856 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
+ .debug_line    0x000000000000b9a4      0x22b zephyr/kernel/libkernel.a(device.c.obj)
+ .debug_line    0x000000000000bbcf      0x2c0 zephyr/kernel/libkernel.a(fatal.c.obj)
+ .debug_line    0x000000000000be8f      0x64e zephyr/kernel/libkernel.a(init.c.obj)
+ .debug_line    0x000000000000c4dd      0x11e zephyr/kernel/libkernel.a(idle.c.obj)
+ .debug_line    0x000000000000c5fb      0xf8a zephyr/kernel/libkernel.a(thread.c.obj)
+ .debug_line    0x000000000000d585     0x29fc zephyr/kernel/libkernel.a(sched.c.obj)
+ .debug_line    0x000000000000ff81      0x4d3 zephyr/kernel/libkernel.a(scheduler.c.obj)
+ .debug_line    0x0000000000010454      0x4cf zephyr/kernel/libkernel.a(timeslicing.c.obj)
+ .debug_line    0x0000000000010923      0xfa0 zephyr/kernel/libkernel.a(timeout.c.obj)
+ .debug_line    0x00000000000118c3     0x124d zephyr/kernel/libkernel.a(mmu.c.obj)
+ .debug_line    0x0000000000012b10       0x55 zephyr/arch/common/libisr_tables.a(isr_tables.c.obj)
 
-.debug_frame    0x0000000000000000     0x3750
+.debug_frame    0x0000000000000000     0x3620
  *(SORT_BY_ALIGNMENT(.debug_frame))
  .debug_frame   0x0000000000000000       0x28 zephyr/CMakeFiles/offsets.dir/./arch/arm64/core/offsets/offsets.c.obj
  .debug_frame   0x0000000000000028       0x38 app/libapp.a(main.c.obj)
@@ -3961,103 +3965,101 @@ noinit          0x00000000c00163e0     0x7000
  .debug_frame   0x00000000000004c0      0x2c8 zephyr/libzephyr.a(bitarray.c.obj)
  .debug_frame   0x0000000000000788       0x28 zephyr/libzephyr.a(bitmask.c.obj)
  .debug_frame   0x00000000000007b0       0x28 zephyr/libzephyr.a(configs.c.obj)
- .debug_frame   0x00000000000007d8       0x68 zephyr/libzephyr.a(soc.c.obj)
- .debug_frame   0x0000000000000840       0x40 zephyr/libzephyr.a(thread_entry.c.obj)
- .debug_frame   0x0000000000000880       0x58 zephyr/arch/common/libarch__common.a(init.c.obj)
- .debug_frame   0x00000000000008d8       0x40 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(cpu_idle.c.obj)
- .debug_frame   0x0000000000000918       0x70 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fatal.c.obj)
- .debug_frame   0x0000000000000988       0x28 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_init.c.obj)
- .debug_frame   0x00000000000009b0       0xe0 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_manage.c.obj)
- .debug_frame   0x0000000000000a90       0x48 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(prep_c.c.obj)
- .debug_frame   0x0000000000000ad8      0x128 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
- .debug_frame   0x0000000000000c00       0x30 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(switch.S.obj)
- .debug_frame   0x0000000000000c30       0x68 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(thread.c.obj)
- .debug_frame   0x0000000000000c98      0x1c8 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(vector_table.S.obj)
- .debug_frame   0x0000000000000e60      0x118 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
- .debug_frame   0x0000000000000f78      0x230 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
- .debug_frame   0x00000000000011a8       0x48 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(tls.c.obj)
- .debug_frame   0x00000000000011f0       0x90 zephyr/lib/libc/picolibc/liblib__libc__picolibc.a(stdio.c.obj)
- .debug_frame   0x0000000000001280      0x120 zephyr/lib/libc/common/liblib__libc__common.a(malloc.c.obj)
- .debug_frame   0x00000000000013a0      0x218 zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
- .debug_frame   0x00000000000015b8       0xc8 zephyr/drivers/clock_control/libdrivers__clock_control.a(clock_control_mcux_ccm.c.obj)
- .debug_frame   0x0000000000001680       0x88 zephyr/drivers/console/libdrivers__console.a(uart_console.c.obj)
- .debug_frame   0x0000000000001708       0x28 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(common.c.obj)
- .debug_frame   0x0000000000001730       0x40 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(pinctrl_imx.c.obj)
- .debug_frame   0x0000000000001770      0x2d0 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
- .debug_frame   0x0000000000001a40       0x28 zephyr/drivers/timer/libdrivers__timer.a(sys_lpm_hooks_stubs.c.obj)
- .debug_frame   0x0000000000001a68       0xe0 zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
- .debug_frame   0x0000000000001b48      0x400 modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
- .debug_frame   0x0000000000001f48      0x400 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
- .debug_frame   0x0000000000002348      0x118 modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
- .debug_frame   0x0000000000002460       0xd8 zephyr/kernel/libkernel.a(device.c.obj)
- .debug_frame   0x0000000000002538       0xa8 zephyr/kernel/libkernel.a(fatal.c.obj)
- .debug_frame   0x00000000000025e0      0x128 zephyr/kernel/libkernel.a(init.c.obj)
- .debug_frame   0x0000000000002708       0x48 zephyr/kernel/libkernel.a(idle.c.obj)
- .debug_frame   0x0000000000002750      0x368 zephyr/kernel/libkernel.a(thread.c.obj)
- .debug_frame   0x0000000000002ab8      0x4b8 zephyr/kernel/libkernel.a(sched.c.obj)
- .debug_frame   0x0000000000002f70       0xf0 zephyr/kernel/libkernel.a(scheduler.c.obj)
- .debug_frame   0x0000000000003060      0x108 zephyr/kernel/libkernel.a(timeslicing.c.obj)
- .debug_frame   0x0000000000003168      0x298 zephyr/kernel/libkernel.a(timeout.c.obj)
- .debug_frame   0x0000000000003400      0x300 zephyr/kernel/libkernel.a(mmu.c.obj)
- .debug_frame   0x0000000000003700       0x28 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/space/libgcc.a(_lshrdi3.o)
- .debug_frame   0x0000000000003728       0x28 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/space/libgcc.a(_ashldi3.o)
+ .debug_frame   0x00000000000007d8       0x50 zephyr/libzephyr.a(soc.c.obj)
+ .debug_frame   0x0000000000000828       0x40 zephyr/libzephyr.a(thread_entry.c.obj)
+ .debug_frame   0x0000000000000868       0x58 zephyr/arch/common/libarch__common.a(init.c.obj)
+ .debug_frame   0x00000000000008c0       0x40 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(cpu_idle.c.obj)
+ .debug_frame   0x0000000000000900       0x70 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fatal.c.obj)
+ .debug_frame   0x0000000000000970       0x28 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_init.c.obj)
+ .debug_frame   0x0000000000000998       0xe0 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_manage.c.obj)
+ .debug_frame   0x0000000000000a78       0x48 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(prep_c.c.obj)
+ .debug_frame   0x0000000000000ac0      0x128 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
+ .debug_frame   0x0000000000000be8       0x30 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(switch.S.obj)
+ .debug_frame   0x0000000000000c18       0x68 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(thread.c.obj)
+ .debug_frame   0x0000000000000c80      0x1c8 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(vector_table.S.obj)
+ .debug_frame   0x0000000000000e48      0x118 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
+ .debug_frame   0x0000000000000f60      0x230 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
+ .debug_frame   0x0000000000001190       0x48 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(tls.c.obj)
+ .debug_frame   0x00000000000011d8       0x90 zephyr/lib/libc/picolibc/liblib__libc__picolibc.a(stdio.c.obj)
+ .debug_frame   0x0000000000001268      0x120 zephyr/lib/libc/common/liblib__libc__common.a(malloc.c.obj)
+ .debug_frame   0x0000000000001388      0x218 zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
+ .debug_frame   0x00000000000015a0       0xc8 zephyr/drivers/clock_control/libdrivers__clock_control.a(clock_control_mcux_ccm.c.obj)
+ .debug_frame   0x0000000000001668       0x88 zephyr/drivers/console/libdrivers__console.a(uart_console.c.obj)
+ .debug_frame   0x00000000000016f0       0x28 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(common.c.obj)
+ .debug_frame   0x0000000000001718       0x40 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(pinctrl_imx.c.obj)
+ .debug_frame   0x0000000000001758      0x2d0 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+ .debug_frame   0x0000000000001a28       0x28 zephyr/drivers/timer/libdrivers__timer.a(sys_lpm_hooks_stubs.c.obj)
+ .debug_frame   0x0000000000001a50       0xe0 zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
+ .debug_frame   0x0000000000001b30      0x400 modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
+ .debug_frame   0x0000000000001f30      0x400 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
+ .debug_frame   0x0000000000002330       0xd8 zephyr/kernel/libkernel.a(device.c.obj)
+ .debug_frame   0x0000000000002408       0xa8 zephyr/kernel/libkernel.a(fatal.c.obj)
+ .debug_frame   0x00000000000024b0      0x128 zephyr/kernel/libkernel.a(init.c.obj)
+ .debug_frame   0x00000000000025d8       0x48 zephyr/kernel/libkernel.a(idle.c.obj)
+ .debug_frame   0x0000000000002620      0x368 zephyr/kernel/libkernel.a(thread.c.obj)
+ .debug_frame   0x0000000000002988      0x4b8 zephyr/kernel/libkernel.a(sched.c.obj)
+ .debug_frame   0x0000000000002e40       0xf0 zephyr/kernel/libkernel.a(scheduler.c.obj)
+ .debug_frame   0x0000000000002f30      0x108 zephyr/kernel/libkernel.a(timeslicing.c.obj)
+ .debug_frame   0x0000000000003038      0x298 zephyr/kernel/libkernel.a(timeout.c.obj)
+ .debug_frame   0x00000000000032d0      0x300 zephyr/kernel/libkernel.a(mmu.c.obj)
+ .debug_frame   0x00000000000035d0       0x28 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/space/libgcc.a(_lshrdi3.o)
+ .debug_frame   0x00000000000035f8       0x28 /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/aarch64-zephyr-elf/bin/../lib/gcc/aarch64-zephyr-elf/14.3.0/space/libgcc.a(_ashldi3.o)
 
-.debug_str      0x0000000000000000     0xb97c
+.debug_str      0x0000000000000000     0xa5a9
  *(SORT_BY_ALIGNMENT(.debug_str))
- .debug_str     0x0000000000000000     0xb97c zephyr/CMakeFiles/offsets.dir/./arch/arm64/core/offsets/offsets.c.obj
+ .debug_str     0x0000000000000000     0xa5a9 zephyr/CMakeFiles/offsets.dir/./arch/arm64/core/offsets/offsets.c.obj
                                         0x35a (size before relaxing)
- .debug_str     0x000000000000b97c      0x1f9 app/libapp.a(main.c.obj)
- .debug_str     0x000000000000b97c      0x90c zephyr/libzephyr.a(heap.c.obj)
- .debug_str     0x000000000000b97c      0x447 zephyr/libzephyr.a(boot_banner.c.obj)
- .debug_str     0x000000000000b97c      0x572 zephyr/libzephyr.a(printk.c.obj)
- .debug_str     0x000000000000b97c      0x613 zephyr/libzephyr.a(bitarray.c.obj)
- .debug_str     0x000000000000b97c      0x281 zephyr/libzephyr.a(bitmask.c.obj)
- .debug_str     0x000000000000b97c      0x173 zephyr/libzephyr.a(configs.c.obj)
- .debug_str     0x000000000000b97c     0x1c48 zephyr/libzephyr.a(soc.c.obj)
- .debug_str     0x000000000000b97c      0x28b zephyr/libzephyr.a(mmu_regions.c.obj)
- .debug_str     0x000000000000b97c      0x74c zephyr/libzephyr.a(thread_entry.c.obj)
- .debug_str     0x000000000000b97c      0x267 zephyr/arch/common/libarch__common.a(init.c.obj)
- .debug_str     0x000000000000b97c      0x242 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(cpu_idle.c.obj)
- .debug_str     0x000000000000b97c       0x61 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(early_mem_funcs.S.obj)
- .debug_str     0x000000000000b97c      0x81f zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fatal.c.obj)
- .debug_str     0x000000000000b97c      0x21f zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_init.c.obj)
- .debug_str     0x000000000000b97c      0x428 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_manage.c.obj)
- .debug_str     0x000000000000b97c      0x629 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(prep_c.c.obj)
- .debug_str     0x000000000000b97c       0x57 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.S.obj)
- .debug_str     0x000000000000b97c      0x6ab zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
- .debug_str     0x000000000000b97c       0x58 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(switch.S.obj)
- .debug_str     0x000000000000b97c      0x5ed zephyr/arch/arch/arm64/core/libarch__arm64__core.a(thread.c.obj)
- .debug_str     0x000000000000b97c       0x5e zephyr/arch/arch/arm64/core/libarch__arm64__core.a(vector_table.S.obj)
- .debug_str     0x000000000000b97c      0x824 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
- .debug_str     0x000000000000b97c       0x55 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.S.obj)
- .debug_str     0x000000000000b97c      0xd59 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
- .debug_str     0x000000000000b97c       0x5d zephyr/arch/arch/arm64/core/libarch__arm64__core.a(isr_wrapper.S.obj)
- .debug_str     0x000000000000b97c      0x5ac zephyr/arch/arch/arm64/core/libarch__arm64__core.a(tls.c.obj)
- .debug_str     0x000000000000b97c       0x58 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(header.S.obj)
- .debug_str     0x000000000000b97c      0x47c zephyr/lib/libc/picolibc/liblib__libc__picolibc.a(stdio.c.obj)
- .debug_str     0x000000000000b97c      0x852 zephyr/lib/libc/common/liblib__libc__common.a(malloc.c.obj)
- .debug_str     0x000000000000b97c      0xa07 zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
- .debug_str     0x000000000000b97c     0x11b5 zephyr/drivers/clock_control/libdrivers__clock_control.a(clock_control_mcux_ccm.c.obj)
- .debug_str     0x000000000000b97c      0x618 zephyr/drivers/console/libdrivers__console.a(uart_console.c.obj)
- .debug_str     0x000000000000b97c      0x312 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(common.c.obj)
- .debug_str     0x000000000000b97c      0xed5 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(pinctrl_imx.c.obj)
- .debug_str     0x000000000000b97c     0x1f17 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
- .debug_str     0x000000000000b97c      0x209 zephyr/drivers/timer/libdrivers__timer.a(sys_lpm_hooks_stubs.c.obj)
- .debug_str     0x000000000000b97c      0x735 zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
- .debug_str     0x000000000000b97c     0x28ce modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
- .debug_str     0x000000000000b97c     0x3119 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
- .debug_str     0x000000000000b97c     0x1d27 modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
- .debug_str     0x000000000000b97c      0x36d zephyr/kernel/libkernel.a(device.c.obj)
- .debug_str     0x000000000000b97c      0x7db zephyr/kernel/libkernel.a(fatal.c.obj)
- .debug_str     0x000000000000b97c      0xe9d zephyr/kernel/libkernel.a(init.c.obj)
- .debug_str     0x000000000000b97c      0x347 zephyr/kernel/libkernel.a(idle.c.obj)
- .debug_str     0x000000000000b97c     0x1260 zephyr/kernel/libkernel.a(thread.c.obj)
- .debug_str     0x000000000000b97c     0x10af zephyr/kernel/libkernel.a(sched.c.obj)
- .debug_str     0x000000000000b97c      0x80f zephyr/kernel/libkernel.a(scheduler.c.obj)
- .debug_str     0x000000000000b97c      0xa7d zephyr/kernel/libkernel.a(timeslicing.c.obj)
- .debug_str     0x000000000000b97c      0x94f zephyr/kernel/libkernel.a(timeout.c.obj)
- .debug_str     0x000000000000b97c      0xcaa zephyr/kernel/libkernel.a(mmu.c.obj)
- .debug_str     0x000000000000b97c      0x275 zephyr/arch/common/libisr_tables.a(isr_tables.c.obj)
+ .debug_str     0x000000000000a5a9      0x1f9 app/libapp.a(main.c.obj)
+ .debug_str     0x000000000000a5a9      0x90c zephyr/libzephyr.a(heap.c.obj)
+ .debug_str     0x000000000000a5a9      0x447 zephyr/libzephyr.a(boot_banner.c.obj)
+ .debug_str     0x000000000000a5a9      0x572 zephyr/libzephyr.a(printk.c.obj)
+ .debug_str     0x000000000000a5a9      0x613 zephyr/libzephyr.a(bitarray.c.obj)
+ .debug_str     0x000000000000a5a9      0x281 zephyr/libzephyr.a(bitmask.c.obj)
+ .debug_str     0x000000000000a5a9      0x173 zephyr/libzephyr.a(configs.c.obj)
+ .debug_str     0x000000000000a5a9      0xf11 zephyr/libzephyr.a(soc.c.obj)
+ .debug_str     0x000000000000a5a9      0x28b zephyr/libzephyr.a(mmu_regions.c.obj)
+ .debug_str     0x000000000000a5a9      0x74c zephyr/libzephyr.a(thread_entry.c.obj)
+ .debug_str     0x000000000000a5a9      0x267 zephyr/arch/common/libarch__common.a(init.c.obj)
+ .debug_str     0x000000000000a5a9      0x242 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(cpu_idle.c.obj)
+ .debug_str     0x000000000000a5a9       0x61 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(early_mem_funcs.S.obj)
+ .debug_str     0x000000000000a5a9      0x81f zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fatal.c.obj)
+ .debug_str     0x000000000000a5a9      0x21f zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_init.c.obj)
+ .debug_str     0x000000000000a5a9      0x428 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_manage.c.obj)
+ .debug_str     0x000000000000a5a9      0x629 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(prep_c.c.obj)
+ .debug_str     0x000000000000a5a9       0x57 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.S.obj)
+ .debug_str     0x000000000000a5a9      0x6ab zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
+ .debug_str     0x000000000000a5a9       0x58 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(switch.S.obj)
+ .debug_str     0x000000000000a5a9      0x5ed zephyr/arch/arch/arm64/core/libarch__arm64__core.a(thread.c.obj)
+ .debug_str     0x000000000000a5a9       0x5e zephyr/arch/arch/arm64/core/libarch__arm64__core.a(vector_table.S.obj)
+ .debug_str     0x000000000000a5a9      0x824 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
+ .debug_str     0x000000000000a5a9       0x55 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.S.obj)
+ .debug_str     0x000000000000a5a9      0xd59 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
+ .debug_str     0x000000000000a5a9       0x5d zephyr/arch/arch/arm64/core/libarch__arm64__core.a(isr_wrapper.S.obj)
+ .debug_str     0x000000000000a5a9      0x5ac zephyr/arch/arch/arm64/core/libarch__arm64__core.a(tls.c.obj)
+ .debug_str     0x000000000000a5a9       0x58 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(header.S.obj)
+ .debug_str     0x000000000000a5a9      0x47c zephyr/lib/libc/picolibc/liblib__libc__picolibc.a(stdio.c.obj)
+ .debug_str     0x000000000000a5a9      0x852 zephyr/lib/libc/common/liblib__libc__common.a(malloc.c.obj)
+ .debug_str     0x000000000000a5a9      0xa07 zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
+ .debug_str     0x000000000000a5a9     0x11b5 zephyr/drivers/clock_control/libdrivers__clock_control.a(clock_control_mcux_ccm.c.obj)
+ .debug_str     0x000000000000a5a9      0x618 zephyr/drivers/console/libdrivers__console.a(uart_console.c.obj)
+ .debug_str     0x000000000000a5a9      0x312 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(common.c.obj)
+ .debug_str     0x000000000000a5a9      0xed5 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(pinctrl_imx.c.obj)
+ .debug_str     0x000000000000a5a9     0x1f17 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+ .debug_str     0x000000000000a5a9      0x209 zephyr/drivers/timer/libdrivers__timer.a(sys_lpm_hooks_stubs.c.obj)
+ .debug_str     0x000000000000a5a9      0x735 zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
+ .debug_str     0x000000000000a5a9     0x28ce modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
+ .debug_str     0x000000000000a5a9     0x3119 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
+ .debug_str     0x000000000000a5a9      0x36d zephyr/kernel/libkernel.a(device.c.obj)
+ .debug_str     0x000000000000a5a9      0x7db zephyr/kernel/libkernel.a(fatal.c.obj)
+ .debug_str     0x000000000000a5a9      0xe9d zephyr/kernel/libkernel.a(init.c.obj)
+ .debug_str     0x000000000000a5a9      0x347 zephyr/kernel/libkernel.a(idle.c.obj)
+ .debug_str     0x000000000000a5a9     0x1260 zephyr/kernel/libkernel.a(thread.c.obj)
+ .debug_str     0x000000000000a5a9     0x10af zephyr/kernel/libkernel.a(sched.c.obj)
+ .debug_str     0x000000000000a5a9      0x80f zephyr/kernel/libkernel.a(scheduler.c.obj)
+ .debug_str     0x000000000000a5a9      0xa7d zephyr/kernel/libkernel.a(timeslicing.c.obj)
+ .debug_str     0x000000000000a5a9      0x94f zephyr/kernel/libkernel.a(timeout.c.obj)
+ .debug_str     0x000000000000a5a9      0xcaa zephyr/kernel/libkernel.a(mmu.c.obj)
+ .debug_str     0x000000000000a5a9      0x275 zephyr/arch/common/libisr_tables.a(isr_tables.c.obj)
 
 .debug_loc
  *(SORT_BY_ALIGNMENT(.debug_loc))
@@ -4087,118 +4089,116 @@ noinit          0x00000000c00163e0     0x7000
  *(SORT_BY_ALIGNMENT(.debug_addr))
 
 .debug_line_str
-                0x0000000000000000     0x1563
+                0x0000000000000000     0x14e1
  *(SORT_BY_ALIGNMENT(.debug_line_str))
  .debug_line_str
-                0x0000000000000000     0x1563 zephyr/CMakeFiles/offsets.dir/./arch/arm64/core/offsets/offsets.c.obj
+                0x0000000000000000     0x14e1 zephyr/CMakeFiles/offsets.dir/./arch/arm64/core/offsets/offsets.c.obj
                                         0x144 (size before relaxing)
  .debug_line_str
-                0x0000000000001563      0x10b app/libapp.a(main.c.obj)
+                0x00000000000014e1      0x10b app/libapp.a(main.c.obj)
  .debug_line_str
-                0x0000000000001563      0x2ed zephyr/libzephyr.a(heap.c.obj)
+                0x00000000000014e1      0x2ed zephyr/libzephyr.a(heap.c.obj)
  .debug_line_str
-                0x0000000000001563      0x1df zephyr/libzephyr.a(boot_banner.c.obj)
+                0x00000000000014e1      0x1df zephyr/libzephyr.a(boot_banner.c.obj)
  .debug_line_str
-                0x0000000000001563      0x2a0 zephyr/libzephyr.a(printk.c.obj)
+                0x00000000000014e1      0x2a0 zephyr/libzephyr.a(printk.c.obj)
  .debug_line_str
-                0x0000000000001563      0x2c3 zephyr/libzephyr.a(bitarray.c.obj)
+                0x00000000000014e1      0x2c3 zephyr/libzephyr.a(bitarray.c.obj)
  .debug_line_str
-                0x0000000000001563      0x21a zephyr/libzephyr.a(bitmask.c.obj)
+                0x00000000000014e1      0x21a zephyr/libzephyr.a(bitmask.c.obj)
  .debug_line_str
-                0x0000000000001563       0xca zephyr/libzephyr.a(configs.c.obj)
+                0x00000000000014e1       0xca zephyr/libzephyr.a(configs.c.obj)
  .debug_line_str
-                0x0000000000001563      0x256 zephyr/libzephyr.a(soc.c.obj)
+                0x00000000000014e1      0x1cc zephyr/libzephyr.a(soc.c.obj)
  .debug_line_str
-                0x0000000000001563      0x23c zephyr/libzephyr.a(mmu_regions.c.obj)
+                0x00000000000014e1      0x23c zephyr/libzephyr.a(mmu_regions.c.obj)
  .debug_line_str
-                0x0000000000001563      0x369 zephyr/libzephyr.a(thread_entry.c.obj)
+                0x00000000000014e1      0x369 zephyr/libzephyr.a(thread_entry.c.obj)
  .debug_line_str
-                0x0000000000001563      0x1a4 zephyr/arch/common/libarch__common.a(init.c.obj)
+                0x00000000000014e1      0x1a4 zephyr/arch/common/libarch__common.a(init.c.obj)
  .debug_line_str
-                0x0000000000001563       0xdc zephyr/arch/arch/arm64/core/libarch__arm64__core.a(cpu_idle.c.obj)
+                0x00000000000014e1       0xdc zephyr/arch/arch/arm64/core/libarch__arm64__core.a(cpu_idle.c.obj)
  .debug_line_str
-                0x0000000000001563       0x53 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(early_mem_funcs.S.obj)
+                0x00000000000014e1       0x53 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(early_mem_funcs.S.obj)
  .debug_line_str
-                0x0000000000001563      0x35f zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fatal.c.obj)
+                0x00000000000014e1      0x35f zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fatal.c.obj)
  .debug_line_str
-                0x0000000000001563       0xa3 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_init.c.obj)
+                0x00000000000014e1       0xa3 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_init.c.obj)
  .debug_line_str
-                0x0000000000001563      0x230 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_manage.c.obj)
+                0x00000000000014e1      0x230 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_manage.c.obj)
  .debug_line_str
-                0x0000000000001563      0x370 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(prep_c.c.obj)
+                0x00000000000014e1      0x370 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(prep_c.c.obj)
  .debug_line_str
-                0x0000000000001563       0x49 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.S.obj)
+                0x00000000000014e1       0x49 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.S.obj)
  .debug_line_str
-                0x0000000000001563      0x269 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
+                0x00000000000014e1      0x269 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
  .debug_line_str
-                0x0000000000001563       0x4a zephyr/arch/arch/arm64/core/libarch__arm64__core.a(switch.S.obj)
+                0x00000000000014e1       0x4a zephyr/arch/arch/arm64/core/libarch__arm64__core.a(switch.S.obj)
  .debug_line_str
-                0x0000000000001563      0x3e4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(thread.c.obj)
+                0x00000000000014e1      0x3e4 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(thread.c.obj)
  .debug_line_str
-                0x0000000000001563       0x50 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(vector_table.S.obj)
+                0x00000000000014e1       0x50 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(vector_table.S.obj)
  .debug_line_str
-                0x0000000000001563      0x348 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
+                0x00000000000014e1      0x348 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
  .debug_line_str
-                0x0000000000001563       0x47 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.S.obj)
+                0x00000000000014e1       0x47 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.S.obj)
  .debug_line_str
-                0x0000000000001563      0x3be zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
+                0x00000000000014e1      0x3be zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
  .debug_line_str
-                0x0000000000001563       0x4f zephyr/arch/arch/arm64/core/libarch__arm64__core.a(isr_wrapper.S.obj)
+                0x00000000000014e1       0x4f zephyr/arch/arch/arm64/core/libarch__arm64__core.a(isr_wrapper.S.obj)
  .debug_line_str
-                0x0000000000001563      0x3a2 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(tls.c.obj)
+                0x00000000000014e1      0x3a2 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(tls.c.obj)
  .debug_line_str
-                0x0000000000001563       0x4a zephyr/arch/arch/arm64/core/libarch__arm64__core.a(header.S.obj)
+                0x00000000000014e1       0x4a zephyr/arch/arch/arm64/core/libarch__arm64__core.a(header.S.obj)
  .debug_line_str
-                0x0000000000001563      0x1f6 zephyr/lib/libc/picolibc/liblib__libc__picolibc.a(stdio.c.obj)
+                0x00000000000014e1      0x1f6 zephyr/lib/libc/picolibc/liblib__libc__picolibc.a(stdio.c.obj)
  .debug_line_str
-                0x0000000000001563      0x415 zephyr/lib/libc/common/liblib__libc__common.a(malloc.c.obj)
+                0x00000000000014e1      0x415 zephyr/lib/libc/common/liblib__libc__common.a(malloc.c.obj)
  .debug_line_str
-                0x0000000000001563      0x3ac zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
+                0x00000000000014e1      0x3ac zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
  .debug_line_str
-                0x0000000000001563      0x2a4 zephyr/drivers/clock_control/libdrivers__clock_control.a(clock_control_mcux_ccm.c.obj)
+                0x00000000000014e1      0x2a4 zephyr/drivers/clock_control/libdrivers__clock_control.a(clock_control_mcux_ccm.c.obj)
  .debug_line_str
-                0x0000000000001563      0x32d zephyr/drivers/console/libdrivers__console.a(uart_console.c.obj)
+                0x00000000000014e1      0x32d zephyr/drivers/console/libdrivers__console.a(uart_console.c.obj)
  .debug_line_str
-                0x0000000000001563      0x1e3 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(common.c.obj)
+                0x00000000000014e1      0x1e3 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(common.c.obj)
  .debug_line_str
-                0x0000000000001563      0x2ac zephyr/drivers/pinctrl/libdrivers__pinctrl.a(pinctrl_imx.c.obj)
+                0x00000000000014e1      0x2ac zephyr/drivers/pinctrl/libdrivers__pinctrl.a(pinctrl_imx.c.obj)
  .debug_line_str
-                0x0000000000001563      0x4c6 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+                0x00000000000014e1      0x4c6 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
  .debug_line_str
-                0x0000000000001563       0xc0 zephyr/drivers/timer/libdrivers__timer.a(sys_lpm_hooks_stubs.c.obj)
+                0x00000000000014e1       0xc0 zephyr/drivers/timer/libdrivers__timer.a(sys_lpm_hooks_stubs.c.obj)
  .debug_line_str
-                0x0000000000001563      0x299 zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
+                0x00000000000014e1      0x299 zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
  .debug_line_str
-                0x0000000000001563      0x21a modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
+                0x00000000000014e1      0x21a modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
  .debug_line_str
-                0x0000000000001563      0x3e3 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
+                0x00000000000014e1      0x3e3 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
  .debug_line_str
-                0x0000000000001563      0x36f modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
+                0x00000000000014e1      0x29c zephyr/kernel/libkernel.a(device.c.obj)
  .debug_line_str
-                0x0000000000001563      0x29c zephyr/kernel/libkernel.a(device.c.obj)
+                0x00000000000014e1      0x3d9 zephyr/kernel/libkernel.a(fatal.c.obj)
  .debug_line_str
-                0x0000000000001563      0x3d9 zephyr/kernel/libkernel.a(fatal.c.obj)
+                0x00000000000014e1      0x544 zephyr/kernel/libkernel.a(init.c.obj)
  .debug_line_str
-                0x0000000000001563      0x544 zephyr/kernel/libkernel.a(init.c.obj)
+                0x00000000000014e1      0x24b zephyr/kernel/libkernel.a(idle.c.obj)
  .debug_line_str
-                0x0000000000001563      0x24b zephyr/kernel/libkernel.a(idle.c.obj)
+                0x00000000000014e1      0x555 zephyr/kernel/libkernel.a(thread.c.obj)
  .debug_line_str
-                0x0000000000001563      0x555 zephyr/kernel/libkernel.a(thread.c.obj)
+                0x00000000000014e1      0x48c zephyr/kernel/libkernel.a(sched.c.obj)
  .debug_line_str
-                0x0000000000001563      0x48c zephyr/kernel/libkernel.a(sched.c.obj)
+                0x00000000000014e1      0x35e zephyr/kernel/libkernel.a(scheduler.c.obj)
  .debug_line_str
-                0x0000000000001563      0x35e zephyr/kernel/libkernel.a(scheduler.c.obj)
+                0x00000000000014e1      0x372 zephyr/kernel/libkernel.a(timeslicing.c.obj)
  .debug_line_str
-                0x0000000000001563      0x372 zephyr/kernel/libkernel.a(timeslicing.c.obj)
+                0x00000000000014e1      0x33e zephyr/kernel/libkernel.a(timeout.c.obj)
  .debug_line_str
-                0x0000000000001563      0x33e zephyr/kernel/libkernel.a(timeout.c.obj)
+                0x00000000000014e1      0x3cc zephyr/kernel/libkernel.a(mmu.c.obj)
  .debug_line_str
-                0x0000000000001563      0x3cc zephyr/kernel/libkernel.a(mmu.c.obj)
- .debug_line_str
-                0x0000000000001563      0x1af zephyr/arch/common/libisr_tables.a(isr_tables.c.obj)
+                0x00000000000014e1      0x1af zephyr/arch/common/libisr_tables.a(isr_tables.c.obj)
 
 .debug_loclists
-                0x0000000000000000    0x13b34
+                0x0000000000000000    0x13900
  *(SORT_BY_ALIGNMENT(.debug_loclists))
  .debug_loclists
                 0x0000000000000000     0x2c5c zephyr/libzephyr.a(heap.c.obj)
@@ -4251,27 +4251,25 @@ noinit          0x00000000c00163e0     0x7000
  .debug_loclists
                 0x000000000000b4fb     0x14a9 modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
  .debug_loclists
-                0x000000000000c9a4      0x23b modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
+                0x000000000000c9a4      0x16e zephyr/kernel/libkernel.a(device.c.obj)
  .debug_loclists
-                0x000000000000cbdf      0x16e zephyr/kernel/libkernel.a(device.c.obj)
+                0x000000000000cb12      0x18e zephyr/kernel/libkernel.a(fatal.c.obj)
  .debug_loclists
-                0x000000000000cd4d      0x18e zephyr/kernel/libkernel.a(fatal.c.obj)
+                0x000000000000cca0      0x428 zephyr/kernel/libkernel.a(init.c.obj)
  .debug_loclists
-                0x000000000000cedb      0x428 zephyr/kernel/libkernel.a(init.c.obj)
+                0x000000000000d0c8       0x5d zephyr/kernel/libkernel.a(idle.c.obj)
  .debug_loclists
-                0x000000000000d303       0x5d zephyr/kernel/libkernel.a(idle.c.obj)
+                0x000000000000d125      0xff9 zephyr/kernel/libkernel.a(thread.c.obj)
  .debug_loclists
-                0x000000000000d360      0xff9 zephyr/kernel/libkernel.a(thread.c.obj)
+                0x000000000000e11e     0x27cb zephyr/kernel/libkernel.a(sched.c.obj)
  .debug_loclists
-                0x000000000000e359     0x27cb zephyr/kernel/libkernel.a(sched.c.obj)
+                0x00000000000108e9      0x464 zephyr/kernel/libkernel.a(scheduler.c.obj)
  .debug_loclists
-                0x0000000000010b24      0x464 zephyr/kernel/libkernel.a(scheduler.c.obj)
+                0x0000000000010d4d      0x35d zephyr/kernel/libkernel.a(timeslicing.c.obj)
  .debug_loclists
-                0x0000000000010f88      0x35d zephyr/kernel/libkernel.a(timeslicing.c.obj)
+                0x00000000000110aa      0xcf0 zephyr/kernel/libkernel.a(timeout.c.obj)
  .debug_loclists
-                0x00000000000112e5      0xce9 zephyr/kernel/libkernel.a(timeout.c.obj)
- .debug_loclists
-                0x0000000000011fce     0x1b66 zephyr/kernel/libkernel.a(mmu.c.obj)
+                0x0000000000011d9a     0x1b66 zephyr/kernel/libkernel.a(mmu.c.obj)
 
 .debug_macro
  *(SORT_BY_ALIGNMENT(.debug_macro))
@@ -4280,7 +4278,7 @@ noinit          0x00000000c00163e0     0x7000
  *(SORT_BY_ALIGNMENT(.debug_names))
 
 .debug_rnglists
-                0x0000000000000000     0x35a0
+                0x0000000000000000     0x3510
  *(SORT_BY_ALIGNMENT(.debug_rnglists))
  .debug_rnglists
                 0x0000000000000000       0x17 zephyr/CMakeFiles/offsets.dir/./arch/arm64/core/offsets/offsets.c.obj
@@ -4299,87 +4297,85 @@ noinit          0x00000000c00163e0     0x7000
  .debug_rnglists
                 0x0000000000000816       0x17 zephyr/libzephyr.a(configs.c.obj)
  .debug_rnglists
-                0x000000000000082d       0x56 zephyr/libzephyr.a(soc.c.obj)
+                0x000000000000082d       0x41 zephyr/libzephyr.a(soc.c.obj)
  .debug_rnglists
-                0x0000000000000883       0x27 zephyr/libzephyr.a(thread_entry.c.obj)
+                0x000000000000086e       0x27 zephyr/libzephyr.a(thread_entry.c.obj)
  .debug_rnglists
-                0x00000000000008aa       0x2b zephyr/arch/common/libarch__common.a(init.c.obj)
+                0x0000000000000895       0x2b zephyr/arch/common/libarch__common.a(init.c.obj)
  .debug_rnglists
-                0x00000000000008d5       0x21 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(cpu_idle.c.obj)
+                0x00000000000008c0       0x21 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(cpu_idle.c.obj)
  .debug_rnglists
-                0x00000000000008f6       0x21 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(early_mem_funcs.S.obj)
+                0x00000000000008e1       0x21 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(early_mem_funcs.S.obj)
  .debug_rnglists
-                0x0000000000000917       0xda zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fatal.c.obj)
+                0x0000000000000902       0xda zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fatal.c.obj)
  .debug_rnglists
-                0x00000000000009f1       0x17 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_init.c.obj)
+                0x00000000000009dc       0x17 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_init.c.obj)
  .debug_rnglists
-                0x0000000000000a08       0x5d zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_manage.c.obj)
+                0x00000000000009f3       0x5d zephyr/arch/arch/arm64/core/libarch__arm64__core.a(irq_manage.c.obj)
  .debug_rnglists
-                0x0000000000000a65       0x21 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(prep_c.c.obj)
+                0x0000000000000a50       0x21 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(prep_c.c.obj)
  .debug_rnglists
-                0x0000000000000a86       0x36 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.S.obj)
+                0x0000000000000a71       0x36 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.S.obj)
  .debug_rnglists
-                0x0000000000000abc      0x120 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
+                0x0000000000000aa7      0x120 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(reset.c.obj)
  .debug_rnglists
-                0x0000000000000bdc       0x22 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(switch.S.obj)
+                0x0000000000000bc7       0x22 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(switch.S.obj)
  .debug_rnglists
-                0x0000000000000bfe       0x22 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(thread.c.obj)
+                0x0000000000000be9       0x22 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(thread.c.obj)
  .debug_rnglists
-                0x0000000000000c20       0x2c zephyr/arch/arch/arm64/core/libarch__arm64__core.a(vector_table.S.obj)
+                0x0000000000000c0b       0x2c zephyr/arch/arch/arm64/core/libarch__arm64__core.a(vector_table.S.obj)
  .debug_rnglists
-                0x0000000000000c4c       0xee zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
+                0x0000000000000c37       0xee zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.c.obj)
  .debug_rnglists
-                0x0000000000000d3a       0x21 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.S.obj)
+                0x0000000000000d25       0x21 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(fpu.S.obj)
  .debug_rnglists
-                0x0000000000000d5b      0x270 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
+                0x0000000000000d46      0x270 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(mmu.c.obj)
  .debug_rnglists
-                0x0000000000000fcb       0x40 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(tls.c.obj)
+                0x0000000000000fb6       0x40 zephyr/arch/arch/arm64/core/libarch__arm64__core.a(tls.c.obj)
  .debug_rnglists
-                0x000000000000100b       0x45 zephyr/lib/libc/picolibc/liblib__libc__picolibc.a(stdio.c.obj)
+                0x0000000000000ff6       0x45 zephyr/lib/libc/picolibc/liblib__libc__picolibc.a(stdio.c.obj)
  .debug_rnglists
-                0x0000000000001050       0x53 zephyr/lib/libc/common/liblib__libc__common.a(malloc.c.obj)
+                0x000000000000103b       0x53 zephyr/lib/libc/common/liblib__libc__common.a(malloc.c.obj)
  .debug_rnglists
-                0x00000000000010a3      0x41d zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
+                0x000000000000108e      0x41d zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a(intc_gicv3.c.obj)
  .debug_rnglists
-                0x00000000000014c0       0x8a zephyr/drivers/clock_control/libdrivers__clock_control.a(clock_control_mcux_ccm.c.obj)
+                0x00000000000014ab       0x8a zephyr/drivers/clock_control/libdrivers__clock_control.a(clock_control_mcux_ccm.c.obj)
  .debug_rnglists
-                0x000000000000154a       0x3b zephyr/drivers/console/libdrivers__console.a(uart_console.c.obj)
+                0x0000000000001535       0x3b zephyr/drivers/console/libdrivers__console.a(uart_console.c.obj)
  .debug_rnglists
-                0x0000000000001585       0x17 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(common.c.obj)
+                0x0000000000001570       0x17 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(common.c.obj)
  .debug_rnglists
-                0x000000000000159c       0x54 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(pinctrl_imx.c.obj)
+                0x0000000000001587       0x54 zephyr/drivers/pinctrl/libdrivers__pinctrl.a(pinctrl_imx.c.obj)
  .debug_rnglists
-                0x00000000000015f0      0x173 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
+                0x00000000000015db      0x173 zephyr/drivers/serial/libdrivers__serial.a(uart_mcux_iuart.c.obj)
  .debug_rnglists
-                0x0000000000001763       0x17 zephyr/drivers/timer/libdrivers__timer.a(sys_lpm_hooks_stubs.c.obj)
+                0x000000000000174e       0x17 zephyr/drivers/timer/libdrivers__timer.a(sys_lpm_hooks_stubs.c.obj)
  .debug_rnglists
-                0x000000000000177a       0xe3 zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
+                0x0000000000001765       0xe3 zephyr/drivers/timer/libdrivers__timer.a(arm_arch_timer.c.obj)
  .debug_rnglists
-                0x000000000000185d      0x321 modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
+                0x0000000000001848      0x321 modules/hal_nxp/libmodules__hal_nxp.a(fsl_clock.c.obj)
  .debug_rnglists
-                0x0000000000001b7e      0x21a modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
+                0x0000000000001b69      0x21a modules/hal_nxp/libmodules__hal_nxp.a(fsl_uart.c.obj)
  .debug_rnglists
-                0x0000000000001d98       0x7b modules/hal_nxp/libmodules__hal_nxp.a(fsl_rdc.c.obj)
+                0x0000000000001d83       0x70 zephyr/kernel/libkernel.a(device.c.obj)
  .debug_rnglists
-                0x0000000000001e13       0x70 zephyr/kernel/libkernel.a(device.c.obj)
+                0x0000000000001df3       0x79 zephyr/kernel/libkernel.a(fatal.c.obj)
  .debug_rnglists
-                0x0000000000001e83       0x79 zephyr/kernel/libkernel.a(fatal.c.obj)
+                0x0000000000001e6c      0x16f zephyr/kernel/libkernel.a(init.c.obj)
  .debug_rnglists
-                0x0000000000001efc      0x16f zephyr/kernel/libkernel.a(init.c.obj)
+                0x0000000000001fdb       0x21 zephyr/kernel/libkernel.a(idle.c.obj)
  .debug_rnglists
-                0x000000000000206b       0x21 zephyr/kernel/libkernel.a(idle.c.obj)
+                0x0000000000001ffc      0x312 zephyr/kernel/libkernel.a(thread.c.obj)
  .debug_rnglists
-                0x000000000000208c      0x312 zephyr/kernel/libkernel.a(thread.c.obj)
+                0x000000000000230e      0x99d zephyr/kernel/libkernel.a(sched.c.obj)
  .debug_rnglists
-                0x000000000000239e      0x99d zephyr/kernel/libkernel.a(sched.c.obj)
+                0x0000000000002cab       0xaa zephyr/kernel/libkernel.a(scheduler.c.obj)
  .debug_rnglists
-                0x0000000000002d3b       0xaa zephyr/kernel/libkernel.a(scheduler.c.obj)
+                0x0000000000002d55       0xc1 zephyr/kernel/libkernel.a(timeslicing.c.obj)
  .debug_rnglists
-                0x0000000000002de5       0xc1 zephyr/kernel/libkernel.a(timeslicing.c.obj)
+                0x0000000000002e16      0x388 zephyr/kernel/libkernel.a(timeout.c.obj)
  .debug_rnglists
-                0x0000000000002ea6      0x388 zephyr/kernel/libkernel.a(timeout.c.obj)
- .debug_rnglists
-                0x000000000000322e      0x372 zephyr/kernel/libkernel.a(mmu.c.obj)
+                0x000000000000319e      0x372 zephyr/kernel/libkernel.a(mmu.c.obj)
 
 .debug_str_offsets
  *(SORT_BY_ALIGNMENT(.debug_str_offsets))

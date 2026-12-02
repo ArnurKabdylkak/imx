@@ -3319,5 +3319,10 @@
   };
  };
 };
+
+
+&rdc {
+ status = "disabled";
+};
 # 0 "<command-line>" 2
 # 1 "/data/imx/zephyr/misc/empty_file.c"
