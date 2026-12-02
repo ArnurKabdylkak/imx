@@ -1,0 +1,6 @@
+name: imx8mp_board_ext
+build:
+  cmake: .
+  kconfig: Kconfig
+  settings:
+    dts_root: .

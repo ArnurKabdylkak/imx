@@ -1,0 +1,7 @@
+uuu_version 1.2.39
+SDPS: boot -f ../../boot/flash.bin
+FB: ucmd setenv fastboot_buffer 0x42800000
+FB: download -f zephyr/zephyr.bin
+FB: ucmd cp.b 0x42800000 0x7e0000 0x20000
+FB: acmd bootaux 0x7e0000
+FB: done

@@ -1,0 +1,47 @@
+/*
+ * LED на GPIO1 для i.MX8M Plus EVK (на плате нет пользовательского LED).
+ * Подключите светодиод с резистором ~330 Ом к выбранному выводу GPIO1
+ * на разъёме расширения. Номер вывода задаётся LED_GPIO1_PIN; сверьте
+ * его со схемой EVK (GPIO1_IO12 занят прерыванием PCA6416 на A53).
+ */
+
+#include <zephyr/dt-bindings/gpio/gpio.h>
+
+#ifndef LED_GPIO1_PIN
+#define LED_GPIO1_PIN 9
+#endif
+
+/ {
+	aliases {
+		led0 = &user_led;
+	};
+
+	leds {
+		compatible = "gpio-leds";
+
+		user_led: led_0 {
+			gpios = <&gpio1 LED_GPIO1_PIN GPIO_ACTIVE_HIGH>;
+			label = "User LED (GPIO1)";
+		};
+	};
+};
+
+&gpio1 {
+	status = "okay";
+	pinmux = <&iomuxc_gpio1_io00_gpio_io_gpio1_io0>,
+		 <&iomuxc_gpio1_io01_gpio_io_gpio1_io1>,
+		 <&iomuxc_gpio1_io02_gpio_io_gpio1_io2>,
+		 <&iomuxc_gpio1_io03_gpio_io_gpio1_io3>,
+		 <&iomuxc_gpio1_io04_gpio_io_gpio1_io4>,
+		 <&iomuxc_gpio1_io05_gpio_io_gpio1_io5>,
+		 <&iomuxc_gpio1_io06_gpio_io_gpio1_io6>,
+		 <&iomuxc_gpio1_io07_gpio_io_gpio1_io7>,
+		 <&iomuxc_gpio1_io08_gpio_io_gpio1_io8>,
+		 <&iomuxc_gpio1_io09_gpio_io_gpio1_io9>,
+		 <&iomuxc_gpio1_io10_gpio_io_gpio1_io10>,
+		 <&iomuxc_gpio1_io11_gpio_io_gpio1_io11>,
+		 <&iomuxc_gpio1_io12_gpio_io_gpio1_io12>,
+		 <&iomuxc_gpio1_io13_gpio_io_gpio1_io13>,
+		 <&iomuxc_gpio1_io14_gpio_io_gpio1_io14>,
+		 <&iomuxc_gpio1_io15_gpio_io_gpio1_io15>;
+};

@@ -1,0 +1,26 @@
+# SPDX-License-Identifier: Apache-2.0
+
+title: NXP i.MX8M Plus ENET_QOS
+
+description: |
+  i.MX8M Plus ENET_QOS controller, a Synopsys DesignWare Ethernet QoS 5.10a
+  core. Only RGMII is supported.
+
+compatible: "nxp,imx8mp-eqos"
+
+include:
+  - name: snps,dwmac.yaml
+  - name: pinctrl-device.yaml
+
+properties:
+  reg:
+    required: true
+
+  interrupts:
+    required: true
+
+  pinctrl-0:
+    required: true
+
+  pinctrl-names:
+    required: true

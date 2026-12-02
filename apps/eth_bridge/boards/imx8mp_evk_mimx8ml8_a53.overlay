@@ -1,0 +1,96 @@
+/*
+ * Второй порт EVK: ENET_QOS (DWC Ethernet QoS 5.10a), RGMII, PHY RTL8211FD
+ * по адресу 1 на собственной шине MDIO. Описание по imx8mp.dtsi и
+ * imx8mp-evk.dts (Linux/U-Boot).
+ */
+
+#include <zephyr/dt-bindings/interrupt-controller/arm-gic.h>
+
+/ {
+	firmware {
+		optee {
+			compatible = "linaro,optee-tz";
+			method = "smc";
+			status = "okay";
+		};
+	};
+
+	soc {
+		eqos: ethernet@30bf0000 {
+			compatible = "nxp,imx8mp-eqos", "snps,dwmac";
+			reg = <0x30bf0000 0x10000>;
+			interrupt-parent = <&gic>;
+			interrupts = <GIC_SPI 135 IRQ_TYPE_LEVEL IRQ_DEFAULT_PRIORITY>;
+			/* CSR clock = ENET_AXI 266 MHz: CR = 5 (/124), MDC ~2.1 MHz */
+			snps,clk-csr = <5>;
+			phy-connection-type = "rgmii";
+			phy-handle = <&eqos_phy>;
+			zephyr,random-mac-address;
+			pinctrl-0 = <&pinmux_eqos>;
+			pinctrl-names = "default";
+			status = "okay";
+
+			eqos_mdio: mdio {
+				compatible = "snps,dwmac-mdio";
+				#address-cells = <1>;
+				#size-cells = <0>;
+				status = "okay";
+
+				eqos_phy: ethernet-phy@1 {
+					compatible = "realtek,rtl8211f";
+					reg = <1>;
+					/* rgmii-id: задержки TXC/RXC даёт PHY, как в Linux */
+					realtek,rgmii-delay = "id";
+					status = "okay";
+				};
+			};
+		};
+	};
+};
+
+&pinctrl {
+	pinmux_eqos: pinmux_eqos {
+		group0 {
+			pinmux = <&iomuxc_enet_rd0_enet_qos_rgmii_rd_enet_qos_rgmii_rd0>,
+				 <&iomuxc_enet_rd1_enet_qos_rgmii_rd_enet_qos_rgmii_rd1>,
+				 <&iomuxc_enet_rd2_enet_qos_rgmii_rd_enet_qos_rgmii_rd2>,
+				 <&iomuxc_enet_rd3_enet_qos_rgmii_rd_enet_qos_rgmii_rd3>,
+				 <&iomuxc_enet_rxc_enet_qos_rgmii_rxc_enet_qos_rgmii_rxc>,
+				 <&iomuxc_enet_rx_ctl_enet_qos_rgmii_rx_ctl_enet_qos_rgmii_rx_ctl>;
+			input-schmitt-enable;
+			slew-rate = "fast";
+			drive-strength = "x1";
+		};
+
+		group1 {
+			pinmux = <&iomuxc_enet_td0_enet_qos_rgmii_td_enet_qos_rgmii_td0>,
+				 <&iomuxc_enet_td1_enet_qos_rgmii_td_enet_qos_rgmii_td1>,
+				 <&iomuxc_enet_td2_enet_qos_rgmii_td_enet_qos_rgmii_td2>,
+				 <&iomuxc_enet_td3_enet_qos_rgmii_td_enet_qos_rgmii_td3>,
+				 <&iomuxc_enet_tx_ctl_enet_qos_rgmii_tx_ctl_enet_qos_rgmii_tx_ctl>,
+				 <&iomuxc_enet_txc_enet_qos_rgmii_txc_enet_qos_rgmii_txc>;
+			slew-rate = "fast";
+			drive-strength = "x6";
+		};
+
+		group2 {
+			pinmux = <&iomuxc_enet_mdc_enet_qos_mdc_enet_qos_mdc>,
+				 <&iomuxc_enet_mdio_enet_qos_mdio_enet_qos_mdio>;
+			slew-rate = "slow";
+			drive-strength = "x4";
+		};
+
+		/* сброс PHY (GPIO4_IO22) - вход GPIO, программно PHY не сбрасывается,
+		 * как и для ENET1 (GPIO4_IO02) в описании платы Zephyr */
+		group3 {
+			pinmux = <&iomuxc_sai2_rxc_gpio_io_gpio4_io22>;
+			slew-rate = "fast";
+			drive-strength = "x1";
+		};
+	};
+};
+
+/* пулы кадров моста не помещаются в 1 МБ платы по умолчанию */
+&dram {
+	reg = <0xc0000000 DT_SIZE_M(16)>;
+};

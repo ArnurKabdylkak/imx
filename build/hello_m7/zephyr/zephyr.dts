@@ -1,0 +1,1787 @@
+/dts-v1/;
+
+/* node '/' defined in zephyr/dts/common/skeleton.dtsi:9 */
+/ {
+	#address-cells = < 0x1 >;            /* in zephyr/dts/common/skeleton.dtsi:10 */
+	#size-cells = < 0x1 >;               /* in zephyr/dts/common/skeleton.dtsi:11 */
+	model = "NXP i.MX8M Plus EVK board"; /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_m7.dts:13 */
+	compatible = "nxp,mimx8mp_evk";      /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_m7.dts:14 */
+
+	/* node '/chosen' defined in zephyr/dts/common/skeleton.dtsi:13 */
+	chosen {
+		zephyr,flash = &itcm;       /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_m7.dts:18 */
+		zephyr,sram = &dtcm;        /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_m7.dts:19 */
+		zephyr,console = &uart4;    /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_m7.dts:21 */
+		zephyr,shell-uart = &uart4; /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_m7.dts:22 */
+	};
+
+	/* node '/aliases' defined in zephyr/dts/common/skeleton.dtsi:15 */
+	aliases {
+	};
+
+	/* node '/soc' defined in zephyr/dts/arm/armv7-m.dtsi:6 */
+	soc {
+		#address-cells = < 0x1 >;     /* in zephyr/dts/arm/armv7-m.dtsi:7 */
+		#size-cells = < 0x1 >;        /* in zephyr/dts/arm/armv7-m.dtsi:8 */
+		compatible = "simple-bus";    /* in zephyr/dts/arm/armv7-m.dtsi:9 */
+		interrupt-parent = < &nvic >; /* in zephyr/dts/arm/armv7-m.dtsi:10 */
+		ranges;                       /* in zephyr/dts/arm/armv7-m.dtsi:11 */
+
+		/* node '/soc/interrupt-controller@e000e100' defined in zephyr/dts/arm/armv7-m.dtsi:13 */
+		nvic: interrupt-controller@e000e100 {
+			#address-cells = < 0x1 >;            /* in zephyr/dts/arm/armv7-m.dtsi:14 */
+			compatible = "arm,v7m-nvic";         /* in zephyr/dts/arm/armv7-m.dtsi:15 */
+			reg = < 0xe000e100 0xc00 >;          /* in zephyr/dts/arm/armv7-m.dtsi:16 */
+			interrupt-controller;                /* in zephyr/dts/arm/armv7-m.dtsi:17 */
+			#interrupt-cells = < 0x2 >;          /* in zephyr/dts/arm/armv7-m.dtsi:18 */
+			arm,num-irq-priority-bits = < 0x4 >; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:383 */
+			phandle = < 0x1 >;                   /* in zephyr/dts/arm/armv7-m.dtsi:10 */
+		};
+
+		/* node '/soc/timer@e000e010' defined in zephyr/dts/arm/armv7-m.dtsi:21 */
+		systick: timer@e000e010 {
+			compatible = "arm,armv7m-systick"; /* in zephyr/dts/arm/armv7-m.dtsi:22 */
+			reg = < 0xe000e010 0x10 >;         /* in zephyr/dts/arm/armv7-m.dtsi:23 */
+		};
+
+		/* node '/soc/itcm@0' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:40 */
+		itcm: itcm@0 {
+			compatible = "nxp,imx-itcm"; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:41 */
+			reg = < 0x0 0x20000 >;       /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:42 */
+		};
+
+		/* node '/soc/dtcm@20000000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:45 */
+		dtcm: dtcm@20000000 {
+			compatible = "nxp,imx-dtcm";  /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:46 */
+			reg = < 0x20000000 0x20000 >; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:47 */
+		};
+
+		/* node '/soc/code@900000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:50 */
+		ocram_code: code@900000 {
+			compatible = "nxp,imx-code-bus"; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:51 */
+			reg = < 0x900000 0x90000 >;      /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:52 */
+		};
+
+		/* node '/soc/memory@20200000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:55 */
+		ocram_sys: memory@20200000 {
+			device_type = "memory";         /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:56 */
+			compatible = "nxp,imx-sys-bus"; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:57 */
+			reg = < 0x20200000 0x90000 >;   /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:58 */
+		};
+
+		/* node '/soc/code@180000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:61 */
+		ocram_s_code: code@180000 {
+			compatible = "nxp,imx-code-bus"; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:62 */
+			reg = < 0x180000 0x9000 >;       /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:63 */
+		};
+
+		/* node '/soc/memory@20180000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:66 */
+		ocram_s_sys: memory@20180000 {
+			device_type = "memory";         /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:67 */
+			compatible = "nxp,imx-sys-bus"; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:68 */
+			reg = < 0x20180000 0x9000 >;    /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:69 */
+		};
+
+		/* node '/soc/code@80000000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:72 */
+		ddr_code: code@80000000 {
+			device_type = "memory";          /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:73 */
+			compatible = "nxp,imx-code-bus"; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:74 */
+			reg = < 0x80000000 0x200000 >;   /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:75 */
+		};
+
+		/* node '/soc/memory@80200000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:78 */
+		ddr_sys: memory@80200000 {
+			device_type = "memory";         /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:79 */
+			compatible = "nxp,imx-sys-bus"; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:80 */
+			reg = < 0x80200000 0x200000 >;  /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:81 */
+		};
+
+		/* node '/soc/ccm@30380000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:84 */
+		ccm: ccm@30380000 {
+			compatible = "nxp,imx-ccm";   /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:85 */
+			reg = < 0x30380000 0x10000 >; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:86 */
+			#clock-cells = < 0x3 >;       /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:87 */
+			phandle = < 0xb4 >;           /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:170 */
+		};
+
+		/* node '/soc/iomuxc@30330000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:90 */
+		iomuxc: iomuxc@30330000 {
+			compatible = "nxp,imx-iomuxc"; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:91 */
+			reg = < 0x30330000 0x10000 >;  /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:92 */
+			status = "okay";               /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:93 */
+
+			/* node '/soc/iomuxc@30330000/pinctrl' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:95 */
+			pinctrl: pinctrl {
+				status = "okay";                   /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:96 */
+				compatible = "nxp,imx8mp-pinctrl"; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:97 */
+
+				/* node '/soc/iomuxc@30330000/pinctrl/flexcan1_default' defined in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:10 */
+				flexcan1_default: flexcan1_default {
+
+					/* node '/soc/iomuxc@30330000/pinctrl/flexcan1_default/group0' defined in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:11 */
+					group0 {
+						pinmux = < &iomuxc_spdif_rx_can_rx_can1_rx >,
+						         < &iomuxc_spdif_tx_can_tx_can1_tx >; /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:12 */
+						bias-pull-up;                                 /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:14 */
+						slew-rate = "fast";                           /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:15 */
+						drive-strength = "x2";                        /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:16 */
+					};
+				};
+
+				/* node '/soc/iomuxc@30330000/pinctrl/flexcan2_default' defined in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:20 */
+				flexcan2_default: flexcan2_default {
+
+					/* node '/soc/iomuxc@30330000/pinctrl/flexcan2_default/group0' defined in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:21 */
+					group0 {
+						pinmux = < &iomuxc_sai5_mclk_can_rx_can2_rx >,
+						         < &iomuxc_sai5_rxd3_can_tx_can2_tx >; /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:22 */
+						bias-pull-up;                                  /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:24 */
+						slew-rate = "fast";                            /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:25 */
+						drive-strength = "x2";                         /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:26 */
+					};
+				};
+
+				/* node '/soc/iomuxc@30330000/pinctrl/sai3_default' defined in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:30 */
+				sai3_default: sai3_default {
+
+					/* node '/soc/iomuxc@30330000/pinctrl/sai3_default/group0' defined in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:31 */
+					group0 {
+						pinmux = < &iomuxc_sai3_txfs_sai_tx_sync_sai3_tx_sync >,
+						         < &iomuxc_sai3_txc_sai_tx_bclk_sai3_tx_bclk >,
+						         < &iomuxc_sai3_rxd_sai_rx_data_sai3_rx_data0 >,
+						         < &iomuxc_sai3_txd_sai_tx_data_sai3_tx_data0 >,
+						         < &iomuxc_sai3_mclk_sai_mclk_sai3_mclk >;       /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:32 */
+						bias-pull-up;                                            /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:37 */
+						slew-rate = "fast";                                      /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:38 */
+						drive-strength = "x6";                                   /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:39 */
+						input-schmitt-enable;                                    /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:40 */
+					};
+				};
+
+				/* node '/soc/iomuxc@30330000/pinctrl/pdm_default' defined in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:44 */
+				pdm_default: pdm_default {
+
+					/* node '/soc/iomuxc@30330000/pinctrl/pdm_default/group0' defined in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:45 */
+					group0 {
+						pinmux = < &iomuxc_sai5_rxc_pdm_clk_pdm_clk >,
+						         < &iomuxc_sai5_rxd0_pdm_bit_stream_pdm_bit_stream0 >,
+						         < &iomuxc_sai5_rxd1_pdm_bit_stream_pdm_bit_stream1 >,
+						         < &iomuxc_sai5_rxd2_pdm_bit_stream_pdm_bit_stream2 >,
+						         < &iomuxc_sai5_rxd3_pdm_bit_stream_pdm_bit_stream3 >; /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:46 */
+						bias-pull-up;                                                  /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:51 */
+						slew-rate = "fast";                                            /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:52 */
+						drive-strength = "x6";                                         /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:53 */
+						input-schmitt-enable;                                          /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:54 */
+					};
+				};
+
+				/* node '/soc/iomuxc@30330000/pinctrl/uart2_default' defined in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:58 */
+				uart2_default: uart2_default {
+
+					/* node '/soc/iomuxc@30330000/pinctrl/uart2_default/group0' defined in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:59 */
+					group0 {
+						pinmux = < &iomuxc_uart2_rxd_uart_rx_uart2_rx >,
+						         < &iomuxc_uart2_txd_uart_tx_uart2_tx >; /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:60 */
+						bias-pull-up;                                    /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:62 */
+						slew-rate = "slow";                              /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:63 */
+						drive-strength = "x1";                           /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:64 */
+					};
+				};
+
+				/* node '/soc/iomuxc@30330000/pinctrl/uart4_default' defined in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:68 */
+				uart4_default: uart4_default {
+					phandle = < 0xb5 >; /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_m7.dts:29 */
+
+					/* node '/soc/iomuxc@30330000/pinctrl/uart4_default/group0' defined in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:69 */
+					group0 {
+						pinmux = < &iomuxc_uart4_rxd_uart_rx_uart4_rx >,
+						         < &iomuxc_uart4_txd_uart_tx_uart4_tx >; /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:70 */
+						bias-pull-up;                                    /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:72 */
+						slew-rate = "slow";                              /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:73 */
+						drive-strength = "x1";                           /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:74 */
+					};
+				};
+
+				/* node '/soc/iomuxc@30330000/pinctrl/pinmux_mdio' defined in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:78 */
+				pinmux_mdio: pinmux_mdio {
+
+					/* node '/soc/iomuxc@30330000/pinctrl/pinmux_mdio/group0' defined in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:79 */
+					group0 {
+						pinmux = < &iomuxc_sai1_rxd2_enet_mdc_enet1_mdc >,
+						         < &iomuxc_sai1_rxd3_enet_mdio_enet1_mdio >; /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:80 */
+						slew-rate = "slow";                                  /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:82 */
+						drive-strength = "x4";                               /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:83 */
+					};
+				};
+
+				/* node '/soc/iomuxc@30330000/pinctrl/pinmux_enet' defined in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:87 */
+				pinmux_enet: pinmux_enet {
+
+					/* node '/soc/iomuxc@30330000/pinctrl/pinmux_enet/group0' defined in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:88 */
+					group0 {
+						pinmux = < &iomuxc_sai1_rxd4_enet_rgmii_rd_enet1_rgmii_rd0 >,
+						         < &iomuxc_sai1_rxd5_enet_rgmii_rd_enet1_rgmii_rd1 >,
+						         < &iomuxc_sai1_rxd6_enet_rgmii_rd_enet1_rgmii_rd2 >,
+						         < &iomuxc_sai1_rxd7_enet_rgmii_rd_enet1_rgmii_rd3 >,
+						         < &iomuxc_sai1_txc_enet_rgmii_rxc_enet1_rgmii_rxc >,
+						         < &iomuxc_sai1_txfs_enet_rgmii_rx_ctl_enet1_rgmii_rx_ctl >; /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:89 */
+						input-schmitt-enable;                                                /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:95 */
+						slew-rate = "fast";                                                  /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:96 */
+						drive-strength = "x1";                                               /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:97 */
+					};
+
+					/* node '/soc/iomuxc@30330000/pinctrl/pinmux_enet/group1' defined in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:100 */
+					group1 {
+						pinmux = < &iomuxc_sai1_txd0_enet_rgmii_td_enet1_rgmii_td0 >,
+						         < &iomuxc_sai1_txd1_enet_rgmii_td_enet1_rgmii_td1 >,
+						         < &iomuxc_sai1_txd2_enet_rgmii_td_enet1_rgmii_td2 >,
+						         < &iomuxc_sai1_txd3_enet_rgmii_td_enet1_rgmii_td3 >,
+						         < &iomuxc_sai1_txd4_enet_rgmii_tx_ctl_enet1_rgmii_tx_ctl >,
+						         < &iomuxc_sai1_txd5_enet_rgmii_txc_enet1_rgmii_txc >;       /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:101 */
+						slew-rate = "fast";                                                  /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:107 */
+						drive-strength = "x6";                                               /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:108 */
+					};
+
+					/* node '/soc/iomuxc@30330000/pinctrl/pinmux_enet/group2' defined in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:111 */
+					group2 {
+						pinmux = < &iomuxc_sai1_rxd0_gpio_io_gpio4_io2 >; /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:112 */
+						slew-rate = "fast";                               /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:113 */
+						drive-strength = "x1";                            /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:114 */
+					};
+				};
+
+				/* node '/soc/iomuxc@30330000/pinctrl/pinmux_i2c3' defined in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:118 */
+				pinmux_i2c3: pinmux_i2c3 {
+
+					/* node '/soc/iomuxc@30330000/pinctrl/pinmux_i2c3/group0' defined in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:119 */
+					group0 {
+						pinmux = < &iomuxc_i2c3_scl_i2c_scl_i2c3_scl >,
+						         < &iomuxc_i2c3_sda_i2c_sda_i2c3_sda >; /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:120 */
+						bias-pull-up;                                   /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:122 */
+						input-schmitt-enable;                           /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:123 */
+						slew-rate = "slow";                             /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:124 */
+						drive-strength = "x4";                          /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:125 */
+						input-enable;                                   /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:126 */
+					};
+				};
+
+				/* node '/soc/iomuxc@30330000/pinctrl/pwm4_default' defined in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:130 */
+				pwm4_default: pwm4_default {
+
+					/* node '/soc/iomuxc@30330000/pinctrl/pwm4_default/group0' defined in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:131 */
+					group0 {
+						pinmux = < &iomuxc_sai5_rxfs_pwm_out_pwm4_out >; /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:132 */
+						slew-rate = "fast";                              /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:133 */
+						drive-strength = "x6";                           /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:134 */
+					};
+				};
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_ECSPI1_MISO_GPIO_IO_GPIO5_IO8' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:36 */
+			iomuxc_ecspi1_miso_gpio_io_gpio5_io8: IOMUXC_ECSPI1_MISO_GPIO_IO_GPIO5_IO8 {
+				pinmux = < 0x303301e8 0x5 0x0 0x0 0x30330448 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:37 */
+				phandle = < 0x9e >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_ECSPI1_MOSI_GPIO_IO_GPIO5_IO7' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:54 */
+			iomuxc_ecspi1_mosi_gpio_io_gpio5_io7: IOMUXC_ECSPI1_MOSI_GPIO_IO_GPIO5_IO7 {
+				pinmux = < 0x303301e4 0x5 0x0 0x0 0x30330444 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:55 */
+				phandle = < 0x9d >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_ECSPI1_SCLK_GPIO_IO_GPIO5_IO6' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:72 */
+			iomuxc_ecspi1_sclk_gpio_io_gpio5_io6: IOMUXC_ECSPI1_SCLK_GPIO_IO_GPIO5_IO6 {
+				pinmux = < 0x303301e0 0x5 0x0 0x0 0x30330440 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:73 */
+				phandle = < 0x9c >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_ECSPI1_SS0_GPIO_IO_GPIO5_IO9' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:90 */
+			iomuxc_ecspi1_ss0_gpio_io_gpio5_io9: IOMUXC_ECSPI1_SS0_GPIO_IO_GPIO5_IO9 {
+				pinmux = < 0x303301ec 0x5 0x0 0x0 0x3033044c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:91 */
+				phandle = < 0x9f >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_ECSPI2_MISO_GPIO_IO_GPIO5_IO12' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:111 */
+			iomuxc_ecspi2_miso_gpio_io_gpio5_io12: IOMUXC_ECSPI2_MISO_GPIO_IO_GPIO5_IO12 {
+				pinmux = < 0x303301f8 0x5 0x0 0x0 0x30330458 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:112 */
+				phandle = < 0xa2 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_ECSPI2_MOSI_GPIO_IO_GPIO5_IO11' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:129 */
+			iomuxc_ecspi2_mosi_gpio_io_gpio5_io11: IOMUXC_ECSPI2_MOSI_GPIO_IO_GPIO5_IO11 {
+				pinmux = < 0x303301f4 0x5 0x0 0x0 0x30330454 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:130 */
+				phandle = < 0xa1 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_ECSPI2_SCLK_GPIO_IO_GPIO5_IO10' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:147 */
+			iomuxc_ecspi2_sclk_gpio_io_gpio5_io10: IOMUXC_ECSPI2_SCLK_GPIO_IO_GPIO5_IO10 {
+				pinmux = < 0x303301f0 0x5 0x0 0x0 0x30330450 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:148 */
+				phandle = < 0xa0 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_ECSPI2_SS0_GPIO_IO_GPIO5_IO13' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:168 */
+			iomuxc_ecspi2_ss0_gpio_io_gpio5_io13: IOMUXC_ECSPI2_SS0_GPIO_IO_GPIO5_IO13 {
+				pinmux = < 0x303301fc 0x5 0x0 0x0 0x3033045c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:169 */
+				phandle = < 0xa3 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_ENET_MDC_GPIO_IO_GPIO1_IO16' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:183 */
+			iomuxc_enet_mdc_gpio_io_gpio1_io16: IOMUXC_ENET_MDC_GPIO_IO_GPIO1_IO16 {
+				pinmux = < 0x30330054 0x5 0x0 0x0 0x303302b4 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:184 */
+				phandle = < 0x36 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_ENET_MDIO_GPIO_IO_GPIO1_IO17' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:195 */
+			iomuxc_enet_mdio_gpio_io_gpio1_io17: IOMUXC_ENET_MDIO_GPIO_IO_GPIO1_IO17 {
+				pinmux = < 0x30330058 0x5 0x0 0x0 0x303302b8 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:196 */
+				phandle = < 0x37 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_ENET_RD0_GPIO_IO_GPIO1_IO26' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:210 */
+			iomuxc_enet_rd0_gpio_io_gpio1_io26: IOMUXC_ENET_RD0_GPIO_IO_GPIO1_IO26 {
+				pinmux = < 0x3033007c 0x5 0x0 0x0 0x303302dc >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:211 */
+				phandle = < 0x40 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_ENET_RD1_GPIO_IO_GPIO1_IO27' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:225 */
+			iomuxc_enet_rd1_gpio_io_gpio1_io27: IOMUXC_ENET_RD1_GPIO_IO_GPIO1_IO27 {
+				pinmux = < 0x30330080 0x5 0x0 0x0 0x303302e0 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:226 */
+				phandle = < 0x41 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_ENET_RD2_GPIO_IO_GPIO1_IO28' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:240 */
+			iomuxc_enet_rd2_gpio_io_gpio1_io28: IOMUXC_ENET_RD2_GPIO_IO_GPIO1_IO28 {
+				pinmux = < 0x30330084 0x5 0x0 0x0 0x303302e4 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:241 */
+				phandle = < 0x42 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_ENET_RD3_GPIO_IO_GPIO1_IO29' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:255 */
+			iomuxc_enet_rd3_gpio_io_gpio1_io29: IOMUXC_ENET_RD3_GPIO_IO_GPIO1_IO29 {
+				pinmux = < 0x30330088 0x5 0x0 0x0 0x303302e8 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:256 */
+				phandle = < 0x43 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_ENET_RXC_GPIO_IO_GPIO1_IO25' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:273 */
+			iomuxc_enet_rxc_gpio_io_gpio1_io25: IOMUXC_ENET_RXC_GPIO_IO_GPIO1_IO25 {
+				pinmux = < 0x30330078 0x5 0x0 0x0 0x303302d8 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:274 */
+				phandle = < 0x3f >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_ENET_RX_CTL_GPIO_IO_GPIO1_IO24' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:288 */
+			iomuxc_enet_rx_ctl_gpio_io_gpio1_io24: IOMUXC_ENET_RX_CTL_GPIO_IO_GPIO1_IO24 {
+				pinmux = < 0x30330074 0x5 0x0 0x0 0x303302d4 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:289 */
+				phandle = < 0x3e >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_ENET_TD0_GPIO_IO_GPIO1_IO21' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:303 */
+			iomuxc_enet_td0_gpio_io_gpio1_io21: IOMUXC_ENET_TD0_GPIO_IO_GPIO1_IO21 {
+				pinmux = < 0x30330068 0x5 0x0 0x0 0x303302c8 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:304 */
+				phandle = < 0x3b >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_ENET_TD1_GPIO_IO_GPIO1_IO20' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:318 */
+			iomuxc_enet_td1_gpio_io_gpio1_io20: IOMUXC_ENET_TD1_GPIO_IO_GPIO1_IO20 {
+				pinmux = < 0x30330064 0x5 0x0 0x0 0x303302c4 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:319 */
+				phandle = < 0x3a >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_ENET_TD2_GPIO_IO_GPIO1_IO19' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:336 */
+			iomuxc_enet_td2_gpio_io_gpio1_io19: IOMUXC_ENET_TD2_GPIO_IO_GPIO1_IO19 {
+				pinmux = < 0x30330060 0x5 0x0 0x0 0x303302c0 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:337 */
+				phandle = < 0x39 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_ENET_TD3_GPIO_IO_GPIO1_IO18' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:351 */
+			iomuxc_enet_td3_gpio_io_gpio1_io18: IOMUXC_ENET_TD3_GPIO_IO_GPIO1_IO18 {
+				pinmux = < 0x3033005c 0x5 0x0 0x0 0x303302bc >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:352 */
+				phandle = < 0x38 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_ENET_TXC_GPIO_IO_GPIO1_IO23' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:369 */
+			iomuxc_enet_txc_gpio_io_gpio1_io23: IOMUXC_ENET_TXC_GPIO_IO_GPIO1_IO23 {
+				pinmux = < 0x30330070 0x5 0x0 0x0 0x303302d0 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:370 */
+				phandle = < 0x3d >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_ENET_TX_CTL_GPIO_IO_GPIO1_IO22' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:381 */
+			iomuxc_enet_tx_ctl_gpio_io_gpio1_io22: IOMUXC_ENET_TX_CTL_GPIO_IO_GPIO1_IO22 {
+				pinmux = < 0x3033006c 0x5 0x0 0x0 0x303302cc >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:382 */
+				phandle = < 0x3c >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_GPIO1_IO00_GPIO_IO_GPIO1_IO0' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:402 */
+			iomuxc_gpio1_io00_gpio_io_gpio1_io0: IOMUXC_GPIO1_IO00_GPIO_IO_GPIO1_IO0 {
+				pinmux = < 0x30330014 0x0 0x0 0x0 0x30330274 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:403 */
+				phandle = < 0x26 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_GPIO1_IO01_GPIO_IO_GPIO1_IO1' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:414 */
+			iomuxc_gpio1_io01_gpio_io_gpio1_io1: IOMUXC_GPIO1_IO01_GPIO_IO_GPIO1_IO1 {
+				pinmux = < 0x30330018 0x0 0x0 0x0 0x30330278 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:415 */
+				phandle = < 0x27 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_GPIO1_IO02_GPIO_IO_GPIO1_IO2' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:423 */
+			iomuxc_gpio1_io02_gpio_io_gpio1_io2: IOMUXC_GPIO1_IO02_GPIO_IO_GPIO1_IO2 {
+				pinmux = < 0x3033001c 0x0 0x0 0x0 0x3033027c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:424 */
+				phandle = < 0x28 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_GPIO1_IO03_GPIO_IO_GPIO1_IO3' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:438 */
+			iomuxc_gpio1_io03_gpio_io_gpio1_io3: IOMUXC_GPIO1_IO03_GPIO_IO_GPIO1_IO3 {
+				pinmux = < 0x30330020 0x0 0x0 0x0 0x30330280 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:439 */
+				phandle = < 0x29 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_GPIO1_IO04_GPIO_IO_GPIO1_IO4' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:450 */
+			iomuxc_gpio1_io04_gpio_io_gpio1_io4: IOMUXC_GPIO1_IO04_GPIO_IO_GPIO1_IO4 {
+				pinmux = < 0x30330024 0x0 0x0 0x0 0x30330284 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:451 */
+				phandle = < 0x2a >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_GPIO1_IO05_GPIO_IO_GPIO1_IO5' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:465 */
+			iomuxc_gpio1_io05_gpio_io_gpio1_io5: IOMUXC_GPIO1_IO05_GPIO_IO_GPIO1_IO5 {
+				pinmux = < 0x30330028 0x0 0x0 0x0 0x30330288 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:466 */
+				phandle = < 0x2b >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_GPIO1_IO06_GPIO_IO_GPIO1_IO6' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:480 */
+			iomuxc_gpio1_io06_gpio_io_gpio1_io6: IOMUXC_GPIO1_IO06_GPIO_IO_GPIO1_IO6 {
+				pinmux = < 0x3033002c 0x0 0x0 0x0 0x3033028c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:481 */
+				phandle = < 0x2c >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_GPIO1_IO07_GPIO_IO_GPIO1_IO7' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:495 */
+			iomuxc_gpio1_io07_gpio_io_gpio1_io7: IOMUXC_GPIO1_IO07_GPIO_IO_GPIO1_IO7 {
+				pinmux = < 0x30330030 0x0 0x0 0x0 0x30330290 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:496 */
+				phandle = < 0x2d >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_GPIO1_IO08_GPIO_IO_GPIO1_IO8' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:510 */
+			iomuxc_gpio1_io08_gpio_io_gpio1_io8: IOMUXC_GPIO1_IO08_GPIO_IO_GPIO1_IO8 {
+				pinmux = < 0x30330034 0x0 0x0 0x0 0x30330294 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:511 */
+				phandle = < 0x2e >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_GPIO1_IO09_GPIO_IO_GPIO1_IO9' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:525 */
+			iomuxc_gpio1_io09_gpio_io_gpio1_io9: IOMUXC_GPIO1_IO09_GPIO_IO_GPIO1_IO9 {
+				pinmux = < 0x30330038 0x0 0x0 0x0 0x30330298 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:526 */
+				phandle = < 0x2f >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_GPIO1_IO10_GPIO_IO_GPIO1_IO10' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:540 */
+			iomuxc_gpio1_io10_gpio_io_gpio1_io10: IOMUXC_GPIO1_IO10_GPIO_IO_GPIO1_IO10 {
+				pinmux = < 0x3033003c 0x0 0x0 0x0 0x3033029c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:541 */
+				phandle = < 0x30 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_GPIO1_IO11_GPIO_IO_GPIO1_IO11' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:552 */
+			iomuxc_gpio1_io11_gpio_io_gpio1_io11: IOMUXC_GPIO1_IO11_GPIO_IO_GPIO1_IO11 {
+				pinmux = < 0x30330040 0x0 0x0 0x0 0x303302a0 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:553 */
+				phandle = < 0x31 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_GPIO1_IO12_GPIO_IO_GPIO1_IO12' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:564 */
+			iomuxc_gpio1_io12_gpio_io_gpio1_io12: IOMUXC_GPIO1_IO12_GPIO_IO_GPIO1_IO12 {
+				pinmux = < 0x30330044 0x0 0x0 0x0 0x303302a4 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:565 */
+				phandle = < 0x32 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_GPIO1_IO13_GPIO_IO_GPIO1_IO13' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:573 */
+			iomuxc_gpio1_io13_gpio_io_gpio1_io13: IOMUXC_GPIO1_IO13_GPIO_IO_GPIO1_IO13 {
+				pinmux = < 0x30330048 0x0 0x0 0x0 0x303302a8 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:574 */
+				phandle = < 0x33 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_GPIO1_IO14_GPIO_IO_GPIO1_IO14' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:585 */
+			iomuxc_gpio1_io14_gpio_io_gpio1_io14: IOMUXC_GPIO1_IO14_GPIO_IO_GPIO1_IO14 {
+				pinmux = < 0x3033004c 0x0 0x0 0x0 0x303302ac >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:586 */
+				phandle = < 0x34 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_GPIO1_IO15_GPIO_IO_GPIO1_IO15' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:600 */
+			iomuxc_gpio1_io15_gpio_io_gpio1_io15: IOMUXC_GPIO1_IO15_GPIO_IO_GPIO1_IO15 {
+				pinmux = < 0x30330050 0x0 0x0 0x0 0x303302b0 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:601 */
+				phandle = < 0x35 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_HDMI_CEC_GPIO_IO_GPIO3_IO28' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:615 */
+			iomuxc_hdmi_cec_gpio_io_gpio3_io28: IOMUXC_HDMI_CEC_GPIO_IO_GPIO3_IO28 {
+				pinmux = < 0x30330248 0x5 0x0 0x0 0x303304a8 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:616 */
+				phandle = < 0x75 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_HDMI_DDC_SCL_GPIO_IO_GPIO3_IO26' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:627 */
+			iomuxc_hdmi_ddc_scl_gpio_io_gpio3_io26: IOMUXC_HDMI_DDC_SCL_GPIO_IO_GPIO3_IO26 {
+				pinmux = < 0x30330240 0x5 0x0 0x0 0x303304a0 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:628 */
+				phandle = < 0x73 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_HDMI_DDC_SDA_GPIO_IO_GPIO3_IO27' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:639 */
+			iomuxc_hdmi_ddc_sda_gpio_io_gpio3_io27: IOMUXC_HDMI_DDC_SDA_GPIO_IO_GPIO3_IO27 {
+				pinmux = < 0x30330244 0x5 0x0 0x0 0x303304a4 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:640 */
+				phandle = < 0x74 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_HDMI_HPD_GPIO_IO_GPIO3_IO29' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:651 */
+			iomuxc_hdmi_hpd_gpio_io_gpio3_io29: IOMUXC_HDMI_HPD_GPIO_IO_GPIO3_IO29 {
+				pinmux = < 0x3033024c 0x5 0x0 0x0 0x303304ac >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:652 */
+				phandle = < 0x76 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_I2C1_SCL_GPIO_IO_GPIO5_IO14' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:669 */
+			iomuxc_i2c1_scl_gpio_io_gpio5_io14: IOMUXC_I2C1_SCL_GPIO_IO_GPIO5_IO14 {
+				pinmux = < 0x30330200 0x5 0x0 0x0 0x30330460 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:670 */
+				phandle = < 0xa4 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_I2C1_SDA_GPIO_IO_GPIO5_IO15' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:681 */
+			iomuxc_i2c1_sda_gpio_io_gpio5_io15: IOMUXC_I2C1_SDA_GPIO_IO_GPIO5_IO15 {
+				pinmux = < 0x30330204 0x5 0x0 0x0 0x30330464 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:682 */
+				phandle = < 0xa5 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_I2C2_SCL_GPIO_IO_GPIO5_IO16' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:696 */
+			iomuxc_i2c2_scl_gpio_io_gpio5_io16: IOMUXC_I2C2_SCL_GPIO_IO_GPIO5_IO16 {
+				pinmux = < 0x30330208 0x5 0x0 0x0 0x30330468 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:697 */
+				phandle = < 0xa6 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_I2C2_SDA_GPIO_IO_GPIO5_IO17' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:711 */
+			iomuxc_i2c2_sda_gpio_io_gpio5_io17: IOMUXC_I2C2_SDA_GPIO_IO_GPIO5_IO17 {
+				pinmux = < 0x3033020c 0x5 0x0 0x0 0x3033046c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:712 */
+				phandle = < 0xa7 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_I2C3_SCL_GPIO_IO_GPIO5_IO18' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:723 */
+			iomuxc_i2c3_scl_gpio_io_gpio5_io18: IOMUXC_I2C3_SCL_GPIO_IO_GPIO5_IO18 {
+				pinmux = < 0x30330210 0x5 0x0 0x0 0x30330470 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:724 */
+				phandle = < 0xa8 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_I2C3_SCL_I2C_SCL_I2C3_SCL' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:729 */
+			iomuxc_i2c3_scl_i2c_scl_i2c3_scl: IOMUXC_I2C3_SCL_I2C_SCL_I2C3_SCL {
+				pinmux = < 0x30330210 0x0 0x303305b4 0x4 0x30330470 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:730 */
+				phandle = < 0x23 >;                                    /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:120 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_I2C3_SDA_GPIO_IO_GPIO5_IO19' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:738 */
+			iomuxc_i2c3_sda_gpio_io_gpio5_io19: IOMUXC_I2C3_SDA_GPIO_IO_GPIO5_IO19 {
+				pinmux = < 0x30330214 0x5 0x0 0x0 0x30330474 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:739 */
+				phandle = < 0xa9 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_I2C3_SDA_I2C_SDA_I2C3_SDA' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:744 */
+			iomuxc_i2c3_sda_i2c_sda_i2c3_sda: IOMUXC_I2C3_SDA_I2C_SDA_I2C3_SDA {
+				pinmux = < 0x30330214 0x0 0x303305b8 0x4 0x30330474 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:745 */
+				phandle = < 0x24 >;                                    /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:120 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_I2C4_SCL_GPIO_IO_GPIO5_IO20' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:753 */
+			iomuxc_i2c4_scl_gpio_io_gpio5_io20: IOMUXC_I2C4_SCL_GPIO_IO_GPIO5_IO20 {
+				pinmux = < 0x30330218 0x5 0x0 0x0 0x30330478 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:754 */
+				phandle = < 0xaa >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_I2C4_SDA_GPIO_IO_GPIO5_IO21' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:768 */
+			iomuxc_i2c4_sda_gpio_io_gpio5_io21: IOMUXC_I2C4_SDA_GPIO_IO_GPIO5_IO21 {
+				pinmux = < 0x3033021c 0x5 0x0 0x0 0x3033047c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:769 */
+				phandle = < 0xab >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_NAND_ALE_GPIO_IO_GPIO3_IO0' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:795 */
+			iomuxc_nand_ale_gpio_io_gpio3_io0: IOMUXC_NAND_ALE_GPIO_IO_GPIO3_IO0 {
+				pinmux = < 0x303300e0 0x5 0x0 0x0 0x30330340 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:796 */
+				phandle = < 0x59 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_NAND_CE0_B_GPIO_IO_GPIO3_IO1' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:819 */
+			iomuxc_nand_ce0_b_gpio_io_gpio3_io1: IOMUXC_NAND_CE0_B_GPIO_IO_GPIO3_IO1 {
+				pinmux = < 0x303300e4 0x5 0x0 0x0 0x30330344 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:820 */
+				phandle = < 0x5a >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_NAND_CE1_B_GPIO_IO_GPIO3_IO2' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:843 */
+			iomuxc_nand_ce1_b_gpio_io_gpio3_io2: IOMUXC_NAND_CE1_B_GPIO_IO_GPIO3_IO2 {
+				pinmux = < 0x303300e8 0x5 0x0 0x0 0x30330348 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:844 */
+				phandle = < 0x5b >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_NAND_CE2_B_GPIO_IO_GPIO3_IO3' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:861 */
+			iomuxc_nand_ce2_b_gpio_io_gpio3_io3: IOMUXC_NAND_CE2_B_GPIO_IO_GPIO3_IO3 {
+				pinmux = < 0x303300ec 0x5 0x0 0x0 0x3033034c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:862 */
+				phandle = < 0x5c >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_NAND_CE3_B_GPIO_IO_GPIO3_IO4' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:879 */
+			iomuxc_nand_ce3_b_gpio_io_gpio3_io4: IOMUXC_NAND_CE3_B_GPIO_IO_GPIO3_IO4 {
+				pinmux = < 0x303300f0 0x5 0x0 0x0 0x30330350 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:880 */
+				phandle = < 0x5d >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_NAND_CLE_GPIO_IO_GPIO3_IO5' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:897 */
+			iomuxc_nand_cle_gpio_io_gpio3_io5: IOMUXC_NAND_CLE_GPIO_IO_GPIO3_IO5 {
+				pinmux = < 0x303300f4 0x5 0x0 0x0 0x30330354 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:898 */
+				phandle = < 0x5e >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_NAND_DATA00_GPIO_IO_GPIO3_IO6' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:918 */
+			iomuxc_nand_data00_gpio_io_gpio3_io6: IOMUXC_NAND_DATA00_GPIO_IO_GPIO3_IO6 {
+				pinmux = < 0x303300f8 0x5 0x0 0x0 0x30330358 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:919 */
+				phandle = < 0x5f >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_NAND_DATA01_GPIO_IO_GPIO3_IO7' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:942 */
+			iomuxc_nand_data01_gpio_io_gpio3_io7: IOMUXC_NAND_DATA01_GPIO_IO_GPIO3_IO7 {
+				pinmux = < 0x303300fc 0x5 0x0 0x0 0x3033035c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:943 */
+				phandle = < 0x60 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_NAND_DATA02_GPIO_IO_GPIO3_IO8' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:966 */
+			iomuxc_nand_data02_gpio_io_gpio3_io8: IOMUXC_NAND_DATA02_GPIO_IO_GPIO3_IO8 {
+				pinmux = < 0x30330100 0x5 0x0 0x0 0x30330360 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:967 */
+				phandle = < 0x61 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_NAND_DATA03_GPIO_IO_GPIO3_IO9' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:990 */
+			iomuxc_nand_data03_gpio_io_gpio3_io9: IOMUXC_NAND_DATA03_GPIO_IO_GPIO3_IO9 {
+				pinmux = < 0x30330104 0x5 0x0 0x0 0x30330364 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:991 */
+				phandle = < 0x62 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_NAND_DATA04_GPIO_IO_GPIO3_IO10' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1014 */
+			iomuxc_nand_data04_gpio_io_gpio3_io10: IOMUXC_NAND_DATA04_GPIO_IO_GPIO3_IO10 {
+				pinmux = < 0x30330108 0x5 0x0 0x0 0x30330368 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1015 */
+				phandle = < 0x63 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_NAND_DATA05_GPIO_IO_GPIO3_IO11' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1035 */
+			iomuxc_nand_data05_gpio_io_gpio3_io11: IOMUXC_NAND_DATA05_GPIO_IO_GPIO3_IO11 {
+				pinmux = < 0x3033010c 0x5 0x0 0x0 0x3033036c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1036 */
+				phandle = < 0x64 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_NAND_DATA06_GPIO_IO_GPIO3_IO12' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1056 */
+			iomuxc_nand_data06_gpio_io_gpio3_io12: IOMUXC_NAND_DATA06_GPIO_IO_GPIO3_IO12 {
+				pinmux = < 0x30330110 0x5 0x0 0x0 0x30330370 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1057 */
+				phandle = < 0x65 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_NAND_DATA07_GPIO_IO_GPIO3_IO13' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1077 */
+			iomuxc_nand_data07_gpio_io_gpio3_io13: IOMUXC_NAND_DATA07_GPIO_IO_GPIO3_IO13 {
+				pinmux = < 0x30330114 0x5 0x0 0x0 0x30330374 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1078 */
+				phandle = < 0x66 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_NAND_DQS_GPIO_IO_GPIO3_IO14' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1098 */
+			iomuxc_nand_dqs_gpio_io_gpio3_io14: IOMUXC_NAND_DQS_GPIO_IO_GPIO3_IO14 {
+				pinmux = < 0x30330118 0x5 0x0 0x0 0x30330378 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1099 */
+				phandle = < 0x67 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_NAND_READY_B_GPIO_IO_GPIO3_IO16' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1119 */
+			iomuxc_nand_ready_b_gpio_io_gpio3_io16: IOMUXC_NAND_READY_B_GPIO_IO_GPIO3_IO16 {
+				pinmux = < 0x30330120 0x5 0x0 0x0 0x30330380 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1120 */
+				phandle = < 0x69 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_NAND_RE_B_GPIO_IO_GPIO3_IO15' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1134 */
+			iomuxc_nand_re_b_gpio_io_gpio3_io15: IOMUXC_NAND_RE_B_GPIO_IO_GPIO3_IO15 {
+				pinmux = < 0x3033011c 0x5 0x0 0x0 0x3033037c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1135 */
+				phandle = < 0x68 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_NAND_WE_B_GPIO_IO_GPIO3_IO17' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1155 */
+			iomuxc_nand_we_b_gpio_io_gpio3_io17: IOMUXC_NAND_WE_B_GPIO_IO_GPIO3_IO17 {
+				pinmux = < 0x30330124 0x5 0x0 0x0 0x30330384 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1156 */
+				phandle = < 0x6a >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_NAND_WP_B_GPIO_IO_GPIO3_IO18' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1170 */
+			iomuxc_nand_wp_b_gpio_io_gpio3_io18: IOMUXC_NAND_WP_B_GPIO_IO_GPIO3_IO18 {
+				pinmux = < 0x30330128 0x5 0x0 0x0 0x30330388 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1171 */
+				phandle = < 0x6b >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_MCLK_GPIO_IO_GPIO4_IO20' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1185 */
+			iomuxc_sai1_mclk_gpio_io_gpio4_io20: IOMUXC_SAI1_MCLK_GPIO_IO_GPIO4_IO20 {
+				pinmux = < 0x30330198 0x5 0x0 0x0 0x303303f8 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1186 */
+				phandle = < 0x8a >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_RXC_GPIO_IO_GPIO4_IO1' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1197 */
+			iomuxc_sai1_rxc_gpio_io_gpio4_io1: IOMUXC_SAI1_RXC_GPIO_IO_GPIO4_IO1 {
+				pinmux = < 0x3033014c 0x5 0x0 0x0 0x303303ac >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1198 */
+				phandle = < 0x78 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_RXD0_GPIO_IO_GPIO4_IO2' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1209 */
+			iomuxc_sai1_rxd0_gpio_io_gpio4_io2: IOMUXC_SAI1_RXD0_GPIO_IO_GPIO4_IO2 {
+				pinmux = < 0x30330150 0x5 0x0 0x0 0x303303b0 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1210 */
+				phandle = < 0x22 >;                             /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:112 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_RXD1_GPIO_IO_GPIO4_IO3' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1224 */
+			iomuxc_sai1_rxd1_gpio_io_gpio4_io3: IOMUXC_SAI1_RXD1_GPIO_IO_GPIO4_IO3 {
+				pinmux = < 0x30330154 0x5 0x0 0x0 0x303303b4 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1225 */
+				phandle = < 0x79 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_RXD2_ENET_MDC_ENET1_MDC' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1233 */
+			iomuxc_sai1_rxd2_enet_mdc_enet1_mdc: IOMUXC_SAI1_RXD2_ENET_MDC_ENET1_MDC {
+				pinmux = < 0x30330158 0x4 0x0 0x0 0x303303b8 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1234 */
+				phandle = < 0x14 >;                             /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:80 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_RXD2_GPIO_IO_GPIO4_IO4' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1236 */
+			iomuxc_sai1_rxd2_gpio_io_gpio4_io4: IOMUXC_SAI1_RXD2_GPIO_IO_GPIO4_IO4 {
+				pinmux = < 0x30330158 0x5 0x0 0x0 0x303303b8 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1237 */
+				phandle = < 0x7a >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_RXD3_ENET_MDIO_ENET1_MDIO' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1245 */
+			iomuxc_sai1_rxd3_enet_mdio_enet1_mdio: IOMUXC_SAI1_RXD3_ENET_MDIO_ENET1_MDIO {
+				pinmux = < 0x3033015c 0x4 0x3033057c 0x1 0x303303bc >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1246 */
+				phandle = < 0x15 >;                                    /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:80 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_RXD3_GPIO_IO_GPIO4_IO5' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1248 */
+			iomuxc_sai1_rxd3_gpio_io_gpio4_io5: IOMUXC_SAI1_RXD3_GPIO_IO_GPIO4_IO5 {
+				pinmux = < 0x3033015c 0x5 0x0 0x0 0x303303bc >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1249 */
+				phandle = < 0x7b >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_RXD4_ENET_RGMII_RD_ENET1_RGMII_RD0' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1257 */
+			iomuxc_sai1_rxd4_enet_rgmii_rd_enet1_rgmii_rd0: IOMUXC_SAI1_RXD4_ENET_RGMII_RD_ENET1_RGMII_RD0 {
+				pinmux = < 0x30330160 0x4 0x30330580 0x1 0x303303c0 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1258 */
+				phandle = < 0x16 >;                                    /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:89 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_RXD4_GPIO_IO_GPIO4_IO6' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1260 */
+			iomuxc_sai1_rxd4_gpio_io_gpio4_io6: IOMUXC_SAI1_RXD4_GPIO_IO_GPIO4_IO6 {
+				pinmux = < 0x30330160 0x5 0x0 0x0 0x303303c0 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1261 */
+				phandle = < 0x7c >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_RXD5_ENET_RGMII_RD_ENET1_RGMII_RD1' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1272 */
+			iomuxc_sai1_rxd5_enet_rgmii_rd_enet1_rgmii_rd1: IOMUXC_SAI1_RXD5_ENET_RGMII_RD_ENET1_RGMII_RD1 {
+				pinmux = < 0x30330164 0x4 0x30330584 0x1 0x303303c4 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1273 */
+				phandle = < 0x17 >;                                    /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:89 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_RXD5_GPIO_IO_GPIO4_IO7' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1275 */
+			iomuxc_sai1_rxd5_gpio_io_gpio4_io7: IOMUXC_SAI1_RXD5_GPIO_IO_GPIO4_IO7 {
+				pinmux = < 0x30330164 0x5 0x0 0x0 0x303303c4 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1276 */
+				phandle = < 0x7d >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_RXD6_ENET_RGMII_RD_ENET1_RGMII_RD2' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1290 */
+			iomuxc_sai1_rxd6_enet_rgmii_rd_enet1_rgmii_rd2: IOMUXC_SAI1_RXD6_ENET_RGMII_RD_ENET1_RGMII_RD2 {
+				pinmux = < 0x30330168 0x4 0x0 0x0 0x303303c8 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1291 */
+				phandle = < 0x18 >;                             /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:89 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_RXD6_GPIO_IO_GPIO4_IO8' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1293 */
+			iomuxc_sai1_rxd6_gpio_io_gpio4_io8: IOMUXC_SAI1_RXD6_GPIO_IO_GPIO4_IO8 {
+				pinmux = < 0x30330168 0x5 0x0 0x0 0x303303c8 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1294 */
+				phandle = < 0x7e >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_RXD7_ENET_RGMII_RD_ENET1_RGMII_RD3' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1305 */
+			iomuxc_sai1_rxd7_enet_rgmii_rd_enet1_rgmii_rd3: IOMUXC_SAI1_RXD7_ENET_RGMII_RD_ENET1_RGMII_RD3 {
+				pinmux = < 0x3033016c 0x4 0x0 0x0 0x303303cc >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1306 */
+				phandle = < 0x19 >;                             /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:89 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_RXD7_GPIO_IO_GPIO4_IO9' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1308 */
+			iomuxc_sai1_rxd7_gpio_io_gpio4_io9: IOMUXC_SAI1_RXD7_GPIO_IO_GPIO4_IO9 {
+				pinmux = < 0x3033016c 0x5 0x0 0x0 0x303303cc >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1309 */
+				phandle = < 0x7f >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_RXFS_GPIO_IO_GPIO4_IO0' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1326 */
+			iomuxc_sai1_rxfs_gpio_io_gpio4_io0: IOMUXC_SAI1_RXFS_GPIO_IO_GPIO4_IO0 {
+				pinmux = < 0x30330148 0x5 0x0 0x0 0x303303a8 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1327 */
+				phandle = < 0x77 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_TXC_ENET_RGMII_RXC_ENET1_RGMII_RXC' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1332 */
+			iomuxc_sai1_txc_enet_rgmii_rxc_enet1_rgmii_rxc: IOMUXC_SAI1_TXC_ENET_RGMII_RXC_ENET1_RGMII_RXC {
+				pinmux = < 0x30330174 0x4 0x0 0x0 0x303303d4 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1333 */
+				phandle = < 0x1a >;                             /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:89 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_TXC_GPIO_IO_GPIO4_IO11' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1335 */
+			iomuxc_sai1_txc_gpio_io_gpio4_io11: IOMUXC_SAI1_TXC_GPIO_IO_GPIO4_IO11 {
+				pinmux = < 0x30330174 0x5 0x0 0x0 0x303303d4 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1336 */
+				phandle = < 0x81 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_TXD0_ENET_RGMII_TD_ENET1_RGMII_TD0' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1341 */
+			iomuxc_sai1_txd0_enet_rgmii_td_enet1_rgmii_td0: IOMUXC_SAI1_TXD0_ENET_RGMII_TD_ENET1_RGMII_TD0 {
+				pinmux = < 0x30330178 0x4 0x0 0x0 0x303303d8 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1342 */
+				phandle = < 0x1c >;                             /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:101 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_TXD0_GPIO_IO_GPIO4_IO12' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1344 */
+			iomuxc_sai1_txd0_gpio_io_gpio4_io12: IOMUXC_SAI1_TXD0_GPIO_IO_GPIO4_IO12 {
+				pinmux = < 0x30330178 0x5 0x0 0x0 0x303303d8 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1345 */
+				phandle = < 0x82 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_TXD1_ENET_RGMII_TD_ENET1_RGMII_TD1' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1350 */
+			iomuxc_sai1_txd1_enet_rgmii_td_enet1_rgmii_td1: IOMUXC_SAI1_TXD1_ENET_RGMII_TD_ENET1_RGMII_TD1 {
+				pinmux = < 0x3033017c 0x4 0x0 0x0 0x303303dc >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1351 */
+				phandle = < 0x1d >;                             /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:101 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_TXD1_GPIO_IO_GPIO4_IO13' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1353 */
+			iomuxc_sai1_txd1_gpio_io_gpio4_io13: IOMUXC_SAI1_TXD1_GPIO_IO_GPIO4_IO13 {
+				pinmux = < 0x3033017c 0x5 0x0 0x0 0x303303dc >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1354 */
+				phandle = < 0x83 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_TXD2_ENET_RGMII_TD_ENET1_RGMII_TD2' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1359 */
+			iomuxc_sai1_txd2_enet_rgmii_td_enet1_rgmii_td2: IOMUXC_SAI1_TXD2_ENET_RGMII_TD_ENET1_RGMII_TD2 {
+				pinmux = < 0x30330180 0x4 0x0 0x0 0x303303e0 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1360 */
+				phandle = < 0x1e >;                             /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:101 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_TXD2_GPIO_IO_GPIO4_IO14' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1362 */
+			iomuxc_sai1_txd2_gpio_io_gpio4_io14: IOMUXC_SAI1_TXD2_GPIO_IO_GPIO4_IO14 {
+				pinmux = < 0x30330180 0x5 0x0 0x0 0x303303e0 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1363 */
+				phandle = < 0x84 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_TXD3_ENET_RGMII_TD_ENET1_RGMII_TD3' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1368 */
+			iomuxc_sai1_txd3_enet_rgmii_td_enet1_rgmii_td3: IOMUXC_SAI1_TXD3_ENET_RGMII_TD_ENET1_RGMII_TD3 {
+				pinmux = < 0x30330184 0x4 0x0 0x0 0x303303e4 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1369 */
+				phandle = < 0x1f >;                             /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:101 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_TXD3_GPIO_IO_GPIO4_IO15' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1371 */
+			iomuxc_sai1_txd3_gpio_io_gpio4_io15: IOMUXC_SAI1_TXD3_GPIO_IO_GPIO4_IO15 {
+				pinmux = < 0x30330184 0x5 0x0 0x0 0x303303e4 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1372 */
+				phandle = < 0x85 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_TXD4_ENET_RGMII_TX_CTL_ENET1_RGMII_TX_CTL' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1377 */
+			iomuxc_sai1_txd4_enet_rgmii_tx_ctl_enet1_rgmii_tx_ctl: IOMUXC_SAI1_TXD4_ENET_RGMII_TX_CTL_ENET1_RGMII_TX_CTL {
+				pinmux = < 0x30330188 0x4 0x0 0x0 0x303303e8 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1378 */
+				phandle = < 0x20 >;                             /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:101 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_TXD4_GPIO_IO_GPIO4_IO16' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1380 */
+			iomuxc_sai1_txd4_gpio_io_gpio4_io16: IOMUXC_SAI1_TXD4_GPIO_IO_GPIO4_IO16 {
+				pinmux = < 0x30330188 0x5 0x0 0x0 0x303303e8 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1381 */
+				phandle = < 0x86 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_TXD5_ENET_RGMII_TXC_ENET1_RGMII_TXC' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1392 */
+			iomuxc_sai1_txd5_enet_rgmii_txc_enet1_rgmii_txc: IOMUXC_SAI1_TXD5_ENET_RGMII_TXC_ENET1_RGMII_TXC {
+				pinmux = < 0x3033018c 0x4 0x0 0x0 0x303303ec >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1393 */
+				phandle = < 0x21 >;                             /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:101 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_TXD5_GPIO_IO_GPIO4_IO17' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1395 */
+			iomuxc_sai1_txd5_gpio_io_gpio4_io17: IOMUXC_SAI1_TXD5_GPIO_IO_GPIO4_IO17 {
+				pinmux = < 0x3033018c 0x5 0x0 0x0 0x303303ec >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1396 */
+				phandle = < 0x87 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_TXD6_GPIO_IO_GPIO4_IO18' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1410 */
+			iomuxc_sai1_txd6_gpio_io_gpio4_io18: IOMUXC_SAI1_TXD6_GPIO_IO_GPIO4_IO18 {
+				pinmux = < 0x30330190 0x5 0x0 0x0 0x303303f0 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1411 */
+				phandle = < 0x88 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_TXD7_GPIO_IO_GPIO4_IO19' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1425 */
+			iomuxc_sai1_txd7_gpio_io_gpio4_io19: IOMUXC_SAI1_TXD7_GPIO_IO_GPIO4_IO19 {
+				pinmux = < 0x30330194 0x5 0x0 0x0 0x303303f4 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1426 */
+				phandle = < 0x89 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_TXFS_ENET_RGMII_RX_CTL_ENET1_RGMII_RX_CTL' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1437 */
+			iomuxc_sai1_txfs_enet_rgmii_rx_ctl_enet1_rgmii_rx_ctl: IOMUXC_SAI1_TXFS_ENET_RGMII_RX_CTL_ENET1_RGMII_RX_CTL {
+				pinmux = < 0x30330170 0x4 0x30330588 0x1 0x303303d0 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1438 */
+				phandle = < 0x1b >;                                    /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:89 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI1_TXFS_GPIO_IO_GPIO4_IO10' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1440 */
+			iomuxc_sai1_txfs_gpio_io_gpio4_io10: IOMUXC_SAI1_TXFS_GPIO_IO_GPIO4_IO10 {
+				pinmux = < 0x30330170 0x5 0x0 0x0 0x303303d0 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1441 */
+				phandle = < 0x80 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI2_MCLK_GPIO_IO_GPIO4_IO27' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1455 */
+			iomuxc_sai2_mclk_gpio_io_gpio4_io27: IOMUXC_SAI2_MCLK_GPIO_IO_GPIO4_IO27 {
+				pinmux = < 0x303301b4 0x5 0x0 0x0 0x30330414 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1456 */
+				phandle = < 0x91 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI2_RXC_GPIO_IO_GPIO4_IO22' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1470 */
+			iomuxc_sai2_rxc_gpio_io_gpio4_io22: IOMUXC_SAI2_RXC_GPIO_IO_GPIO4_IO22 {
+				pinmux = < 0x303301a0 0x5 0x0 0x0 0x30330400 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1471 */
+				phandle = < 0x8c >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI2_RXD0_GPIO_IO_GPIO4_IO23' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1491 */
+			iomuxc_sai2_rxd0_gpio_io_gpio4_io23: IOMUXC_SAI2_RXD0_GPIO_IO_GPIO4_IO23 {
+				pinmux = < 0x303301a4 0x5 0x0 0x0 0x30330404 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1492 */
+				phandle = < 0x8d >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI2_RXFS_GPIO_IO_GPIO4_IO21' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1512 */
+			iomuxc_sai2_rxfs_gpio_io_gpio4_io21: IOMUXC_SAI2_RXFS_GPIO_IO_GPIO4_IO21 {
+				pinmux = < 0x3033019c 0x5 0x0 0x0 0x303303fc >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1513 */
+				phandle = < 0x8b >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI2_TXC_GPIO_IO_GPIO4_IO25' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1539 */
+			iomuxc_sai2_txc_gpio_io_gpio4_io25: IOMUXC_SAI2_TXC_GPIO_IO_GPIO4_IO25 {
+				pinmux = < 0x303301ac 0x5 0x0 0x0 0x3033040c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1540 */
+				phandle = < 0x8f >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI2_TXD0_GPIO_IO_GPIO4_IO26' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1560 */
+			iomuxc_sai2_txd0_gpio_io_gpio4_io26: IOMUXC_SAI2_TXD0_GPIO_IO_GPIO4_IO26 {
+				pinmux = < 0x303301b0 0x5 0x0 0x0 0x30330410 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1561 */
+				phandle = < 0x90 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI2_TXFS_GPIO_IO_GPIO4_IO24' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1572 */
+			iomuxc_sai2_txfs_gpio_io_gpio4_io24: IOMUXC_SAI2_TXFS_GPIO_IO_GPIO4_IO24 {
+				pinmux = < 0x303301a8 0x5 0x0 0x0 0x30330408 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1573 */
+				phandle = < 0x8e >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI3_MCLK_GPIO_IO_GPIO5_IO2' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1593 */
+			iomuxc_sai3_mclk_gpio_io_gpio5_io2: IOMUXC_SAI3_MCLK_GPIO_IO_GPIO5_IO2 {
+				pinmux = < 0x303301d0 0x5 0x0 0x0 0x30330430 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1594 */
+				phandle = < 0x98 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI3_MCLK_SAI_MCLK_SAI3_MCLK' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1599 */
+			iomuxc_sai3_mclk_sai_mclk_sai3_mclk: IOMUXC_SAI3_MCLK_SAI_MCLK_SAI3_MCLK {
+				pinmux = < 0x303301d0 0x0 0x303304e0 0x2 0x30330430 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1600 */
+				phandle = < 0xa >;                                     /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:32 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI3_RXC_GPIO_IO_GPIO4_IO29' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1611 */
+			iomuxc_sai3_rxc_gpio_io_gpio4_io29: IOMUXC_SAI3_RXC_GPIO_IO_GPIO4_IO29 {
+				pinmux = < 0x303301bc 0x5 0x0 0x0 0x3033041c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1612 */
+				phandle = < 0x93 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI3_RXD_GPIO_IO_GPIO4_IO30' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1635 */
+			iomuxc_sai3_rxd_gpio_io_gpio4_io30: IOMUXC_SAI3_RXD_GPIO_IO_GPIO4_IO30 {
+				pinmux = < 0x303301c0 0x5 0x0 0x0 0x30330420 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1636 */
+				phandle = < 0x94 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI3_RXD_SAI_RX_DATA_SAI3_RX_DATA0' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1644 */
+			iomuxc_sai3_rxd_sai_rx_data_sai3_rx_data0: IOMUXC_SAI3_RXD_SAI_RX_DATA_SAI3_RX_DATA0 {
+				pinmux = < 0x303301c0 0x0 0x303304e4 0x1 0x30330420 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1645 */
+				phandle = < 0x8 >;                                     /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:32 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI3_RXFS_GPIO_IO_GPIO4_IO28' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1656 */
+			iomuxc_sai3_rxfs_gpio_io_gpio4_io28: IOMUXC_SAI3_RXFS_GPIO_IO_GPIO4_IO28 {
+				pinmux = < 0x303301b8 0x5 0x0 0x0 0x30330418 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1657 */
+				phandle = < 0x92 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI3_TXC_GPIO_IO_GPIO5_IO0' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1677 */
+			iomuxc_sai3_txc_gpio_io_gpio5_io0: IOMUXC_SAI3_TXC_GPIO_IO_GPIO5_IO0 {
+				pinmux = < 0x303301c8 0x5 0x0 0x0 0x30330428 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1678 */
+				phandle = < 0x96 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI3_TXC_SAI_TX_BCLK_SAI3_TX_BCLK' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1689 */
+			iomuxc_sai3_txc_sai_tx_bclk_sai3_tx_bclk: IOMUXC_SAI3_TXC_SAI_TX_BCLK_SAI3_TX_BCLK {
+				pinmux = < 0x303301c8 0x0 0x303304e8 0x1 0x30330428 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1690 */
+				phandle = < 0x7 >;                                     /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:32 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI3_TXD_GPIO_IO_GPIO5_IO1' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1701 */
+			iomuxc_sai3_txd_gpio_io_gpio5_io1: IOMUXC_SAI3_TXD_GPIO_IO_GPIO5_IO1 {
+				pinmux = < 0x303301cc 0x5 0x0 0x0 0x3033042c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1702 */
+				phandle = < 0x97 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI3_TXD_SAI_TX_DATA_SAI3_TX_DATA0' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1713 */
+			iomuxc_sai3_txd_sai_tx_data_sai3_tx_data0: IOMUXC_SAI3_TXD_SAI_TX_DATA_SAI3_TX_DATA0 {
+				pinmux = < 0x303301cc 0x0 0x0 0x0 0x3033042c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1714 */
+				phandle = < 0x9 >;                              /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:32 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI3_TXFS_GPIO_IO_GPIO4_IO31' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1719 */
+			iomuxc_sai3_txfs_gpio_io_gpio4_io31: IOMUXC_SAI3_TXFS_GPIO_IO_GPIO4_IO31 {
+				pinmux = < 0x303301c4 0x5 0x0 0x0 0x30330424 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1720 */
+				phandle = < 0x95 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI3_TXFS_SAI_TX_SYNC_SAI3_TX_SYNC' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1734 */
+			iomuxc_sai3_txfs_sai_tx_sync_sai3_tx_sync: IOMUXC_SAI3_TXFS_SAI_TX_SYNC_SAI3_TX_SYNC {
+				pinmux = < 0x303301c4 0x0 0x303304ec 0x1 0x30330424 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1735 */
+				phandle = < 0x6 >;                                     /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:32 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI5_MCLK_CAN_RX_CAN2_RX' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1743 */
+			iomuxc_sai5_mclk_can_rx_can2_rx: IOMUXC_SAI5_MCLK_CAN_RX_CAN2_RX {
+				pinmux = < 0x30330144 0x6 0x30330550 0x0 0x303303a4 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1744 */
+				phandle = < 0x4 >;                                     /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:22 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI5_MCLK_GPIO_IO_GPIO3_IO25' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1746 */
+			iomuxc_sai5_mclk_gpio_io_gpio3_io25: IOMUXC_SAI5_MCLK_GPIO_IO_GPIO3_IO25 {
+				pinmux = < 0x30330144 0x5 0x0 0x0 0x303303a4 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1747 */
+				phandle = < 0x72 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI5_RXC_GPIO_IO_GPIO3_IO20' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1761 */
+			iomuxc_sai5_rxc_gpio_io_gpio3_io20: IOMUXC_SAI5_RXC_GPIO_IO_GPIO3_IO20 {
+				pinmux = < 0x30330130 0x5 0x0 0x0 0x30330390 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1762 */
+				phandle = < 0x6d >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI5_RXC_PDM_CLK_PDM_CLK' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1767 */
+			iomuxc_sai5_rxc_pdm_clk_pdm_clk: IOMUXC_SAI5_RXC_PDM_CLK_PDM_CLK {
+				pinmux = < 0x30330130 0x4 0x0 0x0 0x30330390 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1768 */
+				phandle = < 0xb >;                              /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:46 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI5_RXD0_GPIO_IO_GPIO3_IO21' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1779 */
+			iomuxc_sai5_rxd0_gpio_io_gpio3_io21: IOMUXC_SAI5_RXD0_GPIO_IO_GPIO3_IO21 {
+				pinmux = < 0x30330134 0x5 0x0 0x0 0x30330394 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1780 */
+				phandle = < 0x6e >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI5_RXD0_PDM_BIT_STREAM_PDM_BIT_STREAM0' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1785 */
+			iomuxc_sai5_rxd0_pdm_bit_stream_pdm_bit_stream0: IOMUXC_SAI5_RXD0_PDM_BIT_STREAM_PDM_BIT_STREAM0 {
+				pinmux = < 0x30330134 0x4 0x303304c0 0x3 0x30330394 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1786 */
+				phandle = < 0xc >;                                     /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:46 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI5_RXD1_GPIO_IO_GPIO3_IO22' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1800 */
+			iomuxc_sai5_rxd1_gpio_io_gpio3_io22: IOMUXC_SAI5_RXD1_GPIO_IO_GPIO3_IO22 {
+				pinmux = < 0x30330138 0x5 0x0 0x0 0x30330398 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1801 */
+				phandle = < 0x6f >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI5_RXD1_PDM_BIT_STREAM_PDM_BIT_STREAM1' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1803 */
+			iomuxc_sai5_rxd1_pdm_bit_stream_pdm_bit_stream1: IOMUXC_SAI5_RXD1_PDM_BIT_STREAM_PDM_BIT_STREAM1 {
+				pinmux = < 0x30330138 0x4 0x303304c4 0x3 0x30330398 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1804 */
+				phandle = < 0xd >;                                     /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:46 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI5_RXD2_GPIO_IO_GPIO3_IO23' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1821 */
+			iomuxc_sai5_rxd2_gpio_io_gpio3_io23: IOMUXC_SAI5_RXD2_GPIO_IO_GPIO3_IO23 {
+				pinmux = < 0x3033013c 0x5 0x0 0x0 0x3033039c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1822 */
+				phandle = < 0x70 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI5_RXD2_PDM_BIT_STREAM_PDM_BIT_STREAM2' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1824 */
+			iomuxc_sai5_rxd2_pdm_bit_stream_pdm_bit_stream2: IOMUXC_SAI5_RXD2_PDM_BIT_STREAM_PDM_BIT_STREAM2 {
+				pinmux = < 0x3033013c 0x4 0x303304c8 0x3 0x3033039c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1825 */
+				phandle = < 0xe >;                                     /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:46 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI5_RXD3_CAN_TX_CAN2_TX' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1839 */
+			iomuxc_sai5_rxd3_can_tx_can2_tx: IOMUXC_SAI5_RXD3_CAN_TX_CAN2_TX {
+				pinmux = < 0x30330140 0x6 0x0 0x0 0x303303a0 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1840 */
+				phandle = < 0x5 >;                              /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:22 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI5_RXD3_GPIO_IO_GPIO3_IO24' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1842 */
+			iomuxc_sai5_rxd3_gpio_io_gpio3_io24: IOMUXC_SAI5_RXD3_GPIO_IO_GPIO3_IO24 {
+				pinmux = < 0x30330140 0x5 0x0 0x0 0x303303a0 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1843 */
+				phandle = < 0x71 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI5_RXD3_PDM_BIT_STREAM_PDM_BIT_STREAM3' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1845 */
+			iomuxc_sai5_rxd3_pdm_bit_stream_pdm_bit_stream3: IOMUXC_SAI5_RXD3_PDM_BIT_STREAM_PDM_BIT_STREAM3 {
+				pinmux = < 0x30330140 0x4 0x303304cc 0x3 0x303303a0 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1846 */
+				phandle = < 0xf >;                                     /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:46 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI5_RXFS_GPIO_IO_GPIO3_IO19' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1860 */
+			iomuxc_sai5_rxfs_gpio_io_gpio3_io19: IOMUXC_SAI5_RXFS_GPIO_IO_GPIO3_IO19 {
+				pinmux = < 0x3033012c 0x5 0x0 0x0 0x3033038c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1861 */
+				phandle = < 0x6c >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SAI5_RXFS_PWM_OUT_PWM4_OUT' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1866 */
+			iomuxc_sai5_rxfs_pwm_out_pwm4_out: IOMUXC_SAI5_RXFS_PWM_OUT_PWM4_OUT {
+				pinmux = < 0x3033012c 0x2 0x0 0x0 0x3033038c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1867 */
+				phandle = < 0x25 >;                             /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:132 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SD1_CLK_GPIO_IO_GPIO2_IO0' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1878 */
+			iomuxc_sd1_clk_gpio_io_gpio2_io0: IOMUXC_SD1_CLK_GPIO_IO_GPIO2_IO0 {
+				pinmux = < 0x3033008c 0x5 0x0 0x0 0x303302ec >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1879 */
+				phandle = < 0x44 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:426 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SD1_CMD_GPIO_IO_GPIO2_IO1' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1896 */
+			iomuxc_sd1_cmd_gpio_io_gpio2_io1: IOMUXC_SD1_CMD_GPIO_IO_GPIO2_IO1 {
+				pinmux = < 0x30330090 0x5 0x0 0x0 0x303302f0 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1897 */
+				phandle = < 0x45 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:426 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SD1_DATA0_GPIO_IO_GPIO2_IO2' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1914 */
+			iomuxc_sd1_data0_gpio_io_gpio2_io2: IOMUXC_SD1_DATA0_GPIO_IO_GPIO2_IO2 {
+				pinmux = < 0x30330094 0x5 0x0 0x0 0x303302f4 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1915 */
+				phandle = < 0x46 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:426 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SD1_DATA1_GPIO_IO_GPIO2_IO3' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1932 */
+			iomuxc_sd1_data1_gpio_io_gpio2_io3: IOMUXC_SD1_DATA1_GPIO_IO_GPIO2_IO3 {
+				pinmux = < 0x30330098 0x5 0x0 0x0 0x303302f8 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1933 */
+				phandle = < 0x47 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:426 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SD1_DATA2_GPIO_IO_GPIO2_IO4' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1950 */
+			iomuxc_sd1_data2_gpio_io_gpio2_io4: IOMUXC_SD1_DATA2_GPIO_IO_GPIO2_IO4 {
+				pinmux = < 0x3033009c 0x5 0x0 0x0 0x303302fc >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1951 */
+				phandle = < 0x48 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:426 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SD1_DATA3_GPIO_IO_GPIO2_IO5' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1968 */
+			iomuxc_sd1_data3_gpio_io_gpio2_io5: IOMUXC_SD1_DATA3_GPIO_IO_GPIO2_IO5 {
+				pinmux = < 0x303300a0 0x5 0x0 0x0 0x30330300 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1969 */
+				phandle = < 0x49 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:426 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SD1_DATA4_GPIO_IO_GPIO2_IO6' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1986 */
+			iomuxc_sd1_data4_gpio_io_gpio2_io6: IOMUXC_SD1_DATA4_GPIO_IO_GPIO2_IO6 {
+				pinmux = < 0x303300a4 0x5 0x0 0x0 0x30330304 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:1987 */
+				phandle = < 0x4a >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:426 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SD1_DATA5_GPIO_IO_GPIO2_IO7' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2004 */
+			iomuxc_sd1_data5_gpio_io_gpio2_io7: IOMUXC_SD1_DATA5_GPIO_IO_GPIO2_IO7 {
+				pinmux = < 0x303300a8 0x5 0x0 0x0 0x30330308 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2005 */
+				phandle = < 0x4b >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:426 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SD1_DATA6_GPIO_IO_GPIO2_IO8' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2022 */
+			iomuxc_sd1_data6_gpio_io_gpio2_io8: IOMUXC_SD1_DATA6_GPIO_IO_GPIO2_IO8 {
+				pinmux = < 0x303300ac 0x5 0x0 0x0 0x3033030c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2023 */
+				phandle = < 0x4c >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:426 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SD1_DATA7_GPIO_IO_GPIO2_IO9' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2040 */
+			iomuxc_sd1_data7_gpio_io_gpio2_io9: IOMUXC_SD1_DATA7_GPIO_IO_GPIO2_IO9 {
+				pinmux = < 0x303300b0 0x5 0x0 0x0 0x30330310 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2041 */
+				phandle = < 0x4d >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:426 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SD1_RESET_B_GPIO_IO_GPIO2_IO10' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2058 */
+			iomuxc_sd1_reset_b_gpio_io_gpio2_io10: IOMUXC_SD1_RESET_B_GPIO_IO_GPIO2_IO10 {
+				pinmux = < 0x303300b4 0x5 0x0 0x0 0x30330314 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2059 */
+				phandle = < 0x4e >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:426 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SD1_STROBE_GPIO_IO_GPIO2_IO11' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2073 */
+			iomuxc_sd1_strobe_gpio_io_gpio2_io11: IOMUXC_SD1_STROBE_GPIO_IO_GPIO2_IO11 {
+				pinmux = < 0x303300b8 0x5 0x0 0x0 0x30330318 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2074 */
+				phandle = < 0x4f >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:426 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SD2_CD_B_GPIO_IO_GPIO2_IO12' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2088 */
+			iomuxc_sd2_cd_b_gpio_io_gpio2_io12: IOMUXC_SD2_CD_B_GPIO_IO_GPIO2_IO12 {
+				pinmux = < 0x303300bc 0x5 0x0 0x0 0x3033031c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2089 */
+				phandle = < 0x50 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:426 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SD2_CLK_GPIO_IO_GPIO2_IO13' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2097 */
+			iomuxc_sd2_clk_gpio_io_gpio2_io13: IOMUXC_SD2_CLK_GPIO_IO_GPIO2_IO13 {
+				pinmux = < 0x303300c0 0x5 0x0 0x0 0x30330320 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2098 */
+				phandle = < 0x51 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:426 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SD2_CMD_GPIO_IO_GPIO2_IO14' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2112 */
+			iomuxc_sd2_cmd_gpio_io_gpio2_io14: IOMUXC_SD2_CMD_GPIO_IO_GPIO2_IO14 {
+				pinmux = < 0x303300c4 0x5 0x0 0x0 0x30330324 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2113 */
+				phandle = < 0x52 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:426 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SD2_DATA0_GPIO_IO_GPIO2_IO15' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2127 */
+			iomuxc_sd2_data0_gpio_io_gpio2_io15: IOMUXC_SD2_DATA0_GPIO_IO_GPIO2_IO15 {
+				pinmux = < 0x303300c8 0x5 0x0 0x0 0x30330328 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2128 */
+				phandle = < 0x53 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:426 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SD2_DATA1_GPIO_IO_GPIO2_IO16' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2145 */
+			iomuxc_sd2_data1_gpio_io_gpio2_io16: IOMUXC_SD2_DATA1_GPIO_IO_GPIO2_IO16 {
+				pinmux = < 0x303300cc 0x5 0x0 0x0 0x3033032c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2146 */
+				phandle = < 0x54 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:426 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SD2_DATA2_GPIO_IO_GPIO2_IO17' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2166 */
+			iomuxc_sd2_data2_gpio_io_gpio2_io17: IOMUXC_SD2_DATA2_GPIO_IO_GPIO2_IO17 {
+				pinmux = < 0x303300d0 0x5 0x0 0x0 0x30330330 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2167 */
+				phandle = < 0x55 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:426 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SD2_DATA3_GPIO_IO_GPIO2_IO18' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2181 */
+			iomuxc_sd2_data3_gpio_io_gpio2_io18: IOMUXC_SD2_DATA3_GPIO_IO_GPIO2_IO18 {
+				pinmux = < 0x303300d4 0x5 0x0 0x0 0x30330334 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2182 */
+				phandle = < 0x56 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:426 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SD2_RESET_B_GPIO_IO_GPIO2_IO19' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2193 */
+			iomuxc_sd2_reset_b_gpio_io_gpio2_io19: IOMUXC_SD2_RESET_B_GPIO_IO_GPIO2_IO19 {
+				pinmux = < 0x303300d8 0x5 0x0 0x0 0x30330338 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2194 */
+				phandle = < 0x57 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:426 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SD2_WP_GPIO_IO_GPIO2_IO20' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2202 */
+			iomuxc_sd2_wp_gpio_io_gpio2_io20: IOMUXC_SD2_WP_GPIO_IO_GPIO2_IO20 {
+				pinmux = < 0x303300dc 0x5 0x0 0x0 0x3033033c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2203 */
+				phandle = < 0x58 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:426 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SPDIF_EXT_CLK_GPIO_IO_GPIO5_IO5' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2208 */
+			iomuxc_spdif_ext_clk_gpio_io_gpio5_io5: IOMUXC_SPDIF_EXT_CLK_GPIO_IO_GPIO5_IO5 {
+				pinmux = < 0x303301dc 0x5 0x0 0x0 0x3033043c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2209 */
+				phandle = < 0x9b >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SPDIF_RX_CAN_RX_CAN1_RX' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2220 */
+			iomuxc_spdif_rx_can_rx_can1_rx: IOMUXC_SPDIF_RX_CAN_RX_CAN1_RX {
+				pinmux = < 0x303301d8 0x4 0x3033054c 0x2 0x30330438 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2221 */
+				phandle = < 0x2 >;                                     /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:12 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SPDIF_RX_GPIO_IO_GPIO5_IO4' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2223 */
+			iomuxc_spdif_rx_gpio_io_gpio5_io4: IOMUXC_SPDIF_RX_GPIO_IO_GPIO5_IO4 {
+				pinmux = < 0x303301d8 0x5 0x0 0x0 0x30330438 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2224 */
+				phandle = < 0x9a >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SPDIF_TX_CAN_TX_CAN1_TX' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2238 */
+			iomuxc_spdif_tx_can_tx_can1_tx: IOMUXC_SPDIF_TX_CAN_TX_CAN1_TX {
+				pinmux = < 0x303301d4 0x4 0x0 0x0 0x30330434 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2239 */
+				phandle = < 0x3 >;                              /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:12 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_SPDIF_TX_GPIO_IO_GPIO5_IO3' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2241 */
+			iomuxc_spdif_tx_gpio_io_gpio5_io3: IOMUXC_SPDIF_TX_GPIO_IO_GPIO5_IO3 {
+				pinmux = < 0x303301d4 0x5 0x0 0x0 0x30330434 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2242 */
+				phandle = < 0x99 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_UART1_RXD_GPIO_IO_GPIO5_IO22' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2259 */
+			iomuxc_uart1_rxd_gpio_io_gpio5_io22: IOMUXC_UART1_RXD_GPIO_IO_GPIO5_IO22 {
+				pinmux = < 0x30330220 0x5 0x0 0x0 0x30330480 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2260 */
+				phandle = < 0xac >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_UART1_TXD_GPIO_IO_GPIO5_IO23' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2271 */
+			iomuxc_uart1_txd_gpio_io_gpio5_io23: IOMUXC_UART1_TXD_GPIO_IO_GPIO5_IO23 {
+				pinmux = < 0x30330224 0x5 0x0 0x0 0x30330484 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2272 */
+				phandle = < 0xad >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_UART2_RXD_GPIO_IO_GPIO5_IO24' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2283 */
+			iomuxc_uart2_rxd_gpio_io_gpio5_io24: IOMUXC_UART2_RXD_GPIO_IO_GPIO5_IO24 {
+				pinmux = < 0x30330228 0x5 0x0 0x0 0x30330488 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2284 */
+				phandle = < 0xae >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_UART2_RXD_UART_RX_UART2_RX' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2289 */
+			iomuxc_uart2_rxd_uart_rx_uart2_rx: IOMUXC_UART2_RXD_UART_RX_UART2_RX {
+				pinmux = < 0x30330228 0x0 0x303305f0 0x6 0x30330488 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2290 */
+				phandle = < 0x10 >;                                    /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:60 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_UART2_TXD_GPIO_IO_GPIO5_IO25' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2298 */
+			iomuxc_uart2_txd_gpio_io_gpio5_io25: IOMUXC_UART2_TXD_GPIO_IO_GPIO5_IO25 {
+				pinmux = < 0x3033022c 0x5 0x0 0x0 0x3033048c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2299 */
+				phandle = < 0xaf >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_UART2_TXD_UART_TX_UART2_TX' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2307 */
+			iomuxc_uart2_txd_uart_tx_uart2_tx: IOMUXC_UART2_TXD_UART_TX_UART2_TX {
+				pinmux = < 0x3033022c 0x0 0x0 0x0 0x3033048c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2308 */
+				phandle = < 0x11 >;                             /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:60 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_UART3_RXD_GPIO_IO_GPIO5_IO26' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2313 */
+			iomuxc_uart3_rxd_gpio_io_gpio5_io26: IOMUXC_UART3_RXD_GPIO_IO_GPIO5_IO26 {
+				pinmux = < 0x30330230 0x5 0x0 0x0 0x30330490 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2314 */
+				phandle = < 0xb0 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_UART3_TXD_GPIO_IO_GPIO5_IO27' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2337 */
+			iomuxc_uart3_txd_gpio_io_gpio5_io27: IOMUXC_UART3_TXD_GPIO_IO_GPIO5_IO27 {
+				pinmux = < 0x30330234 0x5 0x0 0x0 0x30330494 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2338 */
+				phandle = < 0xb1 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_UART4_RXD_GPIO_IO_GPIO5_IO28' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2358 */
+			iomuxc_uart4_rxd_gpio_io_gpio5_io28: IOMUXC_UART4_RXD_GPIO_IO_GPIO5_IO28 {
+				pinmux = < 0x30330238 0x5 0x0 0x0 0x30330498 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2359 */
+				phandle = < 0xb2 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_UART4_RXD_UART_RX_UART4_RX' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2376 */
+			iomuxc_uart4_rxd_uart_rx_uart4_rx: IOMUXC_UART4_RXD_UART_RX_UART4_RX {
+				pinmux = < 0x30330238 0x0 0x30330600 0x8 0x30330498 >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2377 */
+				phandle = < 0x12 >;                                    /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:70 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_UART4_TXD_GPIO_IO_GPIO5_IO29' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2382 */
+			iomuxc_uart4_txd_gpio_io_gpio5_io29: IOMUXC_UART4_TXD_GPIO_IO_GPIO5_IO29 {
+				pinmux = < 0x3033023c 0x5 0x0 0x0 0x3033049c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2383 */
+				phandle = < 0xb3 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+			};
+
+			/* node '/soc/iomuxc@30330000/IOMUXC_UART4_TXD_UART_TX_UART4_TX' defined in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2400 */
+			iomuxc_uart4_txd_uart_tx_uart4_tx: IOMUXC_UART4_TXD_UART_TX_UART4_TX {
+				pinmux = < 0x3033023c 0x0 0x0 0x0 0x3033049c >; /* in modules/hal/nxp/dts/nxp/imx/pinctrl/mimx8ml8cvnkz-pinctrl.dtsi:2401 */
+				phandle = < 0x13 >;                             /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk-pinctrl.dtsi:70 */
+			};
+		};
+
+		/* node '/soc/gpio@30200000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:101 */
+		gpio1: gpio@30200000 {
+			compatible = "nxp,imx-gpio";                         /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:102 */
+			reg = < 0x30200000 0x10000 >;                        /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:103 */
+			interrupts = < 0x40 0x0 >,
+			             < 0x41 0x0 >;                           /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:104 */
+			rdc = < 0xf >;                                       /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:105 */
+			gpio-controller;                                     /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:109 */
+			#gpio-cells = < 0x2 >;                               /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:110 */
+			status = "disabled";                                 /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:111 */
+			pinmux = < &iomuxc_gpio1_io00_gpio_io_gpio1_io0 >,
+			         < &iomuxc_gpio1_io01_gpio_io_gpio1_io1 >,
+			         < &iomuxc_gpio1_io02_gpio_io_gpio1_io2 >,
+			         < &iomuxc_gpio1_io03_gpio_io_gpio1_io3 >,
+			         < &iomuxc_gpio1_io04_gpio_io_gpio1_io4 >,
+			         < &iomuxc_gpio1_io05_gpio_io_gpio1_io5 >,
+			         < &iomuxc_gpio1_io06_gpio_io_gpio1_io6 >,
+			         < &iomuxc_gpio1_io07_gpio_io_gpio1_io7 >,
+			         < &iomuxc_gpio1_io08_gpio_io_gpio1_io8 >,
+			         < &iomuxc_gpio1_io09_gpio_io_gpio1_io9 >,
+			         < &iomuxc_gpio1_io10_gpio_io_gpio1_io10 >,
+			         < &iomuxc_gpio1_io11_gpio_io_gpio1_io11 >,
+			         < &iomuxc_gpio1_io12_gpio_io_gpio1_io12 >,
+			         < &iomuxc_gpio1_io13_gpio_io_gpio1_io13 >,
+			         < &iomuxc_gpio1_io14_gpio_io_gpio1_io14 >,
+			         < &iomuxc_gpio1_io15_gpio_io_gpio1_io15 >,
+			         < &iomuxc_enet_mdc_gpio_io_gpio1_io16 >,
+			         < &iomuxc_enet_mdio_gpio_io_gpio1_io17 >,
+			         < &iomuxc_enet_td3_gpio_io_gpio1_io18 >,
+			         < &iomuxc_enet_td2_gpio_io_gpio1_io19 >,
+			         < &iomuxc_enet_td1_gpio_io_gpio1_io20 >,
+			         < &iomuxc_enet_td0_gpio_io_gpio1_io21 >,
+			         < &iomuxc_enet_tx_ctl_gpio_io_gpio1_io22 >,
+			         < &iomuxc_enet_txc_gpio_io_gpio1_io23 >,
+			         < &iomuxc_enet_rx_ctl_gpio_io_gpio1_io24 >,
+			         < &iomuxc_enet_rxc_gpio_io_gpio1_io25 >,
+			         < &iomuxc_enet_rd0_gpio_io_gpio1_io26 >,
+			         < &iomuxc_enet_rd1_gpio_io_gpio1_io27 >,
+			         < &iomuxc_enet_rd2_gpio_io_gpio1_io28 >,
+			         < &iomuxc_enet_rd3_gpio_io_gpio1_io29 >;    /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:393 */
+		};
+
+		/* node '/soc/gpio@30210000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:114 */
+		gpio2: gpio@30210000 {
+			compatible = "nxp,imx-gpio";                         /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:115 */
+			reg = < 0x30210000 0x10000 >;                        /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:116 */
+			interrupts = < 0x42 0x0 >,
+			             < 0x43 0x0 >;                           /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:117 */
+			rdc = < 0xf >;                                       /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:118 */
+			gpio-controller;                                     /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:122 */
+			#gpio-cells = < 0x2 >;                               /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:123 */
+			status = "disabled";                                 /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:124 */
+			pinmux = < &iomuxc_sd1_clk_gpio_io_gpio2_io0 >,
+			         < &iomuxc_sd1_cmd_gpio_io_gpio2_io1 >,
+			         < &iomuxc_sd1_data0_gpio_io_gpio2_io2 >,
+			         < &iomuxc_sd1_data1_gpio_io_gpio2_io3 >,
+			         < &iomuxc_sd1_data2_gpio_io_gpio2_io4 >,
+			         < &iomuxc_sd1_data3_gpio_io_gpio2_io5 >,
+			         < &iomuxc_sd1_data4_gpio_io_gpio2_io6 >,
+			         < &iomuxc_sd1_data5_gpio_io_gpio2_io7 >,
+			         < &iomuxc_sd1_data6_gpio_io_gpio2_io8 >,
+			         < &iomuxc_sd1_data7_gpio_io_gpio2_io9 >,
+			         < &iomuxc_sd1_reset_b_gpio_io_gpio2_io10 >,
+			         < &iomuxc_sd1_strobe_gpio_io_gpio2_io11 >,
+			         < &iomuxc_sd2_cd_b_gpio_io_gpio2_io12 >,
+			         < &iomuxc_sd2_clk_gpio_io_gpio2_io13 >,
+			         < &iomuxc_sd2_cmd_gpio_io_gpio2_io14 >,
+			         < &iomuxc_sd2_data0_gpio_io_gpio2_io15 >,
+			         < &iomuxc_sd2_data1_gpio_io_gpio2_io16 >,
+			         < &iomuxc_sd2_data2_gpio_io_gpio2_io17 >,
+			         < &iomuxc_sd2_data3_gpio_io_gpio2_io18 >,
+			         < &iomuxc_sd2_reset_b_gpio_io_gpio2_io19 >,
+			         < &iomuxc_sd2_wp_gpio_io_gpio2_io20 >;      /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:426 */
+		};
+
+		/* node '/soc/gpio@30220000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:127 */
+		gpio3: gpio@30220000 {
+			compatible = "nxp,imx-gpio";                          /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:128 */
+			reg = < 0x30220000 0x10000 >;                         /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:129 */
+			interrupts = < 0x44 0x0 >,
+			             < 0x45 0x0 >;                            /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:130 */
+			rdc = < 0xf >;                                        /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:131 */
+			gpio-controller;                                      /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:135 */
+			#gpio-cells = < 0x2 >;                                /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:136 */
+			pinmux = < &iomuxc_nand_ale_gpio_io_gpio3_io0 >,
+			         < &iomuxc_nand_ce0_b_gpio_io_gpio3_io1 >,
+			         < &iomuxc_nand_ce1_b_gpio_io_gpio3_io2 >,
+			         < &iomuxc_nand_ce2_b_gpio_io_gpio3_io3 >,
+			         < &iomuxc_nand_ce3_b_gpio_io_gpio3_io4 >,
+			         < &iomuxc_nand_cle_gpio_io_gpio3_io5 >,
+			         < &iomuxc_nand_data00_gpio_io_gpio3_io6 >,
+			         < &iomuxc_nand_data01_gpio_io_gpio3_io7 >,
+			         < &iomuxc_nand_data02_gpio_io_gpio3_io8 >,
+			         < &iomuxc_nand_data03_gpio_io_gpio3_io9 >,
+			         < &iomuxc_nand_data04_gpio_io_gpio3_io10 >,
+			         < &iomuxc_nand_data05_gpio_io_gpio3_io11 >,
+			         < &iomuxc_nand_data06_gpio_io_gpio3_io12 >,
+			         < &iomuxc_nand_data07_gpio_io_gpio3_io13 >,
+			         < &iomuxc_nand_dqs_gpio_io_gpio3_io14 >,
+			         < &iomuxc_nand_re_b_gpio_io_gpio3_io15 >,
+			         < &iomuxc_nand_ready_b_gpio_io_gpio3_io16 >,
+			         < &iomuxc_nand_we_b_gpio_io_gpio3_io17 >,
+			         < &iomuxc_nand_wp_b_gpio_io_gpio3_io18 >,
+			         < &iomuxc_sai5_rxfs_gpio_io_gpio3_io19 >,
+			         < &iomuxc_sai5_rxc_gpio_io_gpio3_io20 >,
+			         < &iomuxc_sai5_rxd0_gpio_io_gpio3_io21 >,
+			         < &iomuxc_sai5_rxd1_gpio_io_gpio3_io22 >,
+			         < &iomuxc_sai5_rxd2_gpio_io_gpio3_io23 >,
+			         < &iomuxc_sai5_rxd3_gpio_io_gpio3_io24 >,
+			         < &iomuxc_sai5_mclk_gpio_io_gpio3_io25 >,
+			         < &iomuxc_hdmi_ddc_scl_gpio_io_gpio3_io26 >,
+			         < &iomuxc_hdmi_ddc_sda_gpio_io_gpio3_io27 >,
+			         < &iomuxc_hdmi_cec_gpio_io_gpio3_io28 >,
+			         < &iomuxc_hdmi_hpd_gpio_io_gpio3_io29 >;     /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:450 */
+			status = "okay";                                      /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_m7.dts:34 */
+		};
+
+		/* node '/soc/gpio@30230000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:140 */
+		gpio4: gpio@30230000 {
+			compatible = "nxp,imx-gpio";                       /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:141 */
+			reg = < 0x30230000 0x10000 >;                      /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:142 */
+			interrupts = < 0x46 0x0 >,
+			             < 0x47 0x0 >;                         /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:143 */
+			rdc = < 0xf >;                                     /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:144 */
+			gpio-controller;                                   /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:148 */
+			#gpio-cells = < 0x2 >;                             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:149 */
+			status = "disabled";                               /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:150 */
+			pinmux = < &iomuxc_sai1_rxfs_gpio_io_gpio4_io0 >,
+			         < &iomuxc_sai1_rxc_gpio_io_gpio4_io1 >,
+			         < &iomuxc_sai1_rxd0_gpio_io_gpio4_io2 >,
+			         < &iomuxc_sai1_rxd1_gpio_io_gpio4_io3 >,
+			         < &iomuxc_sai1_rxd2_gpio_io_gpio4_io4 >,
+			         < &iomuxc_sai1_rxd3_gpio_io_gpio4_io5 >,
+			         < &iomuxc_sai1_rxd4_gpio_io_gpio4_io6 >,
+			         < &iomuxc_sai1_rxd5_gpio_io_gpio4_io7 >,
+			         < &iomuxc_sai1_rxd6_gpio_io_gpio4_io8 >,
+			         < &iomuxc_sai1_rxd7_gpio_io_gpio4_io9 >,
+			         < &iomuxc_sai1_txfs_gpio_io_gpio4_io10 >,
+			         < &iomuxc_sai1_txc_gpio_io_gpio4_io11 >,
+			         < &iomuxc_sai1_txd0_gpio_io_gpio4_io12 >,
+			         < &iomuxc_sai1_txd1_gpio_io_gpio4_io13 >,
+			         < &iomuxc_sai1_txd2_gpio_io_gpio4_io14 >,
+			         < &iomuxc_sai1_txd3_gpio_io_gpio4_io15 >,
+			         < &iomuxc_sai1_txd4_gpio_io_gpio4_io16 >,
+			         < &iomuxc_sai1_txd5_gpio_io_gpio4_io17 >,
+			         < &iomuxc_sai1_txd6_gpio_io_gpio4_io18 >,
+			         < &iomuxc_sai1_txd7_gpio_io_gpio4_io19 >,
+			         < &iomuxc_sai1_mclk_gpio_io_gpio4_io20 >,
+			         < &iomuxc_sai2_rxfs_gpio_io_gpio4_io21 >,
+			         < &iomuxc_sai2_rxc_gpio_io_gpio4_io22 >,
+			         < &iomuxc_sai2_rxd0_gpio_io_gpio4_io23 >,
+			         < &iomuxc_sai2_txfs_gpio_io_gpio4_io24 >,
+			         < &iomuxc_sai2_txc_gpio_io_gpio4_io25 >,
+			         < &iomuxc_sai2_txd0_gpio_io_gpio4_io26 >,
+			         < &iomuxc_sai2_mclk_gpio_io_gpio4_io27 >,
+			         < &iomuxc_sai3_rxfs_gpio_io_gpio4_io28 >,
+			         < &iomuxc_sai3_rxc_gpio_io_gpio4_io29 >,
+			         < &iomuxc_sai3_rxd_gpio_io_gpio4_io30 >,
+			         < &iomuxc_sai3_txfs_gpio_io_gpio4_io31 >; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:483 */
+		};
+
+		/* node '/soc/gpio@30240000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:153 */
+		gpio5: gpio@30240000 {
+			compatible = "nxp,imx-gpio";                          /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:154 */
+			reg = < 0x30240000 0x10000 >;                         /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:155 */
+			interrupts = < 0x48 0x0 >,
+			             < 0x49 0x0 >;                            /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:156 */
+			rdc = < 0xf >;                                        /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:157 */
+			gpio-controller;                                      /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:161 */
+			#gpio-cells = < 0x2 >;                                /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:162 */
+			status = "disabled";                                  /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:163 */
+			pinmux = < &iomuxc_sai3_txc_gpio_io_gpio5_io0 >,
+			         < &iomuxc_sai3_txd_gpio_io_gpio5_io1 >,
+			         < &iomuxc_sai3_mclk_gpio_io_gpio5_io2 >,
+			         < &iomuxc_spdif_tx_gpio_io_gpio5_io3 >,
+			         < &iomuxc_spdif_rx_gpio_io_gpio5_io4 >,
+			         < &iomuxc_spdif_ext_clk_gpio_io_gpio5_io5 >,
+			         < &iomuxc_ecspi1_sclk_gpio_io_gpio5_io6 >,
+			         < &iomuxc_ecspi1_mosi_gpio_io_gpio5_io7 >,
+			         < &iomuxc_ecspi1_miso_gpio_io_gpio5_io8 >,
+			         < &iomuxc_ecspi1_ss0_gpio_io_gpio5_io9 >,
+			         < &iomuxc_ecspi2_sclk_gpio_io_gpio5_io10 >,
+			         < &iomuxc_ecspi2_mosi_gpio_io_gpio5_io11 >,
+			         < &iomuxc_ecspi2_miso_gpio_io_gpio5_io12 >,
+			         < &iomuxc_ecspi2_ss0_gpio_io_gpio5_io13 >,
+			         < &iomuxc_i2c1_scl_gpio_io_gpio5_io14 >,
+			         < &iomuxc_i2c1_sda_gpio_io_gpio5_io15 >,
+			         < &iomuxc_i2c2_scl_gpio_io_gpio5_io16 >,
+			         < &iomuxc_i2c2_sda_gpio_io_gpio5_io17 >,
+			         < &iomuxc_i2c3_scl_gpio_io_gpio5_io18 >,
+			         < &iomuxc_i2c3_sda_gpio_io_gpio5_io19 >,
+			         < &iomuxc_i2c4_scl_gpio_io_gpio5_io20 >,
+			         < &iomuxc_i2c4_sda_gpio_io_gpio5_io21 >,
+			         < &iomuxc_uart1_rxd_gpio_io_gpio5_io22 >,
+			         < &iomuxc_uart1_txd_gpio_io_gpio5_io23 >,
+			         < &iomuxc_uart2_rxd_gpio_io_gpio5_io24 >,
+			         < &iomuxc_uart2_txd_gpio_io_gpio5_io25 >,
+			         < &iomuxc_uart3_rxd_gpio_io_gpio5_io26 >,
+			         < &iomuxc_uart3_txd_gpio_io_gpio5_io27 >,
+			         < &iomuxc_uart4_rxd_gpio_io_gpio5_io28 >,
+			         < &iomuxc_uart4_txd_gpio_io_gpio5_io29 >;    /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:518 */
+		};
+
+		/* node '/soc/uart@30860000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:166 */
+		uart1: uart@30860000 {
+			compatible = "nxp,imx-iuart";      /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:167 */
+			reg = < 0x30860000 0x10000 >;      /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:168 */
+			interrupts = < 0x1a 0x3 >;         /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:169 */
+			clocks = < &ccm 0x800 0x7c 0x18 >; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:170 */
+			status = "disabled";               /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:171 */
+		};
+
+		/* node '/soc/uart@30a60000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:174 */
+		uart4: uart@30a60000 {
+			compatible = "nxp,imx-iuart";      /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:175 */
+			reg = < 0x30a60000 0x10000 >;      /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:176 */
+			interrupts = < 0x1d 0x3 >;         /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:177 */
+			clocks = < &ccm 0x803 0x6c 0x18 >; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:178 */
+			status = "okay";                   /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_m7.dts:27 */
+			current-speed = < 0x1c200 >;       /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_m7.dts:28 */
+			pinctrl-0 = < &uart4_default >;    /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_m7.dts:29 */
+			pinctrl-names = "default";         /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_m7.dts:30 */
+		};
+
+		/* node '/soc/i2c@30a20000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:182 */
+		i2c1: i2c@30a20000 {
+			compatible = "nxp,ii2c";          /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:183 */
+			#address-cells = < 0x1 >;         /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:184 */
+			#size-cells = < 0x0 >;            /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:185 */
+			reg = < 0x30a20000 0x10000 >;     /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:186 */
+			interrupts = < 0x23 0x0 >;        /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:187 */
+			clocks = < &ccm 0x1400 0x0 0x0 >; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:188 */
+			rdc = < 0xf >;                    /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:189 */
+			status = "disabled";              /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:193 */
+		};
+
+		/* node '/soc/i2c@30a30000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:196 */
+		i2c2: i2c@30a30000 {
+			compatible = "nxp,ii2c";          /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:197 */
+			#address-cells = < 0x1 >;         /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:198 */
+			#size-cells = < 0x0 >;            /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:199 */
+			reg = < 0x30a30000 0x10000 >;     /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:200 */
+			interrupts = < 0x24 0x0 >;        /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:201 */
+			clocks = < &ccm 0x1401 0x0 0x0 >; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:202 */
+			rdc = < 0xf >;                    /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:203 */
+			status = "disabled";              /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:207 */
+		};
+
+		/* node '/soc/i2c@30a40000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:210 */
+		i2c3: i2c@30a40000 {
+			compatible = "nxp,ii2c";          /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:211 */
+			#address-cells = < 0x1 >;         /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:212 */
+			#size-cells = < 0x0 >;            /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:213 */
+			reg = < 0x30a40000 0x10000 >;     /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:214 */
+			interrupts = < 0x25 0x0 >;        /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:215 */
+			clocks = < &ccm 0x1402 0x0 0x0 >; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:216 */
+			rdc = < 0xf >;                    /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:217 */
+			status = "disabled";              /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:221 */
+		};
+
+		/* node '/soc/i2c@30a50000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:224 */
+		i2c4: i2c@30a50000 {
+			compatible = "nxp,ii2c";          /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:225 */
+			#address-cells = < 0x1 >;         /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:226 */
+			#size-cells = < 0x0 >;            /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:227 */
+			reg = < 0x30a50000 0x10000 >;     /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:228 */
+			interrupts = < 0x26 0x0 >;        /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:229 */
+			clocks = < &ccm 0x1403 0x0 0x0 >; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:230 */
+			rdc = < 0xf >;                    /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:231 */
+			status = "disabled";              /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:235 */
+		};
+
+		/* node '/soc/i2c@30ad0000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:238 */
+		i2c5: i2c@30ad0000 {
+			compatible = "nxp,ii2c";          /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:239 */
+			#address-cells = < 0x1 >;         /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:240 */
+			#size-cells = < 0x0 >;            /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:241 */
+			reg = < 0x30ad0000 0x10000 >;     /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:242 */
+			interrupts = < 0x4c 0x0 >;        /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:243 */
+			clocks = < &ccm 0x1404 0x0 0x0 >; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:244 */
+			rdc = < 0xf >;                    /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:245 */
+			status = "disabled";              /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:249 */
+		};
+
+		/* node '/soc/i2c@30ae0000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:252 */
+		i2c6: i2c@30ae0000 {
+			compatible = "nxp,ii2c";          /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:253 */
+			#address-cells = < 0x1 >;         /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:254 */
+			#size-cells = < 0x0 >;            /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:255 */
+			reg = < 0x30ae0000 0x10000 >;     /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:256 */
+			interrupts = < 0x4d 0x0 >;        /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:257 */
+			clocks = < &ccm 0x1405 0x0 0x0 >; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:258 */
+			rdc = < 0xf >;                    /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:259 */
+			status = "disabled";              /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:263 */
+		};
+
+		/* node '/soc/mailbox@30ab0000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:266 */
+		mailbox0: mailbox@30ab0000 {
+			compatible = "nxp,imx-mu";    /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:267 */
+			reg = < 0x30ab0000 0x10000 >; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:268 */
+			interrupts = < 0x61 0x0 >;    /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:269 */
+			rdc = < 0xf >;                /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:270 */
+			status = "okay";              /* in zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_m7.dts:38 */
+		};
+
+		/* node '/soc/spi@30820000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:277 */
+		ecspi1: spi@30820000 {
+			compatible = "nxp,imx-ecspi";     /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:278 */
+			reg = < 0x30820000 0x10000 >;     /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:279 */
+			#address-cells = < 0x1 >;         /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:280 */
+			#size-cells = < 0x0 >;            /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:281 */
+			interrupts = < 0x1f 0x3 >;        /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:282 */
+			clocks = < &ccm 0x1200 0x0 0x0 >; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:283 */
+			status = "disabled";              /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:284 */
+		};
+
+		/* node '/soc/spi@30830000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:287 */
+		ecspi2: spi@30830000 {
+			compatible = "nxp,imx-ecspi";     /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:288 */
+			reg = < 0x30830000 0x10000 >;     /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:289 */
+			#address-cells = < 0x1 >;         /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:290 */
+			#size-cells = < 0x0 >;            /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:291 */
+			interrupts = < 0x20 0x3 >;        /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:292 */
+			clocks = < &ccm 0x1201 0x0 0x0 >; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:293 */
+			status = "disabled";              /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:294 */
+		};
+
+		/* node '/soc/spi@30840000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:297 */
+		ecspi3: spi@30840000 {
+			compatible = "nxp,imx-ecspi";     /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:298 */
+			reg = < 0x30840000 0x10000 >;     /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:299 */
+			#address-cells = < 0x1 >;         /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:300 */
+			#size-cells = < 0x0 >;            /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:301 */
+			interrupts = < 0x21 0x3 >;        /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:302 */
+			clocks = < &ccm 0x1202 0x0 0x0 >; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:303 */
+			status = "disabled";              /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:304 */
+		};
+
+		/* node '/soc/dma@30e00000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:307 */
+		sdma3: dma@30e00000 {
+			compatible = "nxp,sdma";      /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:308 */
+			reg = < 0x30e00000 0x10000 >; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:309 */
+			interrupts = < 0x22 0x3 >;    /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:310 */
+			#dma-cells = < 0x2 >;         /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:311 */
+			status = "disabled";          /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:312 */
+			phandle = < 0xb7 >;           /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:321 */
+		};
+
+		/* node '/soc/dai@30c30000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:315 */
+		sai3: dai@30c30000 {
+			compatible = "nxp,dai-sai";   /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:316 */
+			reg = < 0x30c30000 0x10000 >; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:317 */
+			clocks = < &sai3_mclk1 >;     /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:318 */
+			clock-names = "mclk1";        /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:319 */
+			interrupts = < 0x32 0x3 >;    /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:320 */
+			dmas = < &sdma3 0x5 0x5 >,
+			       < &sdma3 0x4 0x5 >;    /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:321 */
+			dma-names = "tx",
+			            "rx";             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:322 */
+			dai-index = < 0x3 >;          /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:323 */
+			mclk-is-output;               /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:324 */
+			status = "disabled";          /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:325 */
+		};
+
+		/* node '/soc/pwm@30660000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:328 */
+		pwm1: pwm@30660000 {
+			compatible = "nxp,ipwm";          /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:329 */
+			reg = < 0x30660000 0x10000 >;     /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:330 */
+			interrupts = < 0x51 0x0 >;        /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:331 */
+			clocks = < &ccm 0x1900 0x0 0x0 >; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:332 */
+			rdc = < 0xf >;                    /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:333 */
+			#pwm-cells = < 0x3 >;             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:337 */
+			status = "disabled";              /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:338 */
+		};
+
+		/* node '/soc/pwm@30670000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:341 */
+		pwm2: pwm@30670000 {
+			compatible = "nxp,ipwm";          /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:342 */
+			reg = < 0x30670000 0x10000 >;     /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:343 */
+			interrupts = < 0x52 0x0 >;        /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:344 */
+			clocks = < &ccm 0x1901 0x0 0x0 >; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:345 */
+			rdc = < 0xf >;                    /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:346 */
+			#pwm-cells = < 0x3 >;             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:350 */
+			status = "disabled";              /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:351 */
+		};
+
+		/* node '/soc/pwm@30680000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:354 */
+		pwm3: pwm@30680000 {
+			compatible = "nxp,ipwm";          /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:355 */
+			reg = < 0x30680000 0x10000 >;     /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:356 */
+			interrupts = < 0x53 0x0 >;        /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:357 */
+			clocks = < &ccm 0x1902 0x0 0x0 >; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:358 */
+			rdc = < 0xf >;                    /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:359 */
+			#pwm-cells = < 0x3 >;             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:363 */
+			status = "disabled";              /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:364 */
+		};
+
+		/* node '/soc/pwm@30690000' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:367 */
+		pwm4: pwm@30690000 {
+			compatible = "nxp,ipwm";          /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:368 */
+			reg = < 0x30690000 0x10000 >;     /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:369 */
+			interrupts = < 0x54 0x0 >;        /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:370 */
+			clocks = < &ccm 0x1903 0x0 0x0 >; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:371 */
+			rdc = < 0xf >;                    /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:372 */
+			#pwm-cells = < 0x3 >;             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:376 */
+			status = "disabled";              /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:377 */
+		};
+	};
+
+	/* node '/cpus' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:14 */
+	cpus {
+		#address-cells = < 0x1 >;            /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:15 */
+		#size-cells = < 0x0 >;               /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:16 */
+		timebase-frequency = < 0x2faf0800 >; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:17 */
+
+		/* node '/cpus/cpu@0' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:19 */
+		cpu@0 {
+			device_type = "cpu";          /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:20 */
+			compatible = "arm,cortex-m7"; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:21 */
+			reg = < 0x0 >;                /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:22 */
+			#address-cells = < 0x1 >;     /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:23 */
+			#size-cells = < 0x1 >;        /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:24 */
+
+			/* node '/cpus/cpu@0/mpu@e000ed90' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:26 */
+			mpu: mpu@e000ed90 {
+				compatible = "arm,armv7m-mpu"; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:27 */
+				reg = < 0xe000ed90 0x40 >;     /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:28 */
+			};
+		};
+	};
+
+	/* node '/clock-sai3-mclk1' defined in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:33 */
+	sai3_mclk1: clock-sai3-mclk1 {
+		compatible = "fixed-clock";     /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:34 */
+		#clock-cells = < 0x0 >;         /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:35 */
+		clock-frequency = < 0xbb8000 >; /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:36 */
+		phandle = < 0xb6 >;             /* in zephyr/dts/arm/nxp/imx/nxp_imx8ml_m7.dtsi:318 */
+	};
+};

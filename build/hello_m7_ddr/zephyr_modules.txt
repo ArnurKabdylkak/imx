@@ -1,0 +1,5 @@
+"cmsis":"/data/imx/modules/hal/cmsis":"${ZEPHYR_CMSIS_CMAKE_DIR}"
+"cmsis_6":"/data/imx/modules/hal/cmsis_6":"${ZEPHYR_CMSIS_6_CMAKE_DIR}"
+"hal_nxp":"/data/imx/modules/hal/nxp":"${ZEPHYR_HAL_NXP_CMAKE_DIR}"
+"libmetal":"/data/imx/modules/hal/libmetal":"/data/imx/modules/hal/libmetal"
+"open-amp":"/data/imx/modules/lib/open-amp":"/data/imx/modules/lib/open-amp"

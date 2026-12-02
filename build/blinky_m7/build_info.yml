@@ -1,0 +1,53 @@
+cmake:
+  application:
+    configuration-dir: '/data/imx/apps/blinky'
+    source-dir: '/data/imx/apps/blinky'
+  board:
+    name: 'imx8mp_evk'
+    path:
+     - '/data/imx/zephyr/boards/nxp/imx8mp_evk'
+    qualifiers: 'mimx8ml8/m7'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - '/data/imx/zephyr/dts/bindings'
+    files:
+     - '/data/imx/zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_m7.dts'
+     - '/data/imx/apps/blinky/boards/imx8mp_evk_mimx8ml8_m7.overlay'
+    include-dirs:
+     - '/data/imx/modules/hal/nxp/dts'
+     - '/data/imx/zephyr/boards/nxp/imx8mp_evk/dts'
+     - '/data/imx/zephyr/include'
+     - '/data/imx/zephyr/include/zephyr'
+     - '/data/imx/zephyr/dts/common'
+     - '/data/imx/zephyr/dts/vendor'
+     - '/data/imx/zephyr/dts/tricore'
+     - '/data/imx/zephyr/dts/rx'
+     - '/data/imx/zephyr/dts/x86'
+     - '/data/imx/zephyr/dts/xtensa'
+     - '/data/imx/zephyr/dts/sparc'
+     - '/data/imx/zephyr/dts/riscv'
+     - '/data/imx/zephyr/dts/posix'
+     - '/data/imx/zephyr/dts/arm64'
+     - '/data/imx/zephyr/dts/arm'
+     - '/data/imx/zephyr/dts/arc'
+     - '/data/imx/zephyr/dts'
+    user-files:
+     - '/data/imx/apps/blinky/boards/imx8mp_evk_mimx8ml8_m7.overlay'
+  kconfig:
+    files:
+     - '/data/imx/zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_m7_defconfig'
+     - '/data/imx/apps/blinky/prj.conf'
+    user-files:
+     - '/data/imx/apps/blinky/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: '/home/arnurkabdylkak/zephyr-sdk-1.0.1'
+  zephyr:
+    version: '4.5.0'
+    zephyr-base: '/data/imx/zephyr'
+version: '0.1.0'
+west:
+  command: '/data/imx/.venv/bin/west build -p -b imx8mp_evk/mimx8ml8/m7 -d build/blinky_m7 apps/blinky'
+  topdir: '/data/imx'
+  version: '1.5.0'

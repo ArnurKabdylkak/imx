@@ -1,0 +1,1875 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:200 (message)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:172 (project)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    message: |
+      The target system is: Generic - 4.5.0 - arm
+      The host system is: Linux - 6.19.14-108.fc42.x86_64 - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:172 (project)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /data/imx/build/hello_m7/CMakeFiles/3.31.11/CompilerIdC/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:172 (project)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-g++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /data/imx/build/hello_m7/CMakeFiles/3.31.11/CompilerIdCXX/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:1238 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineASMCompiler.cmake:135 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:178 (enable_language)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    message: |
+      Checking whether the ASM compiler is GNU using "--version" matched "(GNU assembler)|(GCC)|(Free Software Foundation)":
+      arm-zephyr-eabi-gcc (Zephyr SDK 1.0.1) 14.3.0
+      Copyright (C) 2024 Free Software Foundation, Inc.
+      This is free software; see the source for copying conditions.  There is NO
+      warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:188 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-Qs8Cj5"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-Qs8Cj5"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-Qs8Cj5'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_5c304
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -o CMakeFiles/cmTC_5c304.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-Qs8Cj5/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_5c304.dir/src.c.obj -o cmTC_5c304   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3422 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/compiler/gcc/compiler_flags.cmake:37 (check_set_compiler_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:42 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-iUO053"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-iUO053"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wall_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-iUO053'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_00b82
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wall_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -Wall -o CMakeFiles/cmTC_00b82.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-iUO053/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_00b82.dir/src.c.obj -o cmTC_00b82   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3422 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/compiler/gcc/compiler_flags.cmake:37 (check_set_compiler_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:42 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-6H1vHj"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-6H1vHj"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wformat__Wformat_security_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-6H1vHj'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_aefa7
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wformat__Wformat_security_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -Wformat -Wformat-security -o CMakeFiles/cmTC_aefa7.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-6H1vHj/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_aefa7.dir/src.c.obj -o cmTC_aefa7   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3422 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/compiler/gcc/compiler_flags.cmake:37 (check_set_compiler_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:42 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-qmlur6"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-qmlur6"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wformat__Wformat_zero_length_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-qmlur6'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_27c62
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wformat__Wformat_zero_length_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -Wformat -Wformat-zero-length -o CMakeFiles/cmTC_27c62.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-qmlur6/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_27c62.dir/src.c.obj -o cmTC_27c62   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3422 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/compiler/gcc/compiler_flags.cmake:44 (check_set_compiler_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:42 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-mys7uy"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-mys7uy"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wdouble_promotion_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-mys7uy'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_cbdcd
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wdouble_promotion_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -Wdouble-promotion -o CMakeFiles/cmTC_cbdcd.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-mys7uy/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_cbdcd.dir/src.c.obj -o cmTC_cbdcd   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3422 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/compiler/gcc/compiler_flags.cmake:46 (check_set_compiler_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:42 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-JmkBtq"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-JmkBtq"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wpointer_sign_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-JmkBtq'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_e56d9
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wpointer_sign_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -Wpointer-sign -o CMakeFiles/cmTC_e56d9.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-JmkBtq/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_e56d9.dir/src.c.obj -o cmTC_e56d9   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3422 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/compiler/gcc/compiler_flags.cmake:49 (check_set_compiler_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:42 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-TE5WJG"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-TE5WJG"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wpointer_arith_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-TE5WJG'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_9706e
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wpointer_arith_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -Wpointer-arith -o CMakeFiles/cmTC_9706e.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-TE5WJG/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_9706e.dir/src.c.obj -o cmTC_9706e   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3422 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/compiler/gcc/compiler_flags.cmake:51 (check_set_compiler_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:42 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-bBCykV"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-bBCykV"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wmisleading_indentation_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-bBCykV'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_3e221
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wmisleading_indentation_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -Wmisleading-indentation -o CMakeFiles/cmTC_3e221.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-bBCykV/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_3e221.dir/src.c.obj -o cmTC_3e221   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3422 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/compiler/gcc/compiler_flags.cmake:54 (check_set_compiler_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:42 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-Y1JnLN"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-Y1JnLN"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wexpansion_to_defined_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-Y1JnLN'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_77b70
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wexpansion_to_defined_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -Wexpansion-to-defined -o CMakeFiles/cmTC_77b70.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-Y1JnLN/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_77b70.dir/src.c.obj -o cmTC_77b70   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3422 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/compiler/gcc/compiler_flags.cmake:64 (check_set_compiler_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:42 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-dYv9fq"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-dYv9fq"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wlogical_op_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-dYv9fq'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_26861
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wlogical_op_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -Wlogical-op -o CMakeFiles/cmTC_26861.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-dYv9fq/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_26861.dir/src.c.obj -o cmTC_26861   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3422 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/compiler/gcc/compiler_flags.cmake:64 (check_set_compiler_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:42 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-AXsup6"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-AXsup6"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wmissing_field_initializers_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-AXsup6'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_a2aff
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wmissing_field_initializers_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -Wmissing-field-initializers -o CMakeFiles/cmTC_a2aff.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-AXsup6/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_a2aff.dir/src.c.obj -o cmTC_a2aff   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3422 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/compiler/gcc/compiler_flags.cmake:80 (check_set_compiler_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:42 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-Y8iDlb"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-Y8iDlb"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wpacked_bitfield_compat_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-Y8iDlb'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_87778
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wpacked_bitfield_compat_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -Wpacked-bitfield-compat -o CMakeFiles/cmTC_87778.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-Y8iDlb/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_87778.dir/src.c.obj -o cmTC_87778   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3422 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/compiler/gcc/compiler_flags.cmake:80 (check_set_compiler_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:42 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-xUi8Zh"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-xUi8Zh"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wvla_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-xUi8Zh'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_5949c
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wvla_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -Wvla -o CMakeFiles/cmTC_5949c.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-xUi8Zh/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_5949c.dir/src.c.obj -o cmTC_5949c   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3422 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/compiler/gcc/compiler_flags.cmake:99 (check_set_compiler_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:42 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-3tnDkT"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-3tnDkT"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wunused_but_set_variable_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-3tnDkT'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_d53bd
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wunused_but_set_variable_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -Wunused-but-set-variable -o CMakeFiles/cmTC_d53bd.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-3tnDkT/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_d53bd.dir/src.c.obj -o cmTC_d53bd   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3422 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/compiler/gcc/compiler_flags.cmake:101 (check_set_compiler_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:42 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-T9n0wA"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-T9n0wA"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Werror_implicit_int_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-T9n0wA'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_03d2f
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Werror_implicit_int_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -Werror=implicit-int -o CMakeFiles/cmTC_03d2f.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-T9n0wA/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_03d2f.dir/src.c.obj -o cmTC_03d2f   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3422 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/compiler/gcc/compiler_flags.cmake:129 (check_set_compiler_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:42 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-2e0pJo"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-2e0pJo"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_fno_printf_return_value_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-2e0pJo'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_5f175
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_fno_printf_return_value_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -fno-printf-return-value -o CMakeFiles/cmTC_5f175.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-2e0pJo/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_5f175.dir/src.c.obj -o cmTC_5f175   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3422 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/compiler/gcc/compiler_flags.cmake:220 (check_set_compiler_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:42 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-GKvXg2"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-GKvXg2"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_mstack_protector_guard_global_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-GKvXg2'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_791b6
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_mstack_protector_guard_global_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -mstack-protector-guard=global -o CMakeFiles/cmTC_791b6.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-GKvXg2/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_791b6.dir/src.c.obj -o cmTC_791b6   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3422 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/compiler/gcc/compiler_flags.cmake:237 (check_set_compiler_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:42 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-Xv1aXl"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-Xv1aXl"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_fsanitize_undefined_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-Xv1aXl'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_efe7c
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_fsanitize_undefined_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -fsanitize=undefined -o CMakeFiles/cmTC_efe7c.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-Xv1aXl/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_efe7c.dir/src.c.obj -o cmTC_efe7c   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3422 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/compiler/gcc/compiler_flags.cmake:238 (check_set_compiler_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:42 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-XkyeuM"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-XkyeuM"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_fsanitize_undefined_trap_on_error_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-XkyeuM'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_b69d6
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_fsanitize_undefined_trap_on_error_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -fsanitize-undefined-trap-on-error -o CMakeFiles/cmTC_b69d6.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-XkyeuM/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_b69d6.dir/src.c.obj -o cmTC_b69d6   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3422 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/compiler/gcc/compiler_flags.cmake:242 (check_set_compiler_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:42 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-PAeArx"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-PAeArx"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_fno_freestanding_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-PAeArx'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_1f6c2
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_fno_freestanding_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -fno-freestanding -o CMakeFiles/cmTC_1f6c2.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-PAeArx/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_1f6c2.dir/src.c.obj -o cmTC_1f6c2   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3422 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/compiler/gcc/compiler_flags.cmake:245 (check_set_compiler_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:42 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-zwnDsg"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-zwnDsg"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_ffreestanding_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-zwnDsg'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_eee3a
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_ffreestanding_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -ffreestanding -o CMakeFiles/cmTC_eee3a.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-zwnDsg/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_eee3a.dir/src.c.obj -o cmTC_eee3a   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3422 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/compiler/gcc/compiler_flags.cmake:276 (check_set_compiler_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:42 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-nEyobX"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-nEyobX"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_fdiagnostics_color_always_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-nEyobX'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_6b808
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_fdiagnostics_color_always_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -fdiagnostics-color=always -o CMakeFiles/cmTC_6b808.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-nEyobX/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_6b808.dir/src.c.obj -o cmTC_6b808   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3422 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/compiler/gcc/compiler_flags.cmake:317 (check_set_compiler_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:42 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-pSQqvj"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-pSQqvj"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_mtp_soft_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-pSQqvj'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_a8ecf
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_mtp_soft_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -mtp=soft -o CMakeFiles/cmTC_a8ecf.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-pSQqvj/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_a8ecf.dir/src.c.obj -o cmTC_a8ecf   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3336 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/linker/ld/linker_flags.cmake:5 (check_set_linker_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:43 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-O9benn"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-O9benn"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__Wl___gc_sections"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-O9benn'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_9ebd5
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__Wl___gc_sections  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -Wl,--gc-sections -o CMakeFiles/cmTC_9ebd5.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-O9benn/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -Wl,--gc-sections  CMakeFiles/cmTC_9ebd5.dir/src.c.obj -o cmTC_9ebd5   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3336 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/linker/ld/linker_flags.cmake:5 (check_set_linker_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:43 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-LCYCrw"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-LCYCrw"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__Wl___build_id_none"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-LCYCrw'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_6ca94
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__Wl___build_id_none  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -Wl,--build-id=none -o CMakeFiles/cmTC_6ca94.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-LCYCrw/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -Wl,--build-id=none  CMakeFiles/cmTC_6ca94.dir/src.c.obj -o cmTC_6ca94   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3336 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/linker/ld/linker_flags.cmake:10 (check_set_linker_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:43 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-tBwGkK"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-tBwGkK"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__nostdlib"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-tBwGkK'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_8670a
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__nostdlib  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -nostdlib -o CMakeFiles/cmTC_8670a.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-tBwGkK/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -nostdlib  CMakeFiles/cmTC_8670a.dir/src.c.obj -o cmTC_8670a   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3336 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/linker/ld/linker_flags.cmake:10 (check_set_linker_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:43 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-H1uxYq"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-H1uxYq"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__static"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-H1uxYq'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_0616d
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__static  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -static -o CMakeFiles/cmTC_0616d.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-H1uxYq/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -static  CMakeFiles/cmTC_0616d.dir/src.c.obj -o cmTC_0616d   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3336 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/linker/ld/linker_flags.cmake:10 (check_set_linker_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:43 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-nAHGWR"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-nAHGWR"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__znoexecstack"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-nAHGWR'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_b53b0
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__znoexecstack  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -znoexecstack -o CMakeFiles/cmTC_b53b0.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-nAHGWR/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -znoexecstack  CMakeFiles/cmTC_b53b0.dir/src.c.obj -o cmTC_b53b0   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3336 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/linker/ld/linker_flags.cmake:10 (check_set_linker_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:43 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-K4mnQ1"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-K4mnQ1"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__Wl__X"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-K4mnQ1'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_a290f
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__Wl__X  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -Wl,-X -o CMakeFiles/cmTC_a290f.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-K4mnQ1/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -Wl,-X  CMakeFiles/cmTC_a290f.dir/src.c.obj -o cmTC_a290f   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3336 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/linker/ld/linker_flags.cmake:10 (check_set_linker_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:43 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-gkcmMM"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-gkcmMM"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__Wl__N"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-gkcmMM'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_8e4c7
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__Wl__N  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -Wl,-N -o CMakeFiles/cmTC_8e4c7.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-gkcmMM/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -Wl,-N  CMakeFiles/cmTC_8e4c7.dir/src.c.obj -o cmTC_8e4c7   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3336 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/linker/ld/linker_flags.cmake:18 (check_set_linker_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:43 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-JJr9w8"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-JJr9w8"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__Wl___orphan_handling_warn"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-JJr9w8'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_76c11
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__Wl___orphan_handling_warn  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -Wl,--orphan-handling=warn -o CMakeFiles/cmTC_76c11.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-JJr9w8/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -Wl,--orphan-handling=warn  CMakeFiles/cmTC_76c11.dir/src.c.obj -o cmTC_76c11   && :
+        /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/../../../../arm-zephyr-eabi/bin/ld.bfd: warning: orphan section `.glue_7' from `linker stubs' being placed in section `.glue_7'
+        /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/../../../../arm-zephyr-eabi/bin/ld.bfd: warning: orphan section `.glue_7t' from `linker stubs' being placed in section `.glue_7t'
+        /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/../../../../arm-zephyr-eabi/bin/ld.bfd: warning: orphan section `.vfp11_veneer' from `linker stubs' being placed in section `.vfp11_veneer'
+        /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/../../../../arm-zephyr-eabi/bin/ld.bfd: warning: orphan section `.v4_bx' from `linker stubs' being placed in section `.v4_bx'
+        /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/../../../../arm-zephyr-eabi/bin/ld.bfd: warning: orphan section `.ARM.attributes' from `CMakeFiles/cmTC_76c11.dir/src.c.obj' being placed in section `.ARM.attributes'
+        /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/../../../../arm-zephyr-eabi/bin/ld.bfd: warning: orphan section `.rel.iplt' from `CMakeFiles/cmTC_76c11.dir/src.c.obj' being placed in section `.rel.dyn'
+        /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/../../../../arm-zephyr-eabi/bin/ld.bfd: warning: orphan section `.igot.plt' from `CMakeFiles/cmTC_76c11.dir/src.c.obj' being placed in section `.igot.plt'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3336 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/linker/ld/linker_flags.cmake:22 (check_set_linker_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:43 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-sDOaUu"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-sDOaUu"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__Wl___orphan_handling_error"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-sDOaUu'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_968cb
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__Wl___orphan_handling_error  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -Wl,--orphan-handling=error -o CMakeFiles/cmTC_968cb.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-sDOaUu/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -Wl,--orphan-handling=error  CMakeFiles/cmTC_968cb.dir/src.c.obj -o cmTC_968cb   && :
+        FAILED: cmTC_968cb 
+        : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -Wl,--orphan-handling=error  CMakeFiles/cmTC_968cb.dir/src.c.obj -o cmTC_968cb   && :
+        /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/../../../../arm-zephyr-eabi/bin/ld.bfd: error: unplaced orphan section `.glue_7' from `linker stubs'
+        /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/../../../../arm-zephyr-eabi/bin/ld.bfd: error: unplaced orphan section `.glue_7t' from `linker stubs'
+        /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/../../../../arm-zephyr-eabi/bin/ld.bfd: error: unplaced orphan section `.vfp11_veneer' from `linker stubs'
+        /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/../../../../arm-zephyr-eabi/bin/ld.bfd: error: unplaced orphan section `.v4_bx' from `linker stubs'
+        /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/../../../../arm-zephyr-eabi/bin/ld.bfd: error: unplaced orphan section `.ARM.attributes' from `CMakeFiles/cmTC_968cb.dir/src.c.obj'
+        /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/../../../../arm-zephyr-eabi/bin/ld.bfd: error: unplaced orphan section `.rel.iplt' from `CMakeFiles/cmTC_968cb.dir/src.c.obj'
+        /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/../../../../arm-zephyr-eabi/bin/ld.bfd: error: unplaced orphan section `.igot.plt' from `CMakeFiles/cmTC_968cb.dir/src.c.obj'
+        collect2: error: ld returned 1 exit status
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3336 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/linker/ld/linker_flags.cmake:30 (check_set_linker_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:43 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-QzkZXF"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-QzkZXF"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__Wl___print_memory_usage"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-QzkZXF'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_a4c71
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__Wl___print_memory_usage  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -Wl,--print-memory-usage -o CMakeFiles/cmTC_a4c71.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-QzkZXF/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -Wl,--print-memory-usage  CMakeFiles/cmTC_a4c71.dir/src.c.obj -o cmTC_a4c71   && :
+        Memory region         Used Size  Region Size  %age Used
+                   flash:          32 B        64 KB      0.05%
+                     ram:          4 KB        32 KB     12.50%
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3336 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/linker/ld/linker_flags.cmake:32 (check_set_linker_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:43 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-oBChZd"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-oBChZd"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__fsanitize_undefined"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-oBChZd'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_821f7
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__fsanitize_undefined  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -fsanitize=undefined -o CMakeFiles/cmTC_821f7.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-oBChZd/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -fsanitize=undefined  CMakeFiles/cmTC_821f7.dir/src.c.obj -o cmTC_821f7   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3336 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/linker/ld/linker_flags.cmake:33 (check_set_linker_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:43 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-eVspMv"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-eVspMv"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__fsanitize_undefined_trap_on_error"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-eVspMv'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_a95c0
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__fsanitize_undefined_trap_on_error  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -fsanitize-undefined-trap-on-error -o CMakeFiles/cmTC_a95c0.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-eVspMv/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -fsanitize-undefined-trap-on-error  CMakeFiles/cmTC_a95c0.dir/src.c.obj -o cmTC_a95c0   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3336 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/linker/ld/linker_flags.cmake:51 (check_set_linker_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:43 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-bXkk8l"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-bXkk8l"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__Wl___no_relax"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-bXkk8l'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_58474
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__Wl___no_relax  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -Wl,--no-relax -o CMakeFiles/cmTC_58474.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-bXkk8l/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -Wl,--no-relax  CMakeFiles/cmTC_58474.dir/src.c.obj -o cmTC_58474   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3336 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/linker/ld/linker_flags.cmake:53 (check_set_linker_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:43 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-B7QLIv"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-B7QLIv"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__Wl___sort_common_descending"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-B7QLIv'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_81779
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__Wl___sort_common_descending  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -Wl,--sort-common=descending -o CMakeFiles/cmTC_81779.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-B7QLIv/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -Wl,--sort-common=descending  CMakeFiles/cmTC_81779.dir/src.c.obj -o cmTC_81779   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3336 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/linker/ld/linker_flags.cmake:53 (check_set_linker_property)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:43 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-3IMUaS"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-3IMUaS"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__Wl___sort_section_alignment"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-3IMUaS'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_95b76
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__Wl___sort_section_alignment  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -Wl,--sort-section=alignment -o CMakeFiles/cmTC_95b76.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-3IMUaS/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -Wl,--sort-section=alignment  CMakeFiles/cmTC_95b76.dir/src.c.obj -o cmTC_95b76   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3336 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/linker/ld/gcc/linker_flags.cmake:10 (check_set_linker_property)"
+      - "/data/imx/zephyr/cmake/linker/ld/linker_flags.cmake:63 (include)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:43 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-cKCsuo"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-cKCsuo"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__pg"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-cKCsuo'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_0282f
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__pg  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -pg -o CMakeFiles/cmTC_0282f.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-cKCsuo/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -pg  CMakeFiles/cmTC_0282f.dir/src.c.obj -o cmTC_0282f   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3336 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/linker/ld/gcc/linker_flags.cmake:15 (check_set_linker_property)"
+      - "/data/imx/zephyr/cmake/linker/ld/linker_flags.cmake:63 (include)"
+      - "/data/imx/zephyr/cmake/target_toolchain_flags.cmake:43 (include)"
+      - "/data/imx/zephyr/cmake/modules/kernel.cmake:192 (include)"
+      - "/data/imx/zephyr/cmake/modules/zephyr_default.cmake:133 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)"
+      - "/data/imx/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)"
+      - "CMakeLists.txt:5 (find_package)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-4W6NAz"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-4W6NAz"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__Wl___no_warn_rwx_segments"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-4W6NAz'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_6d64f
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__Wl___no_warn_rwx_segments  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -Wl,--no-warn-rwx-segments -o CMakeFiles/cmTC_6d64f.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-4W6NAz/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -Wl,--no-warn-rwx-segments  CMakeFiles/cmTC_6d64f.dir/src.c.obj -o cmTC_6d64f   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3214 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:278 (target_ld_options)"
+      - "/data/imx/zephyr/CMakeLists.txt:442 (zephyr_ld_options)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-M0vjwV"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-M0vjwV"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-M0vjwV'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_07536
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -fuse-ld=bfd -o CMakeFiles/cmTC_07536.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-M0vjwV/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -fuse-ld=bfd  CMakeFiles/cmTC_07536.dir/src.c.obj -o cmTC_07536   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3214 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:278 (target_ld_options)"
+      - "/data/imx/zephyr/CMakeLists.txt:447 (zephyr_ld_options)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-KjDvMP"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-KjDvMP"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__mcpu_cortex_m7__mthumb__mabi_aapcs__mfp16_format_ieee"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-KjDvMP'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_e421c
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd__mcpu_cortex_m7__mthumb__mabi_aapcs__mfp16_format_ieee  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -mcpu=cortex-m7 -mthumb -mabi=aapcs -mfp16-format=ieee -o CMakeFiles/cmTC_e421c.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-KjDvMP/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd -mcpu=cortex-m7 -mthumb -mabi=aapcs -mfp16-format=ieee  CMakeFiles/cmTC_e421c.dir/src.c.obj -o cmTC_e421c   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3192 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3168 (target_cc_option_fallback)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:253 (target_cc_option)"
+      - "/data/imx/zephyr/CMakeLists.txt:573 (zephyr_cc_option)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-0HL481"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-0HL481"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_fno_asynchronous_unwind_tables_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-0HL481'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_68b7f
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_fno_asynchronous_unwind_tables_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -fno-asynchronous-unwind-tables -o CMakeFiles/cmTC_68b7f.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-0HL481/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_68b7f.dir/src.c.obj -o cmTC_68b7f   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3192 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3168 (target_cc_option_fallback)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:253 (target_cc_option)"
+      - "/data/imx/zephyr/CMakeLists.txt:581 (zephyr_cc_option)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-KYMQCk"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-KYMQCk"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_ftls_model_local_exec_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-KYMQCk'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_fe055
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_ftls_model_local_exec_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -ftls-model=local-exec -o CMakeFiles/cmTC_fe055.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-KYMQCk/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_fe055.dir/src.c.obj -o cmTC_fe055   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3192 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3168 (target_cc_option_fallback)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:253 (target_cc_option)"
+      - "/data/imx/zephyr/CMakeLists.txt:601 (zephyr_cc_option)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-xR6Pmc"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-xR6Pmc"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_fno_reorder_functions_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-xR6Pmc'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_3754a
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_fno_reorder_functions_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -fno-reorder-functions -o CMakeFiles/cmTC_3754a.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-xR6Pmc/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_3754a.dir/src.c.obj -o cmTC_3754a   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3192 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3168 (target_cc_option_fallback)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:253 (target_cc_option)"
+      - "/data/imx/zephyr/CMakeLists.txt:608 (zephyr_cc_option)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-oHdAlV"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-oHdAlV"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check__param_min_pagesize_0_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-oHdAlV'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_424e8
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck__param_min_pagesize_0_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   --param=min-pagesize=0 -o CMakeFiles/cmTC_424e8.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-oHdAlV/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_424e8.dir/src.c.obj -o cmTC_424e8   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3192 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3168 (target_cc_option_fallback)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:253 (target_cc_option)"
+      - "/data/imx/zephyr/CMakeLists.txt:611 (zephyr_cc_option)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-ezhJUB"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-ezhJUB"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_fno_defer_pop_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-ezhJUB'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_8e58c
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_fno_defer_pop_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -fno-defer-pop -o CMakeFiles/cmTC_8e58c.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-ezhJUB/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_8e58c.dir/src.c.obj -o cmTC_8e58c   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3192 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3168 (target_cc_option_fallback)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:253 (target_cc_option)"
+      - "/data/imx/zephyr/CMakeLists.txt:631 (zephyr_cc_option)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-0qjk53"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-0qjk53"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_fmacro_prefix_map__data_imx_zephyr_samples_hello_world_CMAKE_SOURCE_DIR_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-0qjk53'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_54740
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_fmacro_prefix_map__data_imx_zephyr_samples_hello_world_CMAKE_SOURCE_DIR_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -fmacro-prefix-map=/data/imx/zephyr/samples/hello_world=CMAKE_SOURCE_DIR -o CMakeFiles/cmTC_54740.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-0qjk53/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_54740.dir/src.c.obj -o cmTC_54740   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3192 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3168 (target_cc_option_fallback)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:253 (target_cc_option)"
+      - "/data/imx/zephyr/CMakeLists.txt:632 (zephyr_cc_option)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-irtNFY"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-irtNFY"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_fmacro_prefix_map__data_imx_zephyr_ZEPHYR_BASE_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-irtNFY'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_21ad0
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_fmacro_prefix_map__data_imx_zephyr_ZEPHYR_BASE_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -fmacro-prefix-map=/data/imx/zephyr=ZEPHYR_BASE -o CMakeFiles/cmTC_21ad0.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-irtNFY/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_21ad0.dir/src.c.obj -o cmTC_21ad0   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3192 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3168 (target_cc_option_fallback)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:253 (target_cc_option)"
+      - "/data/imx/zephyr/CMakeLists.txt:634 (zephyr_cc_option)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-B2FrET"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-B2FrET"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_fmacro_prefix_map__data_imx_WEST_TOPDIR_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-B2FrET'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_fd9d6
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_fmacro_prefix_map__data_imx_WEST_TOPDIR_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -fmacro-prefix-map=/data/imx=WEST_TOPDIR -o CMakeFiles/cmTC_fd9d6.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-B2FrET/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_fd9d6.dir/src.c.obj -o cmTC_fd9d6   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3192 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3168 (target_cc_option_fallback)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:253 (target_cc_option)"
+      - "/data/imx/zephyr/arch/common/CMakeLists.txt:45 (zephyr_cc_option)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-eBegK5"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-eBegK5"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_ffunction_sections_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-eBegK5'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_5f6a8
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_ffunction_sections_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -ffunction-sections -o CMakeFiles/cmTC_5f6a8.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-eBegK5/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_5f6a8.dir/src.c.obj -o cmTC_5f6a8   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/CheckCCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3153 (check_c_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:1725 (check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3192 (zephyr_check_compiler_flag)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:3168 (target_cc_option_fallback)"
+      - "/data/imx/zephyr/cmake/modules/extensions.cmake:253 (target_cc_option)"
+      - "/data/imx/zephyr/arch/common/CMakeLists.txt:45 (zephyr_cc_option)"
+    directories:
+      source: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-VWY2o6"
+      binary: "/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-VWY2o6"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/data/imx/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_fdata_sections_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd"
+      cached: true
+      stdout: |
+        Change Dir: '/data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-VWY2o6'
+        
+        Run Build Command(s): /home/arnurkabdylkak/.local/bin/ninja -v cmTC_66fc6
+        [1/2] /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_fdata_sections_C__nostartfiles__nostdlib__isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___isystem___home_arnurkabdylkak_zephyr_sdk_1_0_1_gnu_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_14_3_0_include___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fuse_ld_bfd  -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd   -fdata-sections -o CMakeFiles/cmTC_66fc6.dir/src.c.obj -c /data/imx/build/hello_m7/CMakeFiles/CMakeScratch/TryCompile-VWY2o6/src.c
+        [2/2] : && /home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -nostartfiles -nostdlib -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -isystem "/home/arnurkabdylkak/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/14.3.0/include" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -fuse-ld=bfd  CMakeFiles/cmTC_66fc6.dir/src.c.obj -o cmTC_66fc6   && :
+        
+      exitCode: 0
+...

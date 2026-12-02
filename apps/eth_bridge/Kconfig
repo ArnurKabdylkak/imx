@@ -1,0 +1,47 @@
+# SPDX-License-Identifier: Apache-2.0
+
+menu "Ethernet bridge"
+
+choice BRIDGE_PLAIN_PORT
+	prompt "Port on the plaintext side"
+	default BRIDGE_PLAIN_ENET1
+
+config BRIDGE_PLAIN_ENET1
+	bool "ENET1 plaintext, ENET_QOS ciphertext"
+
+config BRIDGE_PLAIN_EQOS
+	bool "ENET_QOS plaintext, ENET1 ciphertext"
+
+endchoice
+
+config BRIDGE_CRYPTO
+	bool "Encrypt frames between the ports in OP-TEE"
+	depends on OPTEE
+	help
+	  Frames from the plaintext port are encrypted whole by the TA
+	  tee_cipher and sent on the other port inside a frame with
+	  BRIDGE_ETHERTYPE; such frames arriving there are decrypted and sent
+	  on the plaintext port. Without this option the ports are bridged
+	  as is.
+
+config BRIDGE_ETHERTYPE
+	hex "EtherType of encrypted frames"
+	default 0x88b5
+	depends on BRIDGE_CRYPTO
+	help
+	  0x88b5 is reserved by IEEE 802 for local experimental use.
+
+config BRIDGE_QUEUE_DEPTH
+	int "Frames queued per direction"
+	default 64
+	help
+	  Frames are handed from the driver receive path to a forwarding
+	  thread. Frames arriving while the queue is full are dropped.
+
+config BRIDGE_THREAD_PRIORITY
+	int "Priority of the forwarding threads"
+	default 2
+
+endmenu
+
+source "Kconfig.zephyr"

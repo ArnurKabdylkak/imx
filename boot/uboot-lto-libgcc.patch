@@ -1,0 +1,28 @@
+diff --git a/Makefile b/Makefile
+index 3367fae8..8de20836 100644
+--- a/Makefile
++++ b/Makefile
+@@ -2070,8 +2070,8 @@ quiet_cmd_u-boot__ ?= LTO     $@
+ 		-Wl,--whole-archive						\
+ 			$(u-boot-main)						\
+ 			$(u-boot-keep-syms-lto)					\
+-			$(PLATFORM_LIBS)					\
+ 		-Wl,--no-whole-archive						\
++		$(PLATFORM_LIBS)						\
+ 		-Wl,-Map,u-boot.map;						\
+ 		$(if $(ARCH_POSTLINK), $(MAKE) -f $(ARCH_POSTLINK) $@, true)
+ else
+diff --git a/scripts/Makefile.xpl b/scripts/Makefile.xpl
+index 9ca121bf..d07316a3 100644
+--- a/scripts/Makefile.xpl
++++ b/scripts/Makefile.xpl
+@@ -520,8 +520,8 @@ quiet_cmd_u-boot-spl ?= LTO     $@
+ 			$(patsubst $(obj)/%,%,$(u-boot-spl-main))		\
+ 			$(patsubst $(obj)/%,%,$(u-boot-spl-platdata))		\
+ 			$(patsubst $(obj)/%,%,$(u-boot-spl-keep-syms-lto))	\
+-			$(PLATFORM_LIBS)					\
+ 		-Wl,--no-whole-archive						\
++		$(PLATFORM_LIBS)						\
+ 		-Wl,-Map,$(SPL_BIN).map -o $(SPL_BIN)				\
+ 	)
+ else

@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: Apache-2.0
+
+config SECURE_UDP_PORT
+	int "UDP port for encrypted records"
+	default 4242
+
+source "Kconfig.zephyr"

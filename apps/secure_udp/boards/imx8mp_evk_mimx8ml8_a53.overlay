@@ -1,0 +1,10 @@
+/* OP-TEE (BL32) загружен TF-A; вызовы через SMC из NS-EL1 */
+/ {
+	firmware {
+		optee {
+			compatible = "linaro,optee-tz";
+			method = "smc";
+			status = "okay";
+		};
+	};
+};

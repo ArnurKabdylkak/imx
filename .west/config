@@ -1,0 +1,8 @@
+[manifest]
+path = zephyr
+file = west.yml
+project-filter = -.*,+hal_nxp,+cmsis,+cmsis_6,+open-amp,+libmetal
+
+[zephyr]
+base = zephyr
+

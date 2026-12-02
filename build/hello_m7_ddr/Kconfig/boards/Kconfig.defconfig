@@ -1,0 +1,2 @@
+# Load Zephyr board defconfig descriptions.
+osource "/data/imx/zephyr/boards/nxp/imx8mp_evk/Kconfig.defconfig"

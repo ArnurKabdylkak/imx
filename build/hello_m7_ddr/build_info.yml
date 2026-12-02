@@ -1,0 +1,50 @@
+cmake:
+  application:
+    configuration-dir: '/data/imx/zephyr/samples/hello_world'
+    source-dir: '/data/imx/zephyr/samples/hello_world'
+  board:
+    name: 'imx8mp_evk'
+    path:
+     - '/data/imx/zephyr/boards/nxp/imx8mp_evk'
+    qualifiers: 'mimx8ml8/m7/ddr'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - '/data/imx/zephyr/dts/bindings'
+    files:
+     - '/data/imx/zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_m7_ddr.dts'
+    include-dirs:
+     - '/data/imx/modules/hal/nxp/dts'
+     - '/data/imx/zephyr/boards/nxp/imx8mp_evk/dts'
+     - '/data/imx/zephyr/include'
+     - '/data/imx/zephyr/include/zephyr'
+     - '/data/imx/zephyr/dts/common'
+     - '/data/imx/zephyr/dts/vendor'
+     - '/data/imx/zephyr/dts/tricore'
+     - '/data/imx/zephyr/dts/rx'
+     - '/data/imx/zephyr/dts/x86'
+     - '/data/imx/zephyr/dts/xtensa'
+     - '/data/imx/zephyr/dts/sparc'
+     - '/data/imx/zephyr/dts/riscv'
+     - '/data/imx/zephyr/dts/posix'
+     - '/data/imx/zephyr/dts/arm64'
+     - '/data/imx/zephyr/dts/arm'
+     - '/data/imx/zephyr/dts/arc'
+     - '/data/imx/zephyr/dts'
+  kconfig:
+    files:
+     - '/data/imx/zephyr/boards/nxp/imx8mp_evk/imx8mp_evk_mimx8ml8_m7_ddr_defconfig'
+     - '/data/imx/zephyr/samples/hello_world/prj.conf'
+    user-files:
+     - '/data/imx/zephyr/samples/hello_world/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: '/home/arnurkabdylkak/zephyr-sdk-1.0.1'
+  zephyr:
+    version: '4.5.0'
+    zephyr-base: '/data/imx/zephyr'
+version: '0.1.0'
+west:
+  command: '/data/imx/.venv/bin/west build -p -b imx8mp_evk/mimx8ml8/m7/ddr -d build/hello_m7_ddr zephyr/samples/hello_world'
+  topdir: '/data/imx'
+  version: '1.5.0'

@@ -1,0 +1,27 @@
+# SPDX-License-Identifier: Apache-2.0
+
+config ETH_IMX8MP_EQOS
+	bool "i.MX8M Plus ENET_QOS (DWC Ethernet QoS) driver"
+	default y
+	depends on SOC_MIMX8ML8_A53
+	depends on DT_HAS_NXP_IMX8MP_EQOS_ENABLED
+	depends on NET_BUF_FIXED_DATA_SIZE
+	select ETH_DWC_ETHER_QOS_CORE
+	select NOCACHE_MEMORY if ARCH_HAS_NOCACHE_MEMORY_SUPPORT
+	select PINCTRL
+	select HWINFO
+	help
+	  Glue for the Synopsys DWC Ethernet QoS core on the i.MX8M Plus
+	  ENET_QOS controller in RGMII mode: IOMUXC GPR1 interface selection,
+	  CCM clock roots and RGMII transmit clock per link speed.
+
+config IMX8MP_ENET1_CLOCK_INIT
+	bool "Set up i.MX8M Plus ENET1 clocks and RGMII mode at boot"
+	default y
+	depends on SOC_MIMX8ML8_A53
+	depends on ETH_NXP_ENET
+	help
+	  The nxp,enet driver expects the boot loader to have programmed the
+	  ENET1 clock roots and the IOMUXC GPR1 RGMII enable bit. U-Boot only
+	  does this when it brings up its own network, which is not the case
+	  for USB serial download boot, so do it before the driver starts.
